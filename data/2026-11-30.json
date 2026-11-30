@@ -1,0 +1,1230 @@
+{
+ "date": "2026-11-30",
+ "label": "Lundi 30 novembre 2026",
+ "period": "29 au 30 novembre",
+ "sourcesCount": 3,
+ "countLabel": "3 newsletters + 9 sources web",
+ "hero": {
+  "img": "img/2026-11-30/bercy.jpg",
+  "alt": "Le ministère de l'Économie et des Finances à Bercy, Paris",
+  "credit": "Benoit Tessier, via Aktionnaire",
+  "eyebrow": "À la une",
+  "title": "La France en récession, la Grèce lui fait la leçon",
+  "lede": "Deux trimestres de recul du PIB : la France est officiellement en récession technique, et les trois grandes agences de notation envisagent une dégradation. Pendant ce temps, la Grèce, au bord de la faillite il y a quinze ans, emprunte moins cher que Paris. En Espagne, la droite l'emporte et aura besoin de Vox pour gouverner."
+ },
+ "brief": [
+  [
+   "France",
+   "Le PIB recule pour le deuxième trimestre d'affilée : récession technique confirmée, croissance de 0,1 à 0,3 % attendue en 2027 (Aktionnaire, Reuters)."
+  ],
+  [
+   "Grèce",
+   "Dette ramenée vers 136 % du PIB fin 2026 contre près de 210 % en 2020, et taux à 10 ans de 4,15 % contre 4,73 % pour la France (Économix)."
+  ],
+  [
+   "Espagne",
+   "Le Parti populaire gagne les législatives avec 134 sièges ; avec les 52 de Vox, la droite dépasse la majorité de 176 (CNN en español)."
+  ],
+  [
+   "Sanofi",
+   "Le groupe rachète l'américain Insmed pour 41 Md$, afin de préparer la fin du brevet de Dupixent en 2031 (Économix, Sanofi)."
+  ],
+  [
+   "Nvidia",
+   "Jensen Huang, rétabli à la tête du groupe, témoigne jeudi devant la commission bancaire du Sénat américain sur les contrôles à l'exportation (myFT, Sénat américain)."
+  ]
+ ],
+ "figures": [
+  {
+   "v": "4,72 %",
+   "l": "taux d'emprunt français à 10 ans le 27 novembre, contre 5,07 % le 22 octobre (Aktionnaire)",
+   "dir": "down"
+  },
+  {
+   "v": "136 %",
+   "l": "dette publique grecque attendue fin 2026, contre près de 210 % du PIB en 2020 (Économix)",
+   "dir": "down"
+  },
+  {
+   "v": "52",
+   "l": "sièges pour Vox au Congrès espagnol, contre 33 en 2023 (CNN en español)",
+   "dir": "up"
+  },
+  {
+   "v": "41 Md$",
+   "l": "prix du rachat d'Insmed par Sanofi, soit 175 $ par action (Sanofi)",
+   "dir": "up"
+  }
+ ],
+ "themes": [
+  {
+   "title": "France : la récession est officielle",
+   "stories": [
+    {
+     "img": "img/2026-11-30/bercy.jpg",
+     "alt": "Le ministère de l'Économie et des Finances à Bercy",
+     "credit": "Benoit Tessier, via Aktionnaire",
+     "eyebrow": "Conjoncture",
+     "title": "Deux trimestres de recul, trois agences en alerte",
+     "text": [
+      "L'Insee a révisé le deuxième trimestre, d'abord affiché à 0,0 % : le PIB y a en réalité très légèrement reculé. Ajouté au −0,2 % du troisième trimestre, cela fait deux trimestres consécutifs de contraction, la définition d'une récession technique (Reuters, via Boursorama). L'acquis de croissance pour 2026 n'est plus que de +0,1 %.",
+      "Le même jour, S&P a maintenu la note française à A+ mais l'a placée sous perspective négative ; S&P, Moody's et Fitch envisagent désormais toutes une dégradation (Aktionnaire). L'emploi salarié recule de −0,3 % sur un an au troisième trimestre, et la Commission européenne prévoit un chômage passant de 8,4 % en 2026 à 9,2 % en 2027."
+     ],
+     "why": "La récession rend intenables les objectifs budgétaires : le déficit, visé à 4,7 % du PIB pour 2026, atteint 5,6 % au troisième trimestre, et l'effort pour 2027 pourrait passer de 43 à au moins 56 Md€ (Aktionnaire). Faible croissance, déficit persistant et charge de la dette risquent de s'entretenir mutuellement.",
+     "rep": 1,
+     "sources": [
+      "Aktionnaire",
+      "Reuters via Boursorama (web)"
+     ],
+     "url": "https://www.boursorama.com/actualite-economique/actualites/france-le-pib-se-contracte-de-0-2-au-t3-le-pays-en-recession-technique-8256994ae9da86519aed00bcdad8abcc",
+     "more": [
+      "<b>Une révision minime.</b> Pour l'Insee, cela « ne change quand même pas vraiment le tableau général » : le recul du deuxième trimestre tient à un arrondi (Reuters).",
+      "<b>Une éclaircie sur les taux.</b> Le 10 ans français est revenu de 5,07 % le 22 octobre, son plus haut depuis 2002, à 4,72 % le 27 novembre, aidé par la baisse du pétrole et le projet de règle d'or budgétaire (Aktionnaire)."
+     ],
+     "prog": "Cycle économique, croissance, soutenabilité de la dette publique"
+    },
+    {
+     "img": "img/2026-11-30/grece.jpg",
+     "alt": "Le Parthénon sur l'Acropole d'Athènes",
+     "credit": "via Économix",
+     "eyebrow": "Dette publique",
+     "title": "La Grèce emprunte désormais moins cher que la France",
+     "text": [
+      "La dette grecque, proche de 210 % du PIB en 2020, devrait tomber autour de 136 % fin 2026, et le gouvernement vise 110 % en 2030, sous les quelque 120 % de la France. Athènes emprunte à 10 ans autour de 4,15 %, contre 4,37 % pour l'Italie et 4,73 % pour la France (Économix).",
+      "Le pays a dégagé en 2025 un excédent primaire de 5,1 % du PIB et prévoit de rembourser près de 13 Md€ de dette par anticipation en 2026. Le croisement des taux n'est pas nouveau : dès septembre, Athènes empruntait moins cher que Paris, sur fond d'instabilité politique française (Euronews)."
+     ],
+     "why": "Le redressement a un revers : l'inflation grecque atteint 5,7 % sur un an en octobre, la quatrième plus forte de l'UE, contre 4 % dans la zone euro (Greek City Times, Eurostat). Elle gonfle le PIB nominal et les recettes de TVA, ce qui fait baisser le ratio dette/PIB sans soulager les ménages ; le salaire moyen grec reste le deuxième plus faible de l'UE (Économix).",
+     "rep": 1,
+     "sources": [
+      "Économix",
+      "Euronews (web)",
+      "Greek City Times (web)"
+     ],
+     "url": "https://www.euronews.com/business/2026/09/15/how-did-greece-end-up-borrowing-more-cheaply-than-france",
+     "more": [
+      "<b>Le prix de l'austérité.</b> Au début des années 2010, l'aide du FMI et des Européens, plusieurs centaines de milliards d'euros de prêts, avait été conditionnée à des réformes des retraites, des baisses de dépenses, des privatisations et la lutte contre la fraude fiscale (Économix).",
+      "<b>L'énergie en cause.</b> Le gaz naturel a pris +80 % sur un an et le gazole +39,7 % en Grèce en octobre (Greek City Times)."
+     ],
+     "prog": "Dette publique, austérité, inflation et ratio dette/PIB"
+    },
+    {
+     "eyebrow": "Budget 2027",
+     "title": "Allègements de charges et taxe sur les détenus en débat",
+     "text": [
+      "Selon des simulations du Sénat, geler le Smic de référence des allègements de cotisations patronales à son niveau de janvier 2026 pourrait détruire plus de 200 000 emplois d'ici 2030 et plus de 500 000 d'ici 2040. Il s'agit d'un scénario théorique de gel permanent (Économix).",
+      "Le Sénat a aussi voté une contribution de 5 € par jour pour les détenus condamnés qui travaillent ou ont des ressources ; une journée de détention coûte en moyenne 129,33 € à l'État. La mesure, contestée à gauche, doit encore survivre à la version finale du budget (Économix, Aktionnaire)."
+     ],
+     "why": "Les allègements ciblés sur les bas salaires coûtent cher aux finances publiques mais soutiennent l'emploi peu qualifié : réduire la dépense revient ici à arbitrer entre déficit et chômage.",
+     "rep": 2,
+     "sources": [
+      "Économix",
+      "Aktionnaire"
+     ],
+     "prog": "Coût du travail, politique de l'emploi, arbitrages budgétaires"
+    }
+   ]
+  },
+  {
+   "title": "Industrie : attirer les usines, sécuriser les métaux",
+   "stories": [
+    {
+     "img": "img/2026-11-30/hambach.jpg",
+     "alt": "Vue aérienne de l'usine de Hambach, en Moselle, au crépuscule",
+     "credit": "via Presse-citron",
+     "eyebrow": "Automobile",
+     "title": "BYD veut produire en Moselle",
+     "text": [
+      "Le chinois BYD, numéro un mondial de l'électrique, a engagé des négociations exclusives avec Ineos Automotive pour racheter l'usine de Hambach, construite pour la Smart. L'opération reste soumise à la consultation des représentants du personnel (BYD).",
+      "BYD promet de préserver le millier d'emplois du site (Économix). Ce serait sa deuxième usine européenne, après Szeged en Hongrie (BYD)."
+     ],
+     "why": "Produire dans l'UE permet de contourner les droits de douane européens sur les voitures électriques chinoises. Reste à savoir si BYD fabriquera vraiment en France ou se contentera d'assembler des pièces importées (Économix).",
+     "rep": 1,
+     "sources": [
+      "Économix",
+      "BYD (web)"
+     ],
+     "url": "https://www.presse-citron.net/byd-annonce-un-projet-de-rachat-dusine-en-france-pour-y-produire-ses-voitures-pour-leurope/",
+     "more": [
+      "<b>Le site aujourd'hui.</b> La production de Smart y a cessé en 2024 ; Ineos y assemble son 4x4 Grenadier."
+     ],
+     "prog": "Investissements directs étrangers, protectionnisme, politique industrielle"
+    },
+    {
+     "eyebrow": "Souveraineté",
+     "title": "Des stocks stratégiques de minerais critiques",
+     "text": [
+      "Emmanuel Macron annonce la constitution de stocks de minerais critiques pour réduire la dépendance à la Chine et anticiper des pénuries, surtout pour la défense, l'automobile et l'aéronautique. Près de 7 Md€ d'investissements sont déjà identifiés ; la Caisse des dépôts organisera les réserves et les achats mutualisés (Économix).",
+      "La Chine fournit 85 % du samarium utilisé dans l'UE, indispensable à certains aimants industriels (Économix)."
+     ],
+     "why": "Le stock stratégique est une assurance : il coûte en temps normal mais protège la production en cas de rupture d'approvisionnement ou d'embargo, comme les réserves pétrolières créées après les chocs des années 1970.",
+     "rep": 1,
+     "sources": [
+      "Économix"
+     ],
+     "prog": "Mondialisation, dépendances, sécurité économique"
+    },
+    {
+     "eyebrow": "Défense",
+     "title": "Thales veut prendre le contrôle de Lumibird",
+     "text": [
+      "Thales est entré en négociations exclusives pour acquérir 51,6 % de Lumibird, spécialiste français du laser. L'offre valorise l'entreprise à environ 440 M€ ; l'action Lumibird a pris +17 % (Aktionnaire).",
+      "Thales veut devenir un leader européen de la photonique et réduire la dépendance de l'Europe aux composants venus de pays tiers."
+     ],
+     "why": "Après Exail cet été, Thales poursuit ses acquisitions dans les technologies de défense, un secteur porté par la hausse des budgets militaires européens.",
+     "rep": 1,
+     "sources": [
+      "Aktionnaire"
+     ],
+     "prog": "Concentration, stratégies des firmes"
+    }
+   ]
+  },
+  {
+   "title": "Entreprises et marchés",
+   "stories": [
+    {
+     "eyebrow": "Pharmacie",
+     "title": "Sanofi paie 41 Md$ pour préparer l'après-Dupixent",
+     "text": [
+      "Sanofi rachète la biotech américaine Insmed à 175 $ par action, soit 41,0 Md$ (37,6 Md€). Il récupère notamment Brinsupri, un traitement d'une maladie respiratoire chronique, et Arikayce (Sanofi).",
+      "Dupixent représente 40 % du chiffre d'affaires de Sanofi, mais son brevet expire en 2031. L'annonce a fait bondir l'action de près de +10 % (Économix)."
+     ],
+     "why": "C'est la réponse classique à la « falaise des brevets » : acheter à l'extérieur la croissance que la recherche interne ne garantit pas à temps. Sanofi mise sur Brinsupri pour prendre le relais de Dupixent (Économix).",
+     "rep": 1,
+     "sources": [
+      "Économix",
+      "Sanofi (web)"
+     ],
+     "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000119312526473314/d130092dex991.htm",
+     "more": [
+      "<b>La logique du brevet.</b> Il accorde un monopole temporaire qui finance l'innovation ; à son expiration, les copies moins chères font chuter les ventes."
+     ],
+     "prog": "Innovation, brevets, croissance externe"
+    },
+    {
+     "img": "img/2026-11-30/kospi.jpg",
+     "alt": "Un écran affiche l'indice KOSPI à Séoul",
+     "credit": "via myFT Daily Digest",
+     "eyebrow": "Marchés",
+     "title": "La tech rebondit, Séoul prépare un filet de sécurité",
+     "text": [
+      "Les valeurs technologiques remontent alors que la Corée du Sud prépare un fonds de soutien de 15 Md$ (myFT). Le KOSPI revient vers 5 000 points ; dans les premiers échanges, SK Hynix a pris +6,58 % et Samsung Electronics +3,02 % (Seoul Economic Daily).",
+      "La semaine dernière, le rebond de la tech a ranimé les marchés, mais le S&P 500 et le Nasdaq signent leur pire mois de novembre depuis 2008. Le CAC 40 a gagné +2,39 % sur la semaine, après −5,3 % la précédente (Aktionnaire)."
+     ],
+     "why": "Le fonds de stabilisation représente environ 0,5 % de la capitalisation du KOSPI : les analystes y voient surtout un filet psychologique, qui profiterait d'abord à Samsung et SK Hynix (Seoul Economic Daily).",
+     "rep": 2,
+     "sources": [
+      "myFT Daily Digest",
+      "Aktionnaire",
+      "Seoul Economic Daily (web)"
+     ],
+     "url": "https://en.sedaily.com/market/2026/11/30/kospi-eyes-return-to-5000-as-samsung-sk-hynix-jump-in",
+     "prog": "Marchés financiers, bulles, intervention publique"
+    },
+    {
+     "eyebrow": "Distribution",
+     "title": "Les distributeurs font front commun avant les négociations",
+     "text": [
+      "Les négociations annuelles entre grande distribution et industriels commencent demain. Carrefour, E.Leclerc, Les Mousquetaires, Coopérative U et Auchan ont écrit à une cinquantaine de multinationales, dont Coca-Cola, Haribo et Nestlé (Aktionnaire).",
+      "Les industriels réclament des hausses de 4 à 12 % ; les distributeurs veulent les contenir."
+     ],
+     "why": "Ces négociations fixent les prix en rayon pour l'année : elles pèsent sur l'inflation alimentaire et sur le partage des marges entre producteurs, industriels et distributeurs.",
+     "rep": 1,
+     "sources": [
+      "Aktionnaire"
+     ],
+     "prog": "Formation des prix, pouvoir de marché, concurrence imparfaite"
+    }
+   ]
+  },
+  {
+   "title": "Monde : l'Espagne bascule, Washington interroge Nvidia",
+   "stories": [
+    {
+     "img": "img/2026-11-30/espagne.jpg",
+     "alt": "Alberto Núñez Feijóo salue ses partisans, drapeaux espagnols en arrière-plan",
+     "credit": "Thomas Coex, AFP/Getty Images, via Aktionnaire",
+     "eyebrow": "Espagne",
+     "title": "Sánchez battu, la droite aura besoin de Vox",
+     "text": [
+      "Après huit ans au pouvoir, Pedro Sánchez a perdu les législatives qu'il avait lui-même convoquées (Aktionnaire). Le Parti populaire d'Alberto Núñez Feijóo obtient 134 sièges et 32,94 % des voix, le PSOE 116 et Vox 52, contre 33 en 2023 (CNN en español, résultats quasi définitifs).",
+      "PP et Vox totalisent 186 sièges, au-delà de la majorité absolue de 176. Feijóo préfère un soutien parlementaire de Vox à une coalition, pour limiter son influence (Aktionnaire)."
+     ],
+     "why": "Le poids électoral de l'extrême droite renforce son pouvoir de négociation (Aktionnaire). Ce scrutin ouvre une série d'élections européennes importantes dans les mois à venir.",
+     "rep": 1,
+     "sources": [
+      "Aktionnaire",
+      "CNN en español (web)"
+     ],
+     "url": "https://cnnespanol.cnn.com/2026/11/29/espana/live-news/elecciones-en-vivo-sanchez-feijoo-abascal-colau-resultados-orix",
+     "prog": "Union européenne, populismes, économie politique"
+    },
+    {
+     "img": "img/2026-11-30/huang-congres.jpg",
+     "alt": "Jensen Huang entouré de journalistes au Capitole",
+     "credit": "Graeme Sloan, Bloomberg, via Aktionnaire",
+     "eyebrow": "États-Unis",
+     "title": "Jensen Huang face au Congrès",
+     "text": [
+      "Rétabli le 23 novembre comme PDG de Nvidia, Jensen Huang s'exprime mardi à la conférence annuelle du groupe, puis devant le Congrès mardi et jeudi (Aktionnaire). Jeudi 3 décembre, il sera le seul témoin d'une audition de la commission bancaire du Sénat sur les contrôles à l'exportation de puces (Sénat américain).",
+      "Le conseil d'administration recrute un directeur de la conformité rattaché au comité de gouvernance et coopère avec les enquêtes en cours (Nvidia, déclaration à la SEC)."
+     ],
+     "why": "Les élus veulent savoir si des puces ont été détournées vers la Chine via Megaspeed, une société de Singapour liée à la famille de Huang, qui dément (Washington Times). La gouvernance de la première capitalisation mondiale est en jeu.",
+     "rep": 2,
+     "sources": [
+      "Aktionnaire",
+      "myFT Daily Digest",
+      "Sénat américain (web)",
+      "SEC (web)"
+     ],
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+     "prog": "Gouvernance d'entreprise, rivalité sino-américaine"
+    },
+    {
+     "eyebrow": "Fed",
+     "title": "Les chiffres de l'emploi américain attendus vendredi",
+     "text": [
+      "Les créations d'emplois de novembre aux États-Unis paraissent vendredi. En octobre, le chômage n'était que de 4,1 % (Aktionnaire).",
+      "Le FT se demande si ces données apaiseront les appels à une hausse des taux (myFT)."
+     ],
+     "why": "Un marché du travail trop dynamique pousserait la Fed à relever ses taux pour freiner l'inflation ; des chiffres faibles l'en dissuaderaient.",
+     "rep": 2,
+     "sources": [
+      "Aktionnaire",
+      "myFT Daily Digest"
+     ],
+     "prog": "Politique monétaire, courbe de Phillips"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  [
+   "Justice",
+   "La cour d'appel de Paris rend aujourd'hui sa décision dans l'affaire du financement libyen ; le parquet a requis sept ans de prison ferme contre Nicolas Sarkozy (Aktionnaire, Euronews)."
+  ],
+  [
+   "Transport aérien",
+   "CGT et FO appellent à quatre jours de grève à Roissy et Orly du 17 au 20 décembre ; ils demandent +20 % sur l'indemnité de transport et une prime carburant de 1 000 € (Économix)."
+  ],
+  [
+   "Présidentielle 2027",
+   "Édouard Philippe chute à 8 % dans un sondage et se fait doubler par David Lisnard, troisième (Aktionnaire)."
+  ],
+  [
+   "Immobilier",
+   "Les copropriétaires de la tour Montparnasse présentent un nouveau projet de rénovation à environ 400 M€, un coût contesté par certains qui l'estiment à 760 M€ (Aktionnaire)."
+  ],
+  [
+   "Consommation",
+   "GTA VI dépasse le million d'exemplaires physiques vendus en France, deuxième meilleur lancement physique de l'histoire ; E.Leclerc le vendait 60 € contre 79,90 € en ligne (Aktionnaire)."
+  ],
+  [
+   "Distribution",
+   "Abercrombie & Fitch publie son 16e trimestre consécutif de hausse des ventes et relève ses objectifs (Aktionnaire)."
+  ],
+  [
+   "Automobile",
+   "Les ventes de Nissan chutent de −67 %, plombées par le ralentissement brutal en Chine (Aktionnaire)."
+  ]
+ ],
+ "good": "Les taux d'emprunt français reculent : le 10 ans est passé de 5,07 % le 22 octobre, son plus haut depuis 2002, à 4,72 % le 27 novembre (Aktionnaire).",
+ "map": {
+  "start": "rec",
+  "nodes": [
+   {
+    "id": "rec",
+    "x": 200,
+    "y": 34,
+    "l": [
+     "France en",
+     "récession technique"
+    ],
+    "t": "Le point de départ",
+    "d": "Deux trimestres de recul du PIB, après la révision du deuxième (Insee)."
+   },
+   {
+    "id": "emploi",
+    "x": 100,
+    "y": 122,
+    "l": [
+     "Emploi salarié",
+     "−0,3 % sur un an"
+    ],
+    "t": "Le marché du travail",
+    "d": "Chômage attendu à 9,2 % en 2027 par la Commission européenne."
+   },
+   {
+    "id": "deficit",
+    "x": 300,
+    "y": 122,
+    "l": [
+     "Déficit public",
+     "à 5,6 % du PIB"
+    ],
+    "t": "Les comptes",
+    "d": "Loin de la cible initiale de 4,7 % pour 2026."
+   },
+   {
+    "id": "demande",
+    "x": 100,
+    "y": 222,
+    "l": [
+     "Croissance 2027",
+     "de 0,1 à 0,3 %"
+    ],
+    "t": "La demande",
+    "d": "Loin de l'objectif de 1 % du gouvernement."
+   },
+   {
+    "id": "sp",
+    "x": 300,
+    "y": 222,
+    "l": [
+     "S&P : perspective",
+     "négative"
+    ],
+    "t": "Le signal",
+    "d": "Les trois grandes agences envisagent une dégradation."
+   },
+   {
+    "id": "effort",
+    "x": 100,
+    "y": 322,
+    "l": [
+     "Effort 2027 :",
+     "au moins 56 Md€"
+    ],
+    "t": "La facture",
+    "d": "Contre 43 Md€ prévus, selon Aktionnaire."
+   },
+   {
+    "id": "taux",
+    "x": 300,
+    "y": 322,
+    "l": [
+     "Taux à 10 ans",
+     "4,72 %"
+    ],
+    "t": "Le répit",
+    "d": "Recul depuis 5,07 % en octobre ; la Grèce emprunte à 4,15 %."
+   },
+   {
+    "id": "regle",
+    "x": 200,
+    "y": 414,
+    "l": [
+     "Règle d'or et",
+     "consolidation"
+    ],
+    "t": "La réponse",
+    "d": "Rassurer les marchés sans étouffer une économie en récession."
+   }
+  ],
+  "edges": [
+   [
+    "rec",
+    "emploi"
+   ],
+   [
+    "rec",
+    "deficit"
+   ],
+   [
+    "emploi",
+    "demande"
+   ],
+   [
+    "deficit",
+    "sp"
+   ],
+   [
+    "demande",
+    "effort"
+   ],
+   [
+    "sp",
+    "taux"
+   ],
+   [
+    "effort",
+    "regle"
+   ],
+   [
+    "taux",
+    "regle"
+   ]
+  ]
+ },
+ "dossiers": [
+  {
+   "eyebrow": "Dette publique",
+   "title": "La leçon grecque : l'austérité a-t-elle payé ?",
+   "q": "Quinze ans après sa quasi-faillite, la Grèce emprunte moins cher que la France. Son redressement prouve-t-il l'efficacité de l'austérité ?",
+   "steps": [
+    [
+     "La crise",
+     "Un État au bord du défaut.",
+     "Au début des années 2010, Athènes appelle le FMI et ses partenaires européens à l'aide."
+    ],
+    [
+     "La contrepartie",
+     "Prêts contre réformes.",
+     "Retraites, baisse des dépenses, privatisations, lutte contre la fraude fiscale."
+    ],
+    [
+     "L'excédent",
+     "Encaisser plus que l'on ne dépense.",
+     "Excédent primaire de 5,1 % du PIB en 2025, remboursements anticipés de 13 Md€ en 2026."
+    ],
+    [
+     "L'inflation",
+     "Un allié discret.",
+     "5,7 % sur un an en octobre : le PIB nominal gonfle, le ratio dette/PIB baisse."
+    ],
+    [
+     "Le résultat",
+     "La confiance revenue.",
+     "Dette vers 136 % du PIB fin 2026, taux à 10 ans de 4,15 % contre 4,73 % pour la France."
+    ]
+   ],
+   "split": [
+    [
+     "Un modèle à suivre",
+     "La discipline budgétaire et les réformes ont restauré la crédibilité : les marchés récompensent la trajectoire, pas le niveau de dette."
+    ],
+    [
+     "Un succès au prix fort",
+     "Le PIB grec s'est effondré pendant la crise, le salaire moyen reste le deuxième plus faible de l'UE et l'inflation fait une partie du travail aux dépens des ménages."
+    ]
+   ],
+   "refs": [
+    "<b>Olivier Blanchard et Daniel Leigh.</b> FMI, 2013 : les multiplicateurs budgétaires ont été sous-estimés pendant la crise, l'austérité a plus pesé sur la croissance que prévu.",
+    "<b>Alberto Alesina.</b> L'austérité « expansionniste » : une consolidation par la baisse des dépenses peut restaurer la confiance.",
+    "<b>Carmen Reinhart et Kenneth Rogoff.</b> This Time Is Different (2009) : l'histoire des défauts souverains et de l'érosion de la dette par l'inflation.",
+    "<b>Olivier Blanchard.</b> La soutenabilité dépend de l'écart entre taux d'intérêt et croissance nominale."
+   ],
+   "accroche": "Le 30 novembre 2026, la France entre en récession technique tandis que la Grèce, sauvée de la faillite en 2010, emprunte à 4,15 % à dix ans, moins cher que Paris.",
+   "sujets": [
+    "L'austérité budgétaire est-elle efficace ?",
+    "L'inflation est-elle une solution au surendettement public ?",
+    "Comment un État restaure-t-il sa crédibilité financière ?"
+   ]
+  },
+  {
+   "eyebrow": "Politique industrielle",
+   "title": "Faut-il accueillir les usines chinoises ?",
+   "q": "BYD veut racheter l'usine de Hambach pour produire en France. Une implantation qui préserve des emplois ou une manière de contourner la protection européenne ?",
+   "steps": [
+    [
+     "La protection",
+     "L'UE taxe les voitures électriques chinoises.",
+     "Des droits de douane pour compenser les subventions de Pékin."
+    ],
+    [
+     "Le contournement",
+     "Produire à l'intérieur du marché.",
+     "Une usine dans l'UE évite les droits à l'importation."
+    ],
+    [
+     "L'offre",
+     "Un site et des emplois.",
+     "BYD négocie Hambach et promet de préserver le millier d'emplois."
+    ],
+    [
+     "Le doute",
+     "Fabriquer ou assembler ?",
+     "Le risque d'un simple montage de pièces importées de Chine."
+    ],
+    [
+     "La riposte",
+     "Sécuriser les intrants.",
+     "Stocks stratégiques de minerais critiques, 85 % du samarium de l'UE venant de Chine."
+    ]
+   ],
+   "split": [
+    [
+     "Une chance",
+     "Emplois préservés, transfert de savoir-faire et production de voitures électriques abordables sur le sol européen."
+    ],
+    [
+     "Un cheval de Troie",
+     "Faible valeur ajoutée locale, dépendance technologique accrue et concurrence frontale pour les constructeurs européens."
+    ]
+   ],
+   "refs": [
+    "<b>Robert Mundell.</b> 1957 : la mobilité des capitaux peut se substituer au commerce ; les barrières douanières suscitent des investissements directs.",
+    "<b>Friedrich List.</b> Le protectionnisme éducateur pour laisser grandir les industries naissantes.",
+    "<b>Dani Rodrik.</b> Une politique industrielle efficace repose sur la conditionnalité et l'évaluation.",
+    "<b>Paul Krugman.</b> Commerce stratégique : les rendements croissants justifient de disputer les industries clés."
+   ],
+   "accroche": "Fin novembre 2026, le chinois BYD entre en négociations exclusives pour racheter l'usine automobile de Hambach, en Moselle, et y produire pour le marché européen.",
+   "sujets": [
+    "Les investissements directs étrangers servent-ils toujours l'économie d'accueil ?",
+    "Le protectionnisme est-il de retour ?",
+    "Faut-il une politique industrielle européenne ?"
+   ]
+  }
+ ],
+ "flash": [
+  [
+   "−0,2 %",
+   "PIB français",
+   "Recul au troisième trimestre, après un deuxième trimestre révisé en très léger recul : récession technique."
+  ],
+  [
+   "5,6 %",
+   "Déficit public",
+   "Niveau atteint au troisième trimestre, contre une cible initiale de 4,7 % pour 2026 (Aktionnaire)."
+  ],
+  [
+   "4,72 %",
+   "Taux français à 10 ans",
+   "Le 27 novembre, contre 5,07 % le 22 octobre (Aktionnaire)."
+  ],
+  [
+   "4,15 %",
+   "Taux grec à 10 ans",
+   "Contre 4,37 % pour l'Italie et 4,73 % pour la France (Économix)."
+  ],
+  [
+   "5,1 %",
+   "Excédent primaire grec",
+   "En 2025, avant paiement des intérêts de la dette (Économix)."
+  ],
+  [
+   "134",
+   "Sièges du PP",
+   "Contre 116 pour le PSOE et 52 pour Vox ; majorité absolue à 176 (CNN en español)."
+  ],
+  [
+   "41 Md$",
+   "Sanofi-Insmed",
+   "Soit 175 $ par action ; Dupixent pèse 40 % du chiffre d'affaires de Sanofi."
+  ],
+  [
+   "85 %",
+   "Samarium chinois",
+   "Part de la Chine dans le samarium utilisé par l'UE (Économix)."
+  ],
+  [
+   "4 à 12 %",
+   "Hausses demandées",
+   "Ce que réclament les industriels à la grande distribution (Aktionnaire)."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Qu'est-ce qu'une récession technique ?",
+   "o": [
+    "Un trimestre de recul du PIB",
+    "Deux trimestres consécutifs de recul du PIB",
+    "Un an de chômage en hausse",
+    "Une inflation négative"
+   ],
+   "a": 1,
+   "e": "Deux trimestres consécutifs de contraction du PIB, le cas de la France aux deuxième et troisième trimestres 2026."
+  },
+  {
+   "q": "Quelle note S&P a-t-elle maintenue pour la France ?",
+   "o": [
+    "AA",
+    "AA−",
+    "A+",
+    "BBB"
+   ],
+   "a": 2,
+   "e": "A+, mais avec une perspective abaissée de stable à négative."
+  },
+  {
+   "q": "À combien la dette grecque devrait-elle tomber fin 2026 ?",
+   "o": [
+    "Environ 110 % du PIB",
+    "Environ 120 % du PIB",
+    "Environ 136 % du PIB",
+    "Environ 180 % du PIB"
+   ],
+   "a": 2,
+   "e": "Environ 136 %, contre près de 210 % en 2020 ; 110 % est l'objectif pour 2030."
+  },
+  {
+   "q": "Pourquoi l'inflation aide-t-elle à réduire le ratio dette/PIB ?",
+   "o": [
+    "Elle réduit le montant de la dette",
+    "Elle gonfle le PIB nominal et certaines recettes fiscales",
+    "Elle fait baisser les taux d'intérêt",
+    "Elle annule les intérêts dus"
+   ],
+   "a": 1,
+   "e": "Le dénominateur, le PIB en euros courants, augmente, ainsi que les recettes de TVA."
+  },
+  {
+   "q": "Combien de sièges faut-il pour la majorité absolue au Congrès espagnol ?",
+   "o": [
+    "150",
+    "176",
+    "186",
+    "200"
+   ],
+   "a": 1,
+   "e": "176 sur 350 ; PP et Vox en totalisent 186."
+  },
+  {
+   "q": "Pourquoi Sanofi rachète-t-il Insmed ?",
+   "o": [
+    "Pour entrer en Bourse aux États-Unis",
+    "Pour préparer l'expiration du brevet de Dupixent en 2031",
+    "Pour fabriquer des vaccins",
+    "Pour réduire sa dette"
+   ],
+   "a": 1,
+   "e": "Dupixent pèse 40 % de son chiffre d'affaires ; Insmed apporte Brinsupri."
+  },
+  {
+   "q": "Quelle usine BYD veut-il racheter en France ?",
+   "o": [
+    "Flins",
+    "Douai",
+    "Hambach",
+    "Sochaux"
+   ],
+   "a": 2,
+   "e": "Hambach, en Moselle, construite pour la Smart et exploitée par Ineos."
+  },
+  {
+   "q": "Quelle part du samarium utilisé dans l'UE vient de Chine ?",
+   "o": [
+    "35 %",
+    "55 %",
+    "70 %",
+    "85 %"
+   ],
+   "a": 3,
+   "e": "85 %, d'où le projet de stocks stratégiques confié à la Caisse des dépôts."
+  }
+ ],
+ "colle": {
+  "title": "La dette publique française est-elle encore soutenable ?",
+  "parts": [
+   [
+    "Les signaux d'alerte se multiplient",
+    [
+     "Récession technique, déficit à 5,6 % du PIB, perspective négative chez S&P et menace de dégradation par les trois agences",
+     "Blanchard : quand la croissance cale, l'écart entre taux et croissance se dégrade et la dette s'auto-entretient"
+    ]
+   ],
+   [
+    "Mais la France garde des atouts que les marchés reconnaissent",
+    [
+     "Taux à 10 ans revenu de 5,07 % à 4,72 %, épargne abondante, appartenance à la zone euro",
+     "Reinhart et Rogoff : un pays qui emprunte dans sa monnaie et dont la banque centrale peut agir (TPI) fait rarement défaut"
+    ]
+   ],
+   [
+    "La soutenabilité dépend d'une trajectoire crédible plus que d'un seuil",
+    [
+     "L'exemple grec : excédent primaire de 5,1 % et confiance restaurée, mais au prix d'une forte austérité et d'une inflation élevée",
+     "Blanchard et Leigh : consolider en récession est coûteux ; d'où l'intérêt d'une règle pluriannuelle crédible plutôt que d'un choc immédiat"
+    ]
+   ]
+  ]
+ },
+ "matrix": {
+  "cols": [
+   "Aktionnaire",
+   "Économix",
+   "myFT Daily Digest",
+   "Reuters via Boursorama",
+   "Euronews",
+   "Greek City Times",
+   "CNN en español",
+   "Sanofi",
+   "BYD",
+   "Seoul Economic Daily",
+   "Sénat américain",
+   "SEC"
+  ],
+  "rows": [
+   [
+    "Récession et notation de la France",
+    [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Nvidia et Jensen Huang",
+    [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   ],
+   [
+    "Rebond de la tech, fonds coréen",
+    [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    "Emploi américain et Fed",
+    [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Taxe sur les détenus",
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Grèce, dette et taux",
+    [
+     0,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Élections en Espagne",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Sanofi-Insmed",
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "BYD à Hambach",
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Procès Sarkozy",
+    [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Minerais critiques",
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Thales-Lumibird",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "Aktionnaire",
+   "newsletter, lun. 30",
+   "Récession et S&P, marchés, Espagne, Thales-Lumibird, Nvidia, Sarkozy, emploi américain, négociations commerciales, brèves"
+  ],
+  [
+   "Économix (Cosmos Finance)",
+   "newsletter, lun. 30",
+   "Grèce et dette, BYD, minerais critiques, Sanofi, prisons, grève ADP, data centers, allègements de charges"
+  ],
+  [
+   "myFT Daily Digest",
+   "newsletter, lun. 30",
+   "Fonds coréen et tech, IA et cabinets d'avocats, DeepMind, Nvidia à Washington, BCE, emploi américain"
+  ],
+  [
+   "Reuters via Boursorama",
+   "web, 27 nov.",
+   "Révision du deuxième trimestre, récession technique, acquis de croissance"
+  ],
+  [
+   "CNN en español",
+   "web, 29-30 nov.",
+   "Résultats des législatives espagnoles"
+  ],
+  [
+   "Sanofi",
+   "web, communiqué",
+   "Prix et contenu du rachat d'Insmed"
+  ],
+  [
+   "BYD",
+   "web, 24 nov.",
+   "Négociations exclusives pour l'usine de Hambach"
+  ],
+  [
+   "Seoul Economic Daily",
+   "web, 30 nov.",
+   "KOSPI, Samsung et SK Hynix, fonds de stabilisation"
+  ],
+  [
+   "Euronews",
+   "web, sept. et mai 2026",
+   "Taux grecs sous les taux français, calendrier du procès Sarkozy"
+  ],
+  [
+   "Greek City Times",
+   "web, 19 nov.",
+   "Inflation grecque à 5,7 %, rang dans l'UE"
+  ],
+  [
+   "Sénat américain",
+   "web, commission bancaire",
+   "Audition de Jensen Huang le 3 décembre"
+  ],
+  [
+   "SEC",
+   "web, 23 nov.",
+   "Déclaration de Nvidia sur le retour de Jensen Huang"
+  ]
+ ],
+ "ia": {
+  "toc": "DeepMind attribue ses progrès à l'auto-amélioration, Jensen Huang devant le Sénat, et le débat sur ce que rapportent vraiment les data centers.",
+  "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+  "signalTitle": "Quand l'IA travaille sur l'IA",
+  "signal": [
+   {
+    "eyebrow": "Recherche · Google",
+    "title": "DeepMind dit que ses modèles s'améliorent en partie seuls",
+    "text": [
+     "Koray Kavukcuoglu, qui dirige Google DeepMind, a déclaré au Financial Times que le récent saut de capacités de Gemini venait en partie de l'auto-amélioration, des systèmes d'IA aidant à perfectionner les suivants, sous contrôle humain. Selon lui, ce succès a remis Google en tête de l'IA de pointe (myFT).",
+     "Il n'a pas précisé quelle part du processus est automatisée ni publié de données mesurant cet apport (Startup Fortune). Dans un podcast le 19 novembre, il expliquait que des agents pilotent une partie du calcul et lancent des expériences pour les prochains Gemini, mais que le laboratoire reste loin d'une auto-amélioration complète (MLQ)."
+    ],
+    "why": "Si l'IA accélère réellement la recherche en IA, le rythme des sorties pourrait encore s'accélérer et creuser l'écart entre les laboratoires qui disposent du plus de calcul. Pour l'instant, l'affirmation reste invérifiable de l'extérieur.",
+    "sources": [
+     "myFT Daily Digest",
+     "MLQ (web)",
+     "Startup Fortune (web)"
+    ],
+    "url": "https://mlq.ai/news/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run/"
+   },
+   {
+    "img": "img/2026-11-30/huang.jpg",
+    "alt": "Portrait de Jensen Huang, PDG de Nvidia",
+    "credit": "via myFT Daily Digest",
+    "eyebrow": "Industrie · puces",
+    "title": "Semaine à haut risque pour Nvidia",
+    "text": [
+     "Rétabli PDG le 23 novembre, Jensen Huang parle mardi à la conférence annuelle de Nvidia avant d'être interrogé par le Congrès (Aktionnaire). Jeudi, la commission bancaire du Sénat l'entend sur les contrôles américains à l'exportation de puces (Sénat américain).",
+     "Les élus cherchent à savoir si des puces ont été détournées vers la Chine via Megaspeed, une société de Singapour liée à la famille de Huang, qui dément (Washington Times). Nvidia recrute un directeur de la conformité (déclaration à la SEC)."
+    ],
+    "why": "L'audition intervient alors que Washington durcit l'accès de la Chine à la puissance de calcul. Les marchés asiatiques parient pourtant sur les puces : SK Hynix a pris +6,58 % lundi matin à Séoul (Seoul Economic Daily).",
+    "sources": [
+     "Aktionnaire",
+     "myFT Daily Digest",
+     "Sénat américain (web)",
+     "Washington Times (web)"
+    ],
+    "url": "https://www.washingtontimes.com/news/2026/nov/23/sen-tim-scott-announces-hearing-nvidia-ceo-jensen-huang-amid-scandal/"
+   },
+   {
+    "eyebrow": "Infrastructures · France",
+    "title": "Data centers : beaucoup de mégawatts, peu d'emplois",
+    "text": [
+     "Selon France Datacenter, la filière représentait 67 000 emplois directs, indirects et induits en 2025, et un centre de 100 mégawatts pourrait rapporter 6,6 M€ de recettes fiscales par an. Les data centers consomment déjà environ 2 % de l'électricité française (Économix).",
+     "En phase d'exploitation, un site de 100 MW emploie une cinquantaine de personnes en direct selon la Direction générale des entreprises (Journal du Net)."
+    ],
+    "why": "Les milliards investis dans l'IA en France créent surtout des emplois pendant la construction ; la valeur durable dépend de qui exploite les serveurs et des usages qu'on y fait tourner.",
+    "sources": [
+     "Économix",
+     "Journal du Net (web)"
+    ],
+    "url": "https://www.journaldunet.com/intelligence-artificielle/1557553-data-centers-la-france-accueille-la-puissance-de-l-ia-mais-ou-va-la-valeur/"
+   }
+  ],
+  "models": [
+   {
+    "name": "Mellum2.1 Instruct",
+    "maker": "JetBrains",
+    "date": "25 nov.",
+    "access": "Poids ouverts. Modèle de code qui répond directement, sans chaîne de raisonnement, pensé pour les agents de programmation.",
+    "price": "Gratuit (poids ouverts)"
+   },
+   {
+    "name": "Sakana Namazu Small",
+    "maker": "Sakana AI",
+    "date": "25 nov.",
+    "access": "Annoncé. 30 milliards de paramètres, basé sur Nemotron 3 Nano, pour la recherche sur le web et les longs documents ; version sur site prévue, détails en décembre.",
+    "price": "Non communiqué"
+   },
+   {
+    "name": "Hy3D 3.6",
+    "maker": "Tencent",
+    "date": "27 nov.",
+    "access": "Génération d'objets 3D aux géométries plus nettes et matériaux plus précis, via Tencent Cloud TokenHub.",
+    "price": "Non communiqué"
+   },
+   {
+    "name": "Qwen-Audio-3.1",
+    "maker": "Alibaba",
+    "date": "27 nov.",
+    "access": "Mise à jour multilingue du modèle de parole, centrée sur les dialectes chinois ; modalités d'accès non vérifiées.",
+    "price": "Non communiqué"
+   },
+   {
+    "name": "GPT-6.2 Astra et Sol",
+    "maker": "OpenAI",
+    "date": "18 nov.",
+    "access": "ChatGPT (offres payantes) et API ; limites d'usage corrigées le 26 novembre.",
+    "price": "Sol : 2 $ / 10 $ par million de jetons (API)"
+   },
+   {
+    "name": "Claude Fable 5.2",
+    "maker": "Anthropic",
+    "date": "9 nov.",
+    "access": "Claude (offres payantes), Claude Code et API ; contexte d'un million de jetons.",
+    "price": "8 $ / 40 $ par million de jetons"
+   }
+  ],
+  "claudeTitle": "Outils",
+  "claude": [
+   {
+    "k": "Claude Code",
+    "t": "Une revue de code structurée, sans clé d'API en plus",
+    "d": "Alibaba publie en open source Open Code Review, l'outil interne qui relit le code de ses développeurs depuis deux ans. En mode délégation, c'est votre assistant actuel qui fait la revue en suivant le pipeline d'OCR, avec votre abonnement existant : il passe tous les fichiers modifiés et pointe chaque problème à la ligne près. Nécessite Git 2.41 ou plus (README).",
+    "cmd": "npx skills add alibaba/open-code-review",
+    "cmdLabel": "Terminal"
+   },
+   {
+    "k": "Google Stitch",
+    "t": "Les skills de design de Stitch dans Claude Code",
+    "d": "Google publie une bibliothèque de skills pour Stitch, son outil de maquettes d'interface, au format ouvert Agent Skills : conception, construction de composants et utilitaires. Utile pour passer d'une maquette à une vraie interface sans tout recoder (README).",
+    "cmd": "npx plugins add google-labs-code/stitch-skills --scope project --target claude-code",
+    "cmdLabel": "Terminal"
+   }
+  ],
+  "repos": [
+   {
+    "name": "alibaba/open-code-review",
+    "stars": "57,3 k",
+    "week": "+1 958 cette semaine",
+    "lang": "Go",
+    "what": "Un outil en ligne de commande qui lit les diffs Git et produit des commentaires de revue précis à la ligne, en combinant un pipeline déterministe et un agent.",
+    "why": "Selon Alibaba, à modèle égal, il trouve des défauts avec plus de précision qu'un assistant généraliste en consommant environ neuf fois moins de jetons. La commande ocr scan audite aussi un dossier entier.",
+    "cmd": "npm install -g @alibaba-group/open-code-review"
+   },
+   {
+    "name": "meta/astryx",
+    "stars": "33,9 k",
+    "week": "+1 803 cette semaine",
+    "lang": "TypeScript",
+    "what": "Le système de design de Meta, utilisé par plus de 13 000 applications internes, publié en open source : plus de 150 composants React accessibles, thèmes et mode sombre.",
+    "why": "Pour donner à une application qu'on construit une interface propre et cohérente ; la commande init enregistre le guide dans CLAUDE.md pour que l'assistant l'utilise correctement. En bêta, React 19 requis.",
+    "cmd": "npx @astryxdesign/cli init"
+   },
+   {
+    "name": "HKUDS/CLI-Anything",
+    "stars": "68,4 k",
+    "week": "tendance du jour",
+    "lang": "Python",
+    "what": "Un catalogue de commandes qui rendent des logiciels pilotables par un assistant : Zotero, Obsidian, Calibre, QGIS, MuseScore et d'autres.",
+    "why": "Pour automatiser des tâches réelles dans ses propres logiciels, par exemple classer une bibliothèque Zotero ou des notes Obsidian, depuis Claude Code.",
+    "cmd": "pip install cli-anything-hub"
+   }
+  ],
+  "briefs": [
+   [
+    "ChatGPT",
+    "L'assistant d'OpenAI fête ses quatre ans : il a été lancé le 30 novembre 2022 (Aktionnaire)."
+   ],
+   [
+    "Droit",
+    "Aux États-Unis, des investisseurs retardent des opérations de capital-investissement sur des cabinets d'avocats, en attendant des garanties sur leur adaptation à l'IA, notamment leur facturation (myFT)."
+   ],
+   [
+    "Royaume-Uni",
+    "Les dépenses des entreprises en logiciels et en recherche relancent l'espoir d'un rebond de la productivité, à la surprise des économistes (myFT)."
+   ],
+   [
+    "Univer",
+    "Le kit open source Univer permet d'intégrer tableur et documents éditables dans sa propre application, avec des API pour les agents ; 32,2 k étoiles sur GitHub (GitHub)."
+   ],
+   [
+    "Finance",
+    "La Banque d'Angleterre cite une estimation de JP Morgan de 4 100 Md$ de dépenses d'IA financées par la dette entre 2026 et 2030 et alerte sur les risques pour la stabilité financière (Computing)."
+   ]
+  ],
+  "sources": [
+   [
+    "myFT Daily Digest",
+    "newsletter, 30 nov.",
+    "DeepMind, Nvidia, IA et cabinets d'avocats, productivité britannique"
+   ],
+   [
+    "MLQ",
+    "web, 29 nov.",
+    "Propos de Koray Kavukcuoglu sur l'auto-amélioration"
+   ],
+   [
+    "Startup Fortune",
+    "web, 29 nov.",
+    "Absence de données chiffrées de DeepMind"
+   ],
+   [
+    "Sénat américain",
+    "web, commission bancaire",
+    "Audition de Jensen Huang le 3 décembre"
+   ],
+   [
+    "Washington Times",
+    "web, 23 nov.",
+    "Contexte de l'audition, Megaspeed"
+   ],
+   [
+    "Journal du Net",
+    "web, nov.",
+    "Emplois d'un data center en exploitation"
+   ],
+   [
+    "GitHub",
+    "web, 30 nov.",
+    "Dépôts en vogue, README d'Open Code Review, Stitch, Astryx, CLI-Anything, Univer"
+   ],
+   [
+    "NoCode MBA",
+    "web, 30 nov.",
+    "Suivi des sorties de modèles de novembre"
+   ],
+   [
+    "Computing",
+    "web, oct.",
+    "Alerte de la Banque d'Angleterre sur le financement de l'IA"
+   ]
+  ]
+ }
+}
