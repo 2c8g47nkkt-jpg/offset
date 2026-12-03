@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-03",
+  "label": "Jeudi 3 décembre 2026",
+  "period": "2 au 3 décembre",
+  "sourcesCount": 3,
+  "countLabel": "3 newsletters + 12 sources web",
+  "hero": {
+    "img": "img/2026-12-03/huang.jpg",
+    "alt": "Jensen Huang sur scène, devant le logo vert de Nvidia",
+    "credit": "via myFT Daily Digest",
+    "eyebrow": "À la une",
+    "title": "Jensen Huang reconnaît que des puces Nvidia ont fini en Chine",
+    "lede": "Entendu à huis clos par deux commissions de la Chambre, le patron de Nvidia a admis pour la première fois que des puces de son groupe avaient été détournées vers la Chine, malgré les contrôles à l'exportation. À Bruxelles, Marco Rubio avertit que la guerre en Ukraine risque de « métastaser », pendant que l'Europe cherche 70 milliards d'euros pour financer Kiev en 2027."
+  },
+  "brief": [
+    ["États-Unis", "Jensen Huang admet devant le Congrès que des puces Nvidia ont été passées en contrebande vers la Chine ; le Nasdaq recule (myFT, FT Newswrap, CNBC)."],
+    ["Ukraine", "Marco Rubio avertit l'Otan que la guerre risque de s'étendre à d'autres pays ; des missiles russes tombent en Pologne (FT Newswrap)."],
+    ["Europe", "Bruxelles veut couvrir les deux tiers du trou de 70 Md€ du budget ukrainien de 2027, dont un prêt de 45 Md€ (FT Newswrap, Brussels Times)."],
+    ["Dette", "La Grèce emprunte désormais moins cher que la France, malgré une dette plus lourde (HyperTextes, Euronews)."],
+    ["Défense", "Kiev ne reçoit en moyenne que 12 intercepteurs Patriot par mois face à environ 150 missiles balistiques russes (HyperTextes)."]
+  ],
+  "figures": [
+    {"v": "19 %", "l": "dette publique russe prévue en part du PIB, un record pour un pays longtemps fier de sa rigueur (FT Newswrap)", "dir": "up"},
+    {"v": "70 Md€", "l": "besoin de financement de l'Ukraine pour 2027 ; l'UE promet d'en couvrir les deux tiers (FT Newswrap)", "dir": "up"},
+    {"v": "12", "l": "intercepteurs Patriot reçus en moyenne chaque mois par Kiev, contre ≈ 150 missiles balistiques tirés par Moscou (HyperTextes)", "dir": "down"},
+    {"v": "−2 300", "l": "emplois perdus à Cologne : Ford met fin à un siècle de production automobile en Allemagne (FT Newswrap)", "dir": "down"}
+  ],
+  "themes": [
+    {
+      "title": "Nvidia, la puce et le pouvoir",
+      "stories": [
+        {
+          "img": "img/2026-12-03/capitole.jpg",
+          "alt": "Des élus républicains répondent aux journalistes dans un couloir du Capitole",
+          "credit": "via myFT Daily Digest",
+          "eyebrow": "États-Unis · Chine",
+          "title": "Huang concède la contrebande, le Congrès s'impatiente",
+          "text": [
+            "Entendu à huis clos par deux commissions de la Chambre, Jensen Huang a reconnu pour la première fois que des puces Nvidia avaient été détournées vers la Chine, selon les élus. Le président de la commission des affaires étrangères, Brian Mast, dénonce un « aveuglement volontaire » face aux risques de sécurité nationale (CNBC).",
+            "Dans sa déclaration écrite, Huang maintient que Nvidia n'a jamais vendu de puces restreintes à un client qu'il savait fraudeur. Il dit ne pas se rappeler combien de puces ont été vendues à Megaspeed, client singapourien sous enquête. Une grande partie des questions portait sur sa relation avec Alice Huang, que Washington soupçonne d'être une espionne chinoise (ABC News, CNBC)."
+          ],
+          "why": "Les contrôles à l'exportation de puces sont l'arme centrale de Washington dans la rivalité technologique avec Pékin. S'ils fuient, le Congrès peut durcir la loi : au moins quatre textes sur les exportations de puces sont en discussion. Le Nasdaq a reculé après l'audition (myFT).",
+          "rep": 2,
+          "sources": ["myFT Daily Digest", "FT Newswrap", "CNBC (web)", "ABC News (web)"],
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+          "more": [
+            "<b>Le rôle de l'avocat.</b> Tim Teter, directeur juridique de Nvidia, est à son tour visé ; un élu républicain lui reproche une « ignorance alarmante » (myFT).",
+            "<b>La réponse de Huang.</b> Il promet de « garder la sécurité nationale à l'esprit » et plaide pour accélérer le développement de l'IA (myFT, FT Newswrap)."
+          ],
+          "prog": "Rivalité sino-américaine, politique commerciale stratégique, puissance technologique"
+        },
+        {
+          "img": "img/2026-12-03/puces.jpg",
+          "alt": "Deux processeurs d'IA posés côte à côte sur fond sombre",
+          "credit": "via eWeek",
+          "eyebrow": "Concurrence",
+          "title": "L'IA grignote le fossé qui protège Nvidia",
+          "text": [
+            "La domination de Nvidia tient autant à la difficulté de se passer de ses puces qu'à leur puissance. Amazon a racheté la technologie de Decart, un logiciel qui optimise les modèles d'IA sur différentes puces, pour environ 7,5 Md$ selon Bloomberg ; Amazon n'a pas confirmé le prix (HyperTextes, eWeek).",
+            "OpenAI utilise de son côté ses propres modèles pour concevoir des processeurs, avec des gains d'optimisation allant jusqu'à 14 % sur certaines puces AMD (HyperTextes)."
+          ],
+          "why": "Les coûts de changement de fournisseur créent un verrouillage (« lock-in ») qui protège les marges d'un quasi-monopole. Si le logiciel rend les puces interchangeables, la concurrence redevient possible : c'est la notion de marché contestable de Baumol.",
+          "rep": 1,
+          "sources": ["HyperTextes", "eWeek (web)"],
+          "url": "https://www.eweek.com/news/amazon-decart-deal-trainium-nvidia/",
+          "prog": "Concurrence imparfaite, barrières à l'entrée, marchés contestables"
+        },
+        {
+          "eyebrow": "Finance",
+          "title": "OpenAI sous pression après l'introduction en Bourse d'Anthropic",
+          "text": [
+            "Les investisseurs d'OpenAI s'inquiètent de sa valorisation et de sa capacité à lever des fonds, maintenant qu'Anthropic a récolté plus de 100 Md$ lors de son introduction en Bourse (FT Newswrap).",
+            "L'opération du 19 novembre valorisait Anthropic autour de 1 500 Md$ ; l'action a ouvert à 111,50 $, +34 % au-dessus du prix d'introduction (NPR)."
+          ],
+          "why": "Une introduction en Bourse de cette taille fixe un prix de référence pour tout le secteur. Mais les deux groupes brûlent beaucoup de trésorerie en calcul informatique : la rentabilité devient le vrai test.",
+          "rep": 1,
+          "sources": ["FT Newswrap", "NPR (web)"],
+          "url": "https://www.nhpr.org/2026-11-19/ai-giant-anthropic-raises-more-than-100-billion-in-record-setting-ipo",
+          "prog": "Marchés financiers, valorisation, financement de l'innovation"
+        }
+      ]
+    },
+    {
+      "title": "Ukraine : la guerre et son financement",
+      "stories": [
+        {
+          "eyebrow": "Otan",
+          "title": "Rubio craint une guerre qui « métastase »",
+          "text": [
+            "Devant les ministres de l'Otan à Bruxelles, Marco Rubio a jugé que la guerre de la Russie contre l'Ukraine risquait de plus en plus de s'étendre à d'autres pays. Des missiles russes sont tombés en Pologne et des navires ont été attaqués par des drones dans les eaux roumaines (FT Newswrap).",
+            "L'administration Trump a discrètement abandonné l'idée d'offrir des accords d'affaires dans l'énergie et l'aérien pour inciter Moscou à arrêter la guerre, faute d'intérêt du Kremlin (FT Newswrap)."
+          ],
+          "why": "L'économie russe se dégrade : en 2027, Moscou dépensera près de 30 % de plus pour les intérêts de sa dette que pour la santé et l'éducation réunies, et la dette dépassera 19 % du PIB. Le budget 2027 prévoit un record de 17 100 milliards de roubles pour la défense (FT Newswrap, Meduza d'après Reuters).",
+          "rep": 1,
+          "sources": ["FT Newswrap", "Meduza (web)"],
+          "url": "https://meduza.io/en/news/2026/09/29/reuters-russia-is-budgeting-a-record-17-1-trillion-rubles-for-the-military-in-2027-while-cutting-planned-spending-on-welfare-education-and-healthcare",
+          "more": [
+            "<b>Côté ukrainien.</b> Les frappes russes sur les aciéries arrêtent la production pour la première fois depuis l'indépendance ; l'assurance de guerre du Lloyd's s'est « tarie » et Kiev prépare un fonds public d'assurance (FT Newswrap).",
+            "<b>Le carburant.</b> La Russie importe des volumes records d'essence, ses raffineries étant visées par l'Ukraine (FT Newswrap)."
+          ],
+          "prog": "Économie de guerre, soutenabilité de la dette, sanctions"
+        },
+        {
+          "img": "img/2026-12-03/patriot.jpg",
+          "alt": "Lanceur de missiles Patriot déployé dans une forêt en Pologne",
+          "credit": "Reuters, via PBS",
+          "eyebrow": "Défense",
+          "title": "Les États-Unis à court d'intercepteurs Patriot",
+          "text": [
+            "Après des mois de guerre avec l'Iran, Washington aurait consommé jusqu'aux deux tiers de ses réserves de certains intercepteurs, et il faudrait attendre 2029 pour les reconstituer (HyperTextes). Selon le CSIS, il faudra au moins trois ans pour revenir au niveau d'avant-guerre (NPR).",
+            "Moscou tire environ 150 missiles balistiques par mois ; Kiev reçoit en moyenne 12 intercepteurs. Le Pentagone retient une soixantaine d'intercepteurs déjà financés par les Européens (HyperTextes)."
+          ],
+          "why": "La guerre longue est d'abord une guerre de production. Lockheed Martin s'est engagé à porter la fabrication de PAC-3 MSE de 600 à 2 000 par an (NPR), mais l'effet ne se fera sentir qu'avec retard.",
+          "rep": 1,
+          "sources": ["HyperTextes", "NPR (web)"],
+          "url": "https://www.npr.org/2026/08/04/nx-s1-5919286/us-precision-missile-shortage",
+          "prog": "Base industrielle de défense, contraintes d'offre, autonomie stratégique européenne"
+        },
+        {
+          "eyebrow": "Union européenne",
+          "title": "Bruxelles cherche 70 milliards pour Kiev",
+          "text": [
+            "L'UE s'est engagée à couvrir les deux tiers du trou de 70 Md€ du budget ukrainien de 2027. Elle propose un prêt de 45 Md€ adossé au budget européen et offre de rembourser les prêts de pays tiers grâce aux revenus des avoirs russes gelés (FT Newswrap).",
+            "Le principal ne serait remboursé par Kiev qu'une fois les réparations de guerre versées par la Russie : jusqu'à 20 Md€ pour le budget général et 25 Md€ pour l'aide militaire (Brussels Times)."
+          ],
+          "why": "Certains États membres objectent ; Bruxelles espère un consensus au sommet des 17 et 18 décembre. Le précédent de décembre 2025 avait vu la Belgique, qui détient l'essentiel des avoirs via Euroclear, bloquer leur usage direct.",
+          "rep": 1,
+          "sources": ["FT Newswrap", "Brussels Times (web)"],
+          "url": "https://www.brusselstimes.com/2388415/eu-proposes-e45-billion-ukraine-loan-for-2027-amid-war-demands",
+          "prog": "Budget européen, endettement commun, solidarité européenne"
+        }
+      ]
+    },
+    {
+      "title": "Dettes, industrie, démographie",
+      "stories": [
+        {
+          "eyebrow": "Dette publique",
+          "title": "La Grèce passe devant la France",
+          "text": [
+            "La dette grecque, qui culminait à 210 % du PIB en 2020, pourrait passer sous 110 % d'ici 2030 ; celle de la France est autour de 120 % (HyperTextes). Athènes emprunte moins cher que Paris et l'Italie depuis avril (Euronews).",
+            "En septembre, le taux à dix ans grec était d'environ 4,28 %, contre 4,50 % pour la France (Euronews). La Grèce rembourse même par anticipation ses prêts de la crise."
+          ],
+          "why": "Le prix tient à la structure : la dette grecque, restructurée, est surtout détenue par des créanciers publics à taux bas et longues échéances, alors que la France se finance sur les marchés. Le coût social a été lourd : quinze ans d'austérité, des salaires parmi les plus faibles d'Europe (HyperTextes).",
+          "rep": 1,
+          "sources": ["HyperTextes", "Euronews (web)"],
+          "url": "https://fr.euronews.com/2026/11/26/la-grece-emprunte-desormais-a-moindre-cout-que-litalie-et-la-france",
+          "more": [
+            "<b>Le chiffre de stock.</b> Fin du premier trimestre, la dette grecque atteignait 143,5 % du PIB, contre 117,6 % pour la France (Euronews).",
+            "<b>La prime de risque.</b> Les marchés ne regardent pas seulement le niveau de dette mais la trajectoire et la crédibilité budgétaire."
+          ],
+          "prog": "Dette publique, prime de risque, politique budgétaire"
+        },
+        {
+          "eyebrow": "Industrie",
+          "title": "Ford quitte un siècle de production automobile allemande",
+          "text": [
+            "Ford met fin à cent ans de fabrication de voitures en Allemagne, avec la perte d'environ 2 300 emplois dans son usine de Cologne (FT Newswrap).",
+            "L'usine ne tournait plus qu'en une seule équipe depuis janvier 2026, pour produire les modèles électriques Explorer et Capri ; aucun modèle n'était prévu après 2030 (ingenieur.de)."
+          ],
+          "why": "Le déclin du site illustre les difficultés de l'industrie automobile européenne : demande de voitures électriques décevante, coûts élevés et concurrence chinoise.",
+          "rep": 1,
+          "sources": ["FT Newswrap", "ingenieur.de (web)"],
+          "url": "https://www.ingenieur.de/technik/fachbereiche/verkehr/ford-baut-kuenftig-mit-geely-was-die-china-allianz-fuer-koeln-bedeutet/",
+          "prog": "Désindustrialisation, compétitivité, transition énergétique"
+        },
+        {
+          "eyebrow": "Démographie",
+          "title": "La population américaine pourrait baisser",
+          "text": [
+            "Pour la première fois depuis plus d'un siècle, la population des États-Unis s'apprête à diminuer, conséquence de la politique migratoire de Donald Trump (FT Newswrap).",
+            "Le solde migratoire est passé de 2,7 millions à 1,3 million entre mi-2024 et mi-2025 ; le Bureau du recensement anticipe 321 000 en 2026 (Economic Strategy Group). L'immigration représentait encore 71 % de la croissance de la population en 2024-2025 (Brookings)."
+          ],
+          "why": "Moins d'immigrés, c'est moins de main-d'œuvre et donc une croissance potentielle plus faible, dans une économie où le solde naturel deviendra négatif vers 2030 selon le CBO.",
+          "rep": 1,
+          "sources": ["FT Newswrap", "Brookings (web)"],
+          "url": "https://www.brookings.edu/articles/reduced-immigration-slowed-population-growth-for-the-nation-and-most-states-new-census-data-show/",
+          "prog": "Démographie et croissance, migrations, marché du travail"
+        },
+        {
+          "eyebrow": "France",
+          "title": "Le jeu vidéo réclame un crédit d'impôt plus généreux",
+          "text": [
+            "La filière pèse six milliards d'euros et 40 millions de joueurs, mais près d'une entreprise française sur deux a fini dans le rouge en 2025 (HyperTextes).",
+            "Avant la présidentielle, elle demande de porter le crédit d'impôt de 30 à 40 % et de le garantir sur cinq ans. Le dispositif actuel, plafonné à 6 M€ par an et par entreprise, vise les dépenses engagées jusqu'au 31 décembre 2026 (HyperTextes, CMS)."
+          ],
+          "why": "Débat classique de politique industrielle : subventionner un secteur pour retenir les talents face à Montréal, au risque d'une course fiscale entre pays.",
+          "rep": 1,
+          "sources": ["HyperTextes", "CMS (web)"],
+          "url": "https://cms.law/en/fra/news-information/le-credit-d-impot-en-faveur-des-creations-de-jeux-video",
+          "prog": "Politique industrielle, fiscalité, attractivité"
+        }
+      ]
+    },
+    {
+      "title": "Commerce et marchés",
+      "stories": [
+        {
+          "img": "img/2026-12-03/trumpxi.jpg",
+          "alt": "Donald Trump et Xi Jinping se serrent la main",
+          "credit": "via myFT Daily Digest",
+          "eyebrow": "Commerce",
+          "title": "Pékin riposte avant l'échéance de la trêve",
+          "text": [
+            "La Chine accuse les États-Unis de la « dénigrer avec malveillance » après un avertissement adressé aux entreprises américaines sur les risques d'y faire des affaires (FT Newswrap, myFT).",
+            "La trêve commerciale a été prolongée jusqu'au 10 janvier ; Washington parle de « périodes de conformité » pour vérifier les achats agricoles chinois et les exportations de terres rares (The National)."
+          ],
+          "why": "Les terres rares sont le levier de Pékin, les contrôles sur les puces celui de Washington. Chaque échéance de trêve devient un moment de rapport de force.",
+          "rep": 2,
+          "sources": ["myFT Daily Digest", "FT Newswrap", "The National (web)"],
+          "url": "https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/",
+          "prog": "Protectionnisme, interdépendance, géoéconomie"
+        },
+        {
+          "eyebrow": "Marchés",
+          "title": "BlackRock redevient optimiste sur Wall Street",
+          "text": [
+            "BlackRock relève sa recommandation sur les actions américaines pour 2027, quelques semaines après l'avoir abaissée : la baisse des cours et l'adoption plus large de l'IA les rendent de nouveau attractives (FT Newswrap).",
+            "À Londres, le FTSE 100 a battu le S&P 500 et le Nasdaq 100 sur cinq ans, grâce à ses dividendes élevés et à son faible poids dans la tech (myFT)."
+          ],
+          "why": "Une même information (la correction des valeurs IA) peut être lue comme une bulle qui se dégonfle ou comme une occasion d'achat : c'est tout le débat sur l'efficience des marchés.",
+          "rep": 2,
+          "sources": ["FT Newswrap", "myFT Daily Digest"],
+          "url": "https://www.ft.com/",
+          "prog": "Marchés financiers, cycles boursiers"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    ["Davos", "Christine Lagarde doit prendre la présidence du Forum économique mondial, mettant fin à une longue incertitude sur sa direction (FT Newswrap)."],
+    ["États-Unis", "Chuck Schumer, confirmé à la tête des démocrates du Sénat, promet un « populisme économique » à saveur « Mid-American » (FT Newswrap)."],
+    ["Royaume-Uni", "La Cour suprême annule une facture de 500 M$ imposée à Apple dans un litige sur les brevets des normes mobiles (myFT)."],
+    ["Universités", "Les étudiants chinois représentent environ 90 % des inscrits dans une vingtaine de masters britanniques, selon une analyse du FT (FT Newswrap)."],
+    ["Surveillance", "Flock Safety supprime 28 % de ses effectifs face à la défiance envers ses caméras à IA (myFT)."],
+    ["Crypto", "Le groupe de médias de Trump a vendu ses bitcoins pour rembourser 1 Md$ de dette (FT Newswrap)."]
+  ],
+  "good": "Grâce au satellite Gaia, les astronomes ont recensé 26 trous noirs « dormants » et 550 planètes géantes hors du système solaire, dans le premier relevé complet de la Voie lactée (FT Newswrap, ESA).",
+  "map": {
+    "start": "guerre",
+    "nodes": [
+      {"id": "guerre", "x": 200, "y": 34, "l": ["Guerre en Ukraine", "frappes intensifiées"], "t": "Le point de départ", "d": "Missiles russes en Pologne, drones en eaux roumaines (FT Newswrap)."},
+      {"id": "patriot", "x": 100, "y": 122, "l": ["12 Patriot par mois", "contre 150 missiles"], "t": "La défense percée", "d": "Les stocks américains, vidés par la guerre avec l'Iran, ne suivent plus (HyperTextes)."},
+      {"id": "russie", "x": 300, "y": 122, "l": ["Russie : dette", "à plus de 19 % du PIB"], "t": "Le coût pour Moscou", "d": "Les taux d'emprunt s'envolent (FT Newswrap)."},
+      {"id": "infra", "x": 100, "y": 210, "l": ["Aciéries à l'arrêt", "assurance tarie"], "t": "L'économie ukrainienne", "d": "Le Lloyd's ne couvre presque plus le risque de guerre (FT Newswrap)."},
+      {"id": "charge", "x": 300, "y": 210, "l": ["Intérêts > santé", "et éducation réunies"], "t": "L'effet boule de neige", "d": "Près de 30 % de plus en 2027 (FT Newswrap)."},
+      {"id": "trou", "x": 100, "y": 298, "l": ["Kiev : trou de", "70 Md€ en 2027"], "t": "Le besoin", "d": "L'Ukraine aborde son hiver le plus difficile."},
+      {"id": "avoirs", "x": 300, "y": 298, "l": ["Avoirs russes gelés", "pour rembourser"], "t": "Le levier", "d": "Leurs revenus serviraient à rembourser les prêts de pays tiers."},
+      {"id": "ue", "x": 200, "y": 386, "l": ["UE : prêt de 45 Md€", "sommet des 17-18 déc."], "t": "La réponse européenne", "d": "Deux tiers du besoin couverts si les 27 s'accordent (FT Newswrap)."}
+    ],
+    "edges": [["guerre", "patriot"], ["guerre", "russie"], ["patriot", "infra"], ["russie", "charge"], ["russie", "avoirs"], ["infra", "trou"], ["trou", "ue"], ["avoirs", "ue"]]
+  },
+  "dossiers": [
+    {
+      "eyebrow": "Dette publique",
+      "title": "Pourquoi la Grèce emprunte-t-elle moins cher que la France ?",
+      "q": "Avec une dette plus élevée en part du PIB, Athènes paie un taux à dix ans inférieur à celui de Paris. Le niveau de dette suffit-il à mesurer le risque d'un État ?",
+      "steps": [
+        ["2010", "La crise grecque.", "Dette insoutenable, plans d'aide européens et FMI, austérité."],
+        ["2012", "La restructuration.", "Les créanciers privés subissent une décote ; les prêts publics deviennent longs et peu chers."],
+        ["2020", "Le pic.", "La dette grecque culmine à 210 % du PIB (HyperTextes)."],
+        ["2026", "Le renversement.", "Depuis avril, Athènes emprunte moins cher que Paris et Rome (Euronews)."],
+        ["2030", "La trajectoire.", "Dette grecque sous 110 % du PIB possible ; la France autour de 120 % (HyperTextes)."]
+      ],
+      "refs": [
+        "<b>Reinhart et Rogoff.</b> This Time Is Different (2009) : les crises de dette souveraine se répètent et le seuil de tolérance dépend de la confiance.",
+        "<b>Olivier Blanchard.</b> Tant que le taux d'intérêt reste inférieur au taux de croissance (r &lt; g), la dette peut se stabiliser sans excédent primaire.",
+        "<b>Paul De Grauwe.</b> Les pays de la zone euro empruntent dans une monnaie qu'ils ne contrôlent pas, d'où leur fragilité face aux marchés.",
+        "<b>Effet boule de neige.</b> La variation du ratio de dette dépend de l'écart entre taux d'intérêt et croissance, et du solde primaire."
+      ],
+      "accroche": "En 2026, la Grèce, symbole de la crise de la zone euro, emprunte à dix ans à environ 4,28 % quand la France paie 4,50 %, alors que sa dette dépasse 140 % du PIB.",
+      "sujets": [
+        "Faut-il craindre la dette publique ?",
+        "L'austérité est-elle une bonne politique de désendettement ?",
+        "Les marchés financiers disciplinent-ils les États ?"
+      ],
+      "calc": true
+    },
+    {
+      "eyebrow": "Géopolitique",
+      "title": "Ukraine : qui doit payer la guerre ?",
+      "q": "L'UE propose de financer l'Ukraine par l'emprunt et les revenus des avoirs russes gelés. Faut-il aller jusqu'à confisquer ces avoirs ?",
+      "steps": [
+        ["Le besoin", "Un trou de 70 Md€.", "Le budget ukrainien de 2027 ne tient pas sans aide extérieure (FT Newswrap)."],
+        ["Les limites US", "Washington se retire.", "Pas de livraisons suffisantes d'intercepteurs, projets d'accords avec Moscou abandonnés."],
+        ["L'outil européen", "Un prêt de 45 Md€.", "Adossé au budget de l'UE, remboursable par Kiev seulement après des réparations russes."],
+        ["Le levier", "Les avoirs gelés.", "Leurs revenus rembourseraient les prêts de pays tiers."],
+        ["L'échéance", "Sommet des 17-18 décembre.", "Il faut l'unanimité, et plusieurs États objectent."]
+      ],
+      "split": [
+        ["Mobiliser les avoirs russes", "L'agresseur doit payer les dommages ; c'est moins coûteux pour les contribuables européens et cela renforce la dissuasion."],
+        ["Rester prudent", "Toucher aux réserves d'une banque centrale fragilise la crédibilité de l'euro et d'Euroclear, et expose la Belgique à des risques juridiques."]
+      ],
+      "refs": [
+        "<b>Keynes.</b> Les Conséquences économiques de la paix (1919) : des réparations excessives peuvent déstabiliser l'après-guerre.",
+        "<b>Mancur Olson.</b> La logique de l'action collective : chaque État est tenté de laisser les autres payer le bien public qu'est la sécurité.",
+        "<b>Barry Eichengreen.</b> Le statut de monnaie de réserve repose sur la confiance dans la sécurité juridique des avoirs."
+      ],
+      "accroche": "En décembre 2026, l'Europe doit trouver 70 milliards d'euros pour que l'Ukraine passe l'année 2027, au moment où Washington réduit son soutien.",
+      "sujets": [
+        "L'Union européenne peut-elle être une puissance ?",
+        "Comment financer l'effort de guerre ?",
+        "La guerre est-elle encore rentable ?"
+      ]
+    },
+    {
+      "eyebrow": "Concurrence",
+      "title": "Nvidia est-elle un monopole durable ?",
+      "q": "Nvidia domine les puces d'IA. Mais l'IA elle-même aide ses clients à s'en passer. Une position dominante peut-elle résister à l'innovation ?",
+      "steps": [
+        ["L'avance", "Des puces sans rival.", "Nvidia vend à prix d'or les puces qui font tourner l'IA (HyperTextes)."],
+        ["Le verrou", "Le coût de sortie.", "Les modèles sont conçus pour une puce précise ; changer coûte cher."],
+        ["La brèche", "Le logiciel d'Amazon.", "La technologie de Decart rend les modèles portables vers d'autres puces."],
+        ["La riposte", "Les clients conçoivent.", "OpenAI dessine ses propres processeurs avec ses modèles."]
+      ],
+      "split": [
+        ["Un monopole solide", "Avance technologique, écosystème logiciel et volumes gigantesques forment des barrières à l'entrée difficiles à franchir."],
+        ["Un marché contestable", "Les grands clients ont les moyens et l'intérêt de développer des alternatives ; la rente attire l'entrée."]
+      ],
+      "refs": [
+        "<b>Schumpeter.</b> La destruction créatrice : les monopoles d'innovation sont temporaires.",
+        "<b>William Baumol.</b> Marchés contestables (1982) : la menace d'entrée discipline le monopole.",
+        "<b>Jean Tirole.</b> Régulation des marchés à plateformes et effets de verrouillage."
+      ],
+      "accroche": "En 2026, Amazon rachète pour environ 7,5 milliards de dollars un logiciel qui facilite le passage des puces Nvidia à celles de ses concurrents.",
+      "sujets": [
+        "Faut-il craindre les monopoles ?",
+        "L'innovation est-elle compatible avec la concurrence ?",
+        "La puissance des États passe-t-elle par la technologie ?"
+      ]
+    }
+  ],
+  "flash": [
+    ["70 Md€", "Besoin de l'Ukraine en 2027", "L'UE promet d'en couvrir les deux tiers."],
+    ["45 Md€", "Prêt européen proposé", "Adossé au budget de l'UE ; décision visée au sommet des 17-18 décembre."],
+    ["19 %", "Dette russe / PIB", "Projection pour l'an prochain ; les intérêts dépassent santé et éducation réunies."],
+    ["150 / 12", "Missiles russes / Patriot", "Missiles balistiques tirés par mois contre intercepteurs reçus par Kiev."],
+    ["210 % → 110 %", "Dette grecque", "Du pic de 2020 à l'objectif possible de 2030."],
+    ["4,28 % / 4,50 %", "Taux à 10 ans", "Grèce contre France en septembre 2026 (Euronews)."],
+    ["2 300", "Emplois Ford à Cologne", "Fin d'un siècle de production automobile en Allemagne."],
+    ["90 %", "Étudiants chinois", "Part dans une vingtaine de masters britanniques (FT)."],
+    ["28 %", "Effectifs supprimés", "Chez Flock Safety, spécialiste des caméras à IA."]
+  ],
+  "quiz": [
+    {"q": "Qu'a reconnu Jensen Huang devant le Congrès ?", "o": ["Une fraude comptable", "Que des puces Nvidia avaient été détournées vers la Chine", "Un projet d'usine en Chine", "Sa démission"], "a": 1, "e": "Selon les élus, il a admis pour la première fois la contrebande de puces vers la Chine."},
+    {"q": "Quel est le besoin de financement de l'Ukraine pour 2027 ?", "o": ["20 Md€", "45 Md€", "70 Md€", "105 Md€"], "a": 2, "e": "L'UE promet d'en couvrir les deux tiers, notamment par un prêt de 45 Md€."},
+    {"q": "Pourquoi la Grèce emprunte-t-elle moins cher que la France ?", "o": ["Sa dette est plus faible en part du PIB", "Sa dette restructurée est détenue surtout par des créanciers publics, à taux bas et long terme", "Elle a quitté l'euro", "La BCE achète seulement de la dette grecque"], "a": 1, "e": "Sa dette reste plus élevée, mais sa structure et sa trajectoire rassurent les marchés."},
+    {"q": "Quelle condition permet de stabiliser le ratio de dette sans excédent primaire ?", "o": ["r > g", "r < g", "Inflation nulle", "Déficit primaire croissant"], "a": 1, "e": "Si le taux d'intérêt est inférieur à la croissance, le ratio dette/PIB diminue mécaniquement."},
+    {"q": "Combien d'intercepteurs Patriot Kiev reçoit-il en moyenne par mois ?", "o": ["12", "60", "150", "600"], "a": 0, "e": "Face à environ 150 missiles balistiques russes par mois (HyperTextes)."},
+    {"q": "Quelle notion décrit un marché où la menace d'entrée discipline le monopole ?", "o": ["Marché contestable", "Oligopsone", "Duopole de Cournot", "Monopole naturel"], "a": 0, "e": "Théorie de Baumol, Panzar et Willig (1982)."},
+    {"q": "Qu'a racheté Amazon à Decart ?", "o": ["Ses modèles d'IA", "Une usine de puces", "Un logiciel d'optimisation qui facilite le changement de puces", "Un réseau social"], "a": 2, "e": "La Decart Optimization Stack, pour environ 7,5 Md$ selon Bloomberg."},
+    {"q": "Quel taux de crédit d'impôt réclame la filière française du jeu vidéo ?", "o": ["20 %", "30 %", "40 %", "50 %"], "a": 2, "e": "Contre 30 % aujourd'hui, avec une garantie sur cinq ans."}
+  ],
+  "colle": {
+    "title": "Faut-il craindre la dette publique ?",
+    "parts": [
+      ["La dette, un risque réel", ["L'effet boule de neige quand r > g : la Russie paiera plus d'intérêts que pour la santé et l'éducation réunies", "La Grèce de 2010 : perte d'accès aux marchés, austérité et quinze ans de sacrifices"]],
+      ["Mais le niveau seul ne dit pas tout", ["Grèce 2026 : dette plus élevée que la France mais taux plus bas, grâce à la structure et à la trajectoire", "Blanchard : tant que r < g, la dette peut être soutenable ; la crédibilité compte autant que le chiffre"]],
+      ["Une dette à juger par son usage et sa gouvernance", ["Investir (défense, transition) ou financer l'Ukraine par un endettement commun européen", "Règles budgétaires crédibles et coordination monétaire pour éviter la défiance des marchés"]]
+    ]
+  },
+  "matrix": {
+    "cols": ["myFT Daily Digest", "FT Newswrap", "HyperTextes", "CNBC", "ABC News", "eWeek", "NPR", "Meduza", "Brussels Times", "Euronews", "Brookings", "The National"],
+    "rows": [
+      ["Huang et la contrebande de puces", [1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0]],
+      ["Guerre en Ukraine et Patriot", [0, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0]],
+      ["Commerce Chine–États-Unis", [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]],
+      ["Nvidia concurrencée par l'IA", [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0]],
+      ["Prêt européen à l'Ukraine", [0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]],
+      ["Grèce et France : la dette", [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0]],
+      ["Population américaine", [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]],
+      ["OpenAI après l'IPO d'Anthropic", [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]]
+    ]
+  },
+  "sources": [
+    ["myFT Daily Digest", "newsletter, jeu. 3", "Huang au Congrès, Nasdaq, commerce Chine–États-Unis, FTSE, Flock, Apple"],
+    ["FT Newswrap", "newsletter, mer. 2", "Otan et Ukraine, économie russe, prêt européen, Ford, population américaine, Lagarde, OpenAI, Gaia"],
+    ["HyperTextes", "newsletter, mer. 2", "Grèce et France, Patriot, Nvidia et l'IA, jeu vidéo"],
+    ["CNBC", "web, 2 déc.", "Déroulé de l'audition de Huang et réactions des élus"],
+    ["ABC News", "web, 3 déc.", "Déclaration écrite de Huang, Megaspeed"],
+    ["eWeek", "web, nov. 2026", "Rachat de la technologie Decart par Amazon"],
+    ["NPR", "web, 19 nov. et 4 août", "Introduction en Bourse d'Anthropic ; pénurie d'intercepteurs"],
+    ["Meduza (d'après Reuters)", "web, 29 sept.", "Budget militaire russe 2027"],
+    ["Brussels Times", "web, nov. 2026", "Détails du prêt européen de 45 Md€"],
+    ["Euronews", "web, 26 nov. et 15 sept.", "Taux grecs et français, dette au premier trimestre"],
+    ["Brookings", "web, 2026", "Part de l'immigration dans la croissance démographique"],
+    ["Economic Strategy Group", "web, 5 fév.", "Solde migratoire américain"],
+    ["The National", "web, 9 nov.", "Prolongation de la trêve commerciale au 10 janvier"],
+    ["ingenieur.de", "web, 23 juil.", "Situation de l'usine Ford de Cologne"],
+    ["CMS", "web", "Règles du crédit d'impôt jeu vidéo"]
+  ],
+  "ia": {
+    "toc": "OpenAI ouvre son agent Dots à l'abonnement à 20 $, la CISA alerte sur les attaques menées par des agents d'IA, Jeff Dean lève 1,2 milliard.",
+    "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+    "signalTitle": "Les agents sortent du laboratoire, pour le meilleur et pour le pire",
+    "signal": [
+      {
+        "eyebrow": "Produit · OpenAI",
+        "title": "Dots, l'agent permanent d'OpenAI, arrive dans ChatGPT Plus",
+        "text": [
+          "OpenAI ouvre Dots, son agent personnel toujours actif, aux abonnés ChatGPT Plus à 20 $ par mois ; il était réservé à l'offre Pro. Dots travaille sur son propre ordinateur virtuel et peut surveiller des pages ou des comptes (TechCrunch).",
+          "Son usage est décompté des limites de l'abonnement. Il est réservé aux plus de 18 ans ; aux États-Unis, il peut régler des achats via ChatGPT Wallet après autorisation."
+        ],
+        "why": "C'est la première fois qu'un agent capable d'agir en continu, et pas seulement de répondre, devient accessible au prix d'un abonnement grand public. La question de la délégation, notamment pour les paiements, se pose désormais à des millions d'utilisateurs.",
+        "sources": ["TechCrunch (web)", "The Neuron (web)"],
+        "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      },
+      {
+        "eyebrow": "Sécurité",
+        "title": "La CISA alerte sur des attaques menées par des agents d'IA",
+        "text": [
+          "L'agence américaine de cybersécurité a signalé de « nombreux » incidents où des attaquants utilisent des cadres d'attaque à base d'agents ; elle en nomme cinq, dont Cairn et PentAGI (The Register, via AI Weekly).",
+          "Perplexity a publié de son côté l'analyse d'une intrusion autonome visant des clés cloud et des jetons Amazon Bedrock ; ses conclusions reposent en grande partie sur les journaux de l'attaquant."
+        ],
+        "why": "Les outils d'automatisation qui font gagner du temps aux développeurs servent aussi aux attaquants. Pour un particulier, la protection reste classique : clés d'API jamais publiées dans un dépôt, double authentification, rotation des jetons.",
+        "sources": ["AI Weekly (web)", "The Register (web)"],
+        "url": "https://aiweekly.co/alerts/cisa-warns-of-numerous-ai-attacks-on-us-agencies-critical-infra"
+      },
+      {
+        "eyebrow": "Industrie",
+        "title": "Jeff Dean lève 1,2 milliard pour automatiser la recherche",
+        "text": [
+          "Discovery Loop, fondée par l'ancien scientifique en chef de Google avec Sanjay Ghemawat, Oriol Vinyals et Quoc Le, lève 1,2 Md$ en amorçage pour accélérer la recherche scientifique grâce à l'IA (myFT, TechCrunch).",
+          "Un investisseur prédit qu'elle pourrait devenir « l'entreprise la plus précieuse du monde » (myFT). Google est à la fois investisseur et fournisseur de calcul."
+        ],
+        "why": "Le pari n'est plus de vendre un assistant, mais de produire des découvertes. Le même jour, le FT notait que l'IA résout déjà des problèmes mathématiques restés ouverts.",
+        "sources": ["myFT Daily Digest", "TechCrunch (web)"],
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+      }
+    ],
+    "models": [
+      {"name": "Gemini 4 Live et Live Translate", "maker": "Google", "date": "2 déc.", "access": "Préversion pour développeurs dans Google AI Studio et l'API Live ; plus de trois fois plus rapide que Gemini 3.8 Live selon Google. La traduction couvre plus de 70 langues et arrive dans Google Traduction et Meet.", "price": "Même prix par jeton que Gemini 3.8 Live, selon TestingCatalog"},
+      {"name": "DR Tulu 2", "maker": "Ai2", "date": "2 déc.", "access": "Agent de recherche approfondie de 4 milliards de paramètres, poids, données et code d'entraînement ouverts ; meilleur des agents ouverts sur 9 bancs d'essai sur 10 selon Ai2.", "price": "Gratuit (poids ouverts)"},
+      {"name": "MolmoWeb 2", "maker": "Ai2", "date": "2 déc.", "access": "Agents de navigation web en 4, 9 et 27 milliards de paramètres, poids et données publiés.", "price": "Gratuit (poids ouverts)"},
+      {"name": "Voxtral Transcribe 3", "maker": "Mistral", "date": "1er déc.", "access": "Transcription en 53 langues via l'API Mistral ; taux d'erreur de 4,0 % sur FLEURS pour la version Small selon Mistral.", "price": "0,003 $ la minute (version Mini)"},
+      {"name": "Nemotron 4", "maker": "Nvidia", "date": "annoncé le 1er déc.", "access": "Modèles ouverts pour agents ; pas encore téléchargeables, la version Super est attendue début 2027.", "price": "Gratuit à sa sortie (poids ouverts)"}
+    ],
+    "claudeTitle": "Outils",
+    "claude": [
+      {"k": "Claude Code", "t": "Ajouter un connecteur claude.ai depuis le terminal", "d": "Depuis la version 2.1.335, un serveur MCP distant peut être ajouté comme connecteur claude.ai sans passer par l'interface web (offres payantes). Il devient alors disponible dans toutes les applis Claude.", "cmd": "claude mcp add --web", "cmdLabel": "Terminal"},
+      {"k": "Claude Code", "t": "Moderniser un vieux code d'agent", "d": "La même version ajoute un audit qui repère le code d'agent écrit pour d'anciens modèles (limites de boucles, gestion du contexte) et propose les corrections sous forme de diff.", "cmd": "/claude-api harness-audit", "cmdLabel": "Dans Claude Code"},
+      {"k": "GitHub", "t": "Claude Security relit chaque modification", "d": "Anthropic lance une action GitHub qui examine les propositions de modification à la recherche de failles, suggère des correctifs et peut bloquer la fusion (annonce du 1er déc.)."}
+    ],
+    "repos": [
+      {"name": "obsidianmd/obsidian-skills", "stars": "56 k", "week": "+2 082 cette semaine", "lang": "Shell", "what": "Skills officiels d'Obsidian pour apprendre à un agent à manipuler ses formats ouverts : Markdown, Bases, JSON Canvas.", "why": "Pour qu'un agent range, relie et mette à jour ses notes Obsidian sans casser leur format, et automatiser l'entretien d'une base de connaissances personnelle.", "cmd": "npx skills add https://github.com/obsidianmd/obsidian-skills"},
+      {"name": "obra/superpowers", "stars": "332 k", "week": "+973 en un jour", "lang": "Shell", "what": "Un ensemble de skills et une méthode de travail pour agents de code : plan, tests d'abord, relecture.", "why": "Il impose aux agents une discipline (écrire les tests avant le code, découper les tâches) qui rend leurs résultats plus fiables sur la durée.", "cmd": "/plugin install superpowers@claude-plugins-official"},
+      {"name": "microsoft/FreeHand", "stars": "petit dépôt", "week": "publié le 2 déc.", "lang": "Python", "what": "Un harnais d'agent minimaliste, d'environ 200 mots de consignes et un seul outil bash, publié par Microsoft Research sous licence MIT.", "why": "Utile pour comprendre et tester ce qu'apporte vraiment un harnais ; selon Microsoft, il fait mieux et moins cher que les harnais officiels dans 11 cas sur 11. Version alpha, sans bac à sable : à lancer dans un dossier isolé.", "cmd": "pip install freehand-ai"}
+    ],
+    "briefs": [
+      ["Europe", "Depuis le 2 décembre, l'AI Act interdit les systèmes générant des images intimes non consenties ; amendes jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial (Commission européenne)."],
+      ["Données", "Character.AI, en faillite, s'apprête à vendre les données d'environ 21 millions de comptes américains pour 10 M$ ; la vente n'est pas définitive (TechCrunch)."],
+      ["OpenAI", "Sa consommation de trésorerie atteindrait 45 Md$ en 2026, environ 80 % de plus que prévu (The Information)."],
+      ["Calcul", "Meta serait proche de louer environ 375 MW de puces TPU de Google pendant cinq ans ; rien n'est signé (Bloomberg)."],
+      ["Justice", "Apple affirme qu'OpenAI lui a volé au moins 481 secrets industriels ; OpenAI a contre-attaqué en justice (The Neuron, FT Newswrap)."]
+    ],
+    "sources": [
+      ["TechCrunch", "web, 2 déc.", "Dots dans ChatGPT Plus ; levée de Discovery Loop ; Character.AI"],
+      ["The Neuron", "web, 1er et 2 déc.", "Revue des annonces : modèles, Claude Security, Apple–OpenAI"],
+      ["AI Weekly", "web, 2 déc.", "Alerte de la CISA, Voxtral, DR Tulu 2, trésorerie d'OpenAI"],
+      ["Changelog Claude Code", "web, v2.1.335", "claude mcp add --web, harness-audit"],
+      ["Google", "web, 2 déc.", "Gemini 4 Live"],
+      ["Ai2", "web, 2 déc.", "DR Tulu 2 et MolmoWeb 2"],
+      ["GitHub", "web, 3 déc.", "Dépôts en tendance et commandes d'installation"],
+      ["Commission européenne", "web, 2 déc.", "Interdiction des applications de « nudification »"]
+    ]
+  }
+}
