@@ -1,0 +1,1412 @@
+{
+  "date": "2026-12-04",
+  "label": "Vendredi 4 décembre 2026",
+  "period": "3 au 4 décembre",
+  "sourcesCount": 7,
+  "countLabel": "7 newsletters + 11 sources web",
+  "hero": {
+    "img": "img/2026-12-04/bitcoin.jpg",
+    "alt": "Passants devant un écran géant affichant le logo du bitcoin à Times Square, New York",
+    "credit": "Michael Nagle / Bloomberg, via Aktionnaire",
+    "eyebrow": "À la une",
+    "title": "L'IA ébranle la cryptographie, le bitcoin s'effondre",
+    "lede": "La NSA a appelé à accélérer le passage au chiffrement post-quantique après des découvertes d'entreprises d'IA, et huit géants de la tech ont lancé le même appel. Le bitcoin a perdu jusqu'à 14 % jeudi, sous 51 000 dollars, son plus bas depuis plus de deux ans. Aucune attaque concrète n'a été démontrée, mais les marchés ont découvert qu'une menace théorique suffisait."
+  },
+  "brief": [
+    [
+      "Crypto",
+      "Après l'alerte de la NSA sur la cryptographie, le bitcoin passe brièvement sous 51 000 $ ; Strategy perd environ 15 % (Cosmos Finance, Aktionnaire, NBS, myFT)."
+    ],
+    [
+      "États-Unis",
+      "Devant le Sénat, Jensen Huang admet que des puces Nvidia ont été passées en contrebande ; élus des deux camps mettent en doute sa crédibilité (Aktionnaire, myFT, The Hill)."
+    ],
+    [
+      "Capitalisme",
+      "Warren Buffett est mort mardi à 96 ans ; il laisse un empire de plus de 1 000 Md$ (MoneyStack, Gray News)."
+    ],
+    [
+      "France",
+      "Le Medef agite le risque de 200 000 emplois détruits par le budget 2027 ; seuls 63 % des patrons ont confiance en leur entreprise (Cosmos Finance, NBS)."
+    ],
+    [
+      "Énergie",
+      "Emmanuel Macron devrait confirmer huit nouveaux réacteurs en plus des six EPR2 (Cosmos Finance, Aktionnaire)."
+    ]
+  ],
+  "figures": [
+    {
+      "v": "−14 %",
+      "l": "chute du bitcoin jeudi, brièvement sous 51 000 $, au plus bas depuis plus de deux ans (Cosmos Finance)",
+      "dir": "down"
+    },
+    {
+      "v": "−6,5 Md$",
+      "l": "sorties des ETF bitcoin au comptant depuis fin octobre (Cosmos Finance)",
+      "dir": "down"
+    },
+    {
+      "v": "19 700 Md$",
+      "l": "fortune cumulée des 3 302 milliardaires du monde, un record, selon UBS (Cosmos Finance)",
+      "dir": "up"
+    },
+    {
+      "v": "63 %",
+      "l": "des dirigeants français ont confiance en leur propre entreprise, un plus bas record (NBS)",
+      "dir": "down"
+    }
+  ],
+  "themes": [
+    {
+      "title": "Le choc de la cryptographie",
+      "stories": [
+        {
+          "img": "img/2026-12-04/nsa.jpg",
+          "alt": "Le sceau de la NSA sur un fond de chiffres binaires",
+          "credit": "via myFT Daily Digest",
+          "eyebrow": "Sécurité",
+          "title": "La NSA sonne l'alarme sur le chiffrement",
+          "text": [
+            "Le 2 décembre, la NSA a pressé les systèmes de sécurité nationale d'accélérer leur passage à la cryptographie post-quantique. Selon elle, des découvertes d'entreprises d'IA représentent « une menace importante » pour les systèmes qui protègent les informations sensibles (Cosmos Finance, Fortune).",
+            "Selon le FT, ce sont des révélations d'OpenAI et d'Anthropic qui ont déclenché l'alerte. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle ont ensuite publié une déclaration commune. Aucun texte ne nomme le bitcoin ni d'algorithme précis (myFT, Fortune)."
+          ],
+          "why": "Paiements, messageries et banques reposent sur des problèmes mathématiques réputés insolubles, dont les courbes elliptiques. On attendait la menace des ordinateurs quantiques ; elle pourrait venir plus tôt de l'IA. La NSA précise toutefois que les découvertes ne constituent pas une menace immédiate et généralisée (Cosmos Finance).",
+          "rep": 4,
+          "sources": [
+            "myFT Daily Digest",
+            "Cosmos Finance",
+            "Aktionnaire",
+            "The Next Big Sh*t",
+            "Fortune (web)"
+          ],
+          "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/",
+          "more": [
+            "<b>La consigne.</b> Le patron de Cloudflare, Matthew Prince, conseille de considérer que tout ce qui utilise RSA ou les courbes elliptiques est concerné (Fortune).",
+            "<b>Les experts.</b> Plus de vingt cryptographes ont formé un groupe pour évaluer ces percées et conseiller les entreprises (Axios)."
+          ],
+          "prog": "Innovation et risques, biens publics, rôle de l'État dans la sécurité"
+        },
+        {
+          "eyebrow": "Marchés",
+          "title": "Le bitcoin chute de 14 % en une séance",
+          "text": [
+            "Jeudi, le bitcoin a perdu jusqu'à 14 %, passant brièvement sous 51 000 $ ; l'ether a reculé d'environ 10 % et plus d'un milliard de dollars de positions à la hausse ont été liquidées en quelques heures (Cosmos Finance).",
+            "Strategy, qui détient 852 500 bitcoins, a chuté d'environ 15 %, sa pire séance depuis février ; son stock vaut désormais environ 32 % de moins que son prix d'achat (IBTimes). Coinbase et Circle ont reculé d'environ 10 %."
+          ],
+          "why": "Le bitcoin n'a pas de dirigeant capable d'imposer une nouvelle sécurité : il faudrait convaincre les participants du réseau et adapter les portefeuilles. Le patron de Coinbase a déclaré une alerte interne « Code Red » pour accélérer ses protections post-quantiques (Cosmos Finance, Fortune).",
+          "rep": 4,
+          "sources": [
+            "Cosmos Finance",
+            "Aktionnaire",
+            "The Next Big Sh*t",
+            "myFT Daily Digest",
+            "IBTimes (web)",
+            "Fortune (web)"
+          ],
+          "url": "https://www.ibtimes.co.uk/bitcoin-falls-below-51000-us-encryption-warning-1836572",
+          "more": [
+            "<b>Une série noire.</b> C'est la neuvième semaine de baisse d'affilée, une première depuis 2014 : −38 % depuis janvier et près de −58 % depuis le record de 126 000 $ (Cosmos Finance).",
+            "<b>Les autres causes.</b> Remontée des taux, craintes de bulle sur l'IA et victoire des démocrates aux élections de mi-mandat (Cosmos Finance)."
+          ],
+          "prog": "Monnaie et confiance, bulles spéculatives, instabilité financière"
+        },
+        {
+          "img": "img/2026-12-04/chiffrement.jpg",
+          "alt": "Cadenas ouverts et fermés parmi des chiffres binaires rouges",
+          "credit": "via myFT Daily Digest",
+          "eyebrow": "Banques",
+          "title": "Les banques face à une facture de plusieurs milliards",
+          "text": [
+            "Les régulateurs pressent les banques de moderniser plus vite leur chiffrement avant qu'il ne soit fragilisé par l'IA ; le chantier se chiffre en milliards de dollars (myFT).",
+            "Les banques européennes ont perdu 2 à 3 % en Bourse jeudi (NBS). À l'inverse, Cloudflare, qui accélère son propre passage au post-quantique, a gagné 16 %, et les valeurs de cybersécurité comme Palo Alto Networks ont bondi (Aktionnaire)."
+          ],
+          "why": "La sécurité des transactions est une infrastructure invisible qui fonde la confiance dans la monnaie bancaire. Sa mise à niveau est un coût sans gain de chiffre d'affaires, mais l'ignorer exposerait tout le système de paiement.",
+          "rep": 3,
+          "sources": [
+            "myFT Daily Digest",
+            "Aktionnaire",
+            "The Next Big Sh*t"
+          ],
+          "url": "https://www.ft.com/",
+          "prog": "Système bancaire, risque systémique, régulation financière"
+        },
+        {
+          "eyebrow": "Politique monétaire",
+          "title": "La Fed s'apprête à relever ses taux",
+          "text": [
+            "Les marchés jugent à 95 % probable une hausse des taux de la Fed la semaine prochaine, alors que le Brent a perdu 19 % en novembre et que la croissance ralentit (MoneyStack).",
+            "En octobre, la Fed avait maintenu ses taux, mais deux membres avaient voté pour une hausse (Charles Schwab)."
+          ],
+          "why": "Des taux plus élevés rendent l'argent plus cher et pèsent d'abord sur les actifs les plus spéculatifs, comme les cryptomonnaies. Monter les taux quand l'économie ralentit risque d'accentuer le freinage.",
+          "rep": 2,
+          "sources": [
+            "MoneyStack",
+            "Cosmos Finance",
+            "Charles Schwab (web)"
+          ],
+          "url": "https://www.schwab.com/learn/story/fomc-meeting",
+          "prog": "Politique monétaire, taux directeurs, prix des actifs"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia sur le gril",
+      "stories": [
+        {
+          "img": "img/2026-12-04/huang-senat.jpg",
+          "alt": "Jensen Huang assis derrière son chevalet nominatif lors de l'audition au Sénat",
+          "credit": "via myFT Daily Digest",
+          "eyebrow": "États-Unis · Chine",
+          "title": "Huang ne convainc pas le Sénat",
+          "text": [
+            "Devant la commission bancaire du Sénat, Jensen Huang a reconnu publiquement l'existence de circuits de contrebande de puces Nvidia vers la Chine et de possibles failles dans sa chaîne d'approvisionnement (Aktionnaire). Selon lui, la contrebande a lieu plusieurs maillons en aval de ses clients directs (The Hill).",
+            "Républicains comme démocrates ont mis en doute sa parole. Le sénateur Pete Ricketts lui a lancé qu'il n'avait « aucune crédibilité » ; Ruben Gallego a prévenu que des poursuites seraient engagées si son témoignage s'avérait mensonger (The Hill, CNBC)."
+          ],
+          "why": "L'audition portait aussi sur sa relation avec une femme soupçonnée d'espionnage pour la Chine (myFT). Le Congrès avance vers des restrictions plus dures sur les puces Nvidia et les machines d'ASML : la politique commerciale devient une politique de sécurité.",
+          "rep": 3,
+          "sources": [
+            "Aktionnaire",
+            "myFT Daily Digest",
+            "The Next Big Sh*t",
+            "The Hill (web)",
+            "CNBC (web)"
+          ],
+          "url": "https://thehill.com/policy/technology/6258367-nvidia-ceo-huang-senate-hearing-takeaways/",
+          "more": [
+            "<b>L'avocat visé.</b> L'élu John Moolenaar reproche au directeur juridique de Nvidia, Tim Teter, une « ignorance alarmante » (myFT).",
+            "<b>Le pari gagnant.</b> Un trader a gagné 928 000 $ sur Kalshi en misant sur le retour de Huang à la tête de Nvidia (Aktionnaire)."
+          ],
+          "prog": "Rivalité sino-américaine, contrôles à l'exportation, gouvernance d'entreprise"
+        },
+        {
+          "eyebrow": "Industrie",
+          "title": "Le roll-up dopé à l'IA",
+          "text": [
+            "Manifest, qui développe une IA pour préparer les dossiers d'immigration, a racheté le cabinet d'avocats DiRaimondo & Schroeder et vise cinq à dix fois plus de dossiers par personne (NBS).",
+            "Même logique chez le français MWM, plus de 70 applications et un milliard de téléchargements, qui lève 150 M$ pour racheter des applications et les rendre plus rentables (NBS)."
+          ],
+          "why": "Le « roll-up » consiste à racheter plusieurs entreprises d'un secteur pour les regrouper. L'IA change le calcul : on achète des clients et une réputation, puis on automatise pour gonfler les marges.",
+          "rep": 1,
+          "sources": [
+            "The Next Big Sh*t"
+          ],
+          "url": "https://www.the-nbs.fr/",
+          "prog": "Concentration, économies d'échelle, productivité"
+        }
+      ]
+    },
+    {
+      "title": "France : emploi, budget, énergie",
+      "stories": [
+        {
+          "eyebrow": "Emploi",
+          "title": "Le patronat broie du noir",
+          "text": [
+            "Le patron du Medef, Patrick Martin, évoque un scénario de plus de 200 000 suppressions d'emplois et un chômage à 9 %, à cause des hausses du coût du travail envisagées dans le budget 2027 (Cosmos Finance). Le Medef chiffre ce surcoût à 11 Md€ (Économie Matin).",
+            "En novembre, seuls 63 % des dirigeants ont confiance en leur propre entreprise, un record de pessimisme ; 13 % seulement envisagent de recruter dans les six mois (NBS)."
+          ],
+          "why": "Les jeunes paient d'abord : 21 % de chômage chez les 15-24 ans, embauches en CDI des 21-29 ans en baisse de 30 % depuis 2022 dans les secteurs exposés à l'IA, offres de stage et d'alternance en recul de 13 % (NBS).",
+          "rep": 2,
+          "sources": [
+            "Cosmos Finance",
+            "The Next Big Sh*t",
+            "Économie Matin (web)"
+          ],
+          "url": "https://www.economiematin.fr/medef-2027-milliards-denonce-surcout-travail-budget",
+          "more": [
+            "<b>Un chiffre à prendre avec prudence.</b> L'estimation repose sur des modèles économétriques dont les hypothèses peuvent varier (Économie Matin).",
+            "<b>La réponse par l'entrepreneuriat.</b> Les créations de micro-entreprises ont progressé de 6 % en 2025, un record ; 41 % des micro-entrepreneurs ont moins de 30 ans (NBS)."
+          ],
+          "prog": "Chômage, coût du travail, anticipations des entreprises"
+        },
+        {
+          "eyebrow": "Finances publiques",
+          "title": "Retraites et épargne salariale, nerfs du budget",
+          "text": [
+            "La France consacre un euro de dépense publique sur quatre aux pensions, plus que l'école, l'armée, la police, les transports et le logement réunis (MoneyStack).",
+            "Le budget de la Sécu veut intégrer l'intéressement et la participation dans le calcul des allègements de cotisations sur les bas salaires, pour 3,7 Md€. Près de 300 patrons s'y opposent au nom du partage de la valeur (MoneyStack)."
+          ],
+          "why": "Aujourd'hui, 27 000 € de salaire plus 3 000 € de primes coûtent moins cher à l'employeur qu'un salaire de 30 000 € : la mesure corrigerait une niche, mais au prix d'un outil de partage de la valeur.",
+          "rep": 1,
+          "sources": [
+            "MoneyStack"
+          ],
+          "url": "https://www.kessel.media/",
+          "prog": "Protection sociale, équité intergénérationnelle, fiscalité"
+        },
+        {
+          "eyebrow": "Énergie",
+          "title": "Huit réacteurs de plus",
+          "text": [
+            "Emmanuel Macron devrait confirmer la construction de huit nouveaux réacteurs, en plus des six EPR2 déjà annoncés. Les six premiers coûteraient près de 100 Md€, frais financiers compris (Cosmos Finance).",
+            "Dans le cadre de France 2030, il annonce aussi trois projets de petits réacteurs modulaires (Aktionnaire). En 2025, le nucléaire a produit 68 % de l'électricité française (Cosmos Finance)."
+          ],
+          "why": "Le nucléaire coûte surtout au début : son prix final dépend beaucoup du coût de financement. Les huit réacteurs supplémentaires étaient à l'étude depuis la visite présidentielle à Belfort (Public Sénat).",
+          "rep": 2,
+          "sources": [
+            "Cosmos Finance",
+            "Aktionnaire",
+            "Public Sénat (web)"
+          ],
+          "url": "https://www.publicsenat.fr/actualites/politique/relance-du-nucleaire-le-pari-industriel-d-emmanuel-macron-192535",
+          "prog": "Politique énergétique, investissement public, souveraineté"
+        },
+        {
+          "eyebrow": "IA",
+          "title": "Macron défend les juniors face à l'IA",
+          "text": [
+            "Au salon Adopt AI, le 3 décembre, le président a jugé « stupide » d'arrêter de recruter des jeunes parce qu'un modèle peut faire leur travail : ceux qu'on ne forme pas aujourd'hui manqueront dans dix ans (NBS).",
+            "À l'Élysée, seize pays ont lancé une « équipe d'Europe » de l'IA industrielle avec Mistral, ASML, Airbus et Siemens : trente projets pour plus de 3 Md€, quand les géants américains investiront 900 Md$ cette année (MoneyStack)."
+          ],
+          "why": "L'écart d'échelle entre l'Europe et les États-Unis reste immense. Selon le Forum économique mondial, les grandes entreprises prévoient 89 millions d'emplois nets en plus d'ici 2032, mais les caissiers en perdraient 11 millions (MoneyStack).",
+          "rep": 2,
+          "sources": [
+            "The Next Big Sh*t",
+            "MoneyStack"
+          ],
+          "url": "https://www.the-nbs.fr/",
+          "prog": "Progrès technique et emploi, capital humain, politique industrielle européenne"
+        }
+      ]
+    },
+    {
+      "title": "Europe et monde",
+      "stories": [
+        {
+          "img": "img/2026-12-04/espagne.jpg",
+          "alt": "Militants du Parti populaire célébrant la victoire avec des drapeaux espagnols",
+          "credit": "AP Photo / Bernat Armangue, via ADN",
+          "eyebrow": "Europe",
+          "title": "L'Europe penche à droite, même à gauche",
+          "text": [
+            "Le 29 novembre, la droite et l'extrême droite ont battu Pedro Sánchez ; le Parti populaire doit gouverner avec Vox, et Sánchez a quitté la tête du parti socialiste. La participation, 79,5 %, est la plus forte depuis plus de 40 ans (AP).",
+            "Seuls trois dirigeants de l'UE restent sociaux-démocrates, à Malte, en Lituanie et au Danemark. Et la Danoise Mette Frederiksen forme un axe avec Giorgia Meloni sur l'immigration (The Friday memo)."
+          ],
+          "why": "Pour la première fois, l'extrême droite dépasse 15 % dans chacun des cinq pays les plus peuplés de l'Union. La Cour suprême danoise vient de juger non discriminatoire l'expulsion de 91 familles « non occidentales » de logements sociaux (The Friday memo).",
+          "rep": 1,
+          "sources": [
+            "The Friday memo",
+            "AP (web)"
+          ],
+          "url": "https://www.adn.com/nation-world/2026/11/29/conservative-and-far-right-parties-win-spains-national-election-defeating-sanchez/",
+          "more": [
+            "<b>En France.</b> Le think tank de droite Le Millénaire estime qu'avec les reports de voix observés en 2024, Jean-Luc Mélenchon monterait déjà à 49,4 % au second tour face à Marine Le Pen (The Friday memo).",
+            "<b>Au Danemark.</b> Les sociaux-démocrates, tombés à 21,8 %, gouvernent avec la droite libérale (The Friday memo)."
+          ],
+          "prog": "Recompositions politiques en Europe, populismes, immigration"
+        },
+        {
+          "eyebrow": "Chine",
+          "title": "Pékin encadre ses robots",
+          "text": [
+            "La Chine veut éviter une dépendance affective aux robots humanoïdes : bouton pour couper leurs fonctions émotionnelles, consentement explicite pour les interactions physiques intimes, rappel régulier qu'ils ne sont pas humains (Cosmos Finance, myFT).",
+            "À partir du 29 décembre, l'exportation de certains robots à pattes, utilisables par l'armée, exigera une licence. Unitree, qui réalise plus de 40 % de son chiffre d'affaires à l'étranger, a chuté en Bourse (MoneyStack)."
+          ],
+          "why": "La Chine devrait produire plus de 100 000 robots humanoïdes en 2026 (Cosmos Finance). La licence d'exportation tombe deux semaines avant le sommet Trump–Xi à Miami : la robotique devient un levier de négociation, comme les terres rares.",
+          "rep": 3,
+          "sources": [
+            "Cosmos Finance",
+            "myFT Daily Digest",
+            "MoneyStack"
+          ],
+          "url": "https://www.ft.com/",
+          "prog": "Régulation de l'innovation, contrôles à l'exportation, puissance chinoise"
+        },
+        {
+          "eyebrow": "Climat · Alimentation",
+          "title": "Chaleur record en France, faim dans le monde",
+          "text": [
+            "2026 devrait être l'année la plus chaude jamais enregistrée en France, autour de 15 °C de moyenne, après 53 jours de vague de chaleur ; plus de 100 000 hectares ont brûlé (Cosmos Finance, d'après Météo-France). L'été, à 24,0 °C, a été le plus chaud depuis 1900 (Météo-France).",
+            "La FAO et le PAM alertent sur une aggravation de la faim dans 16 régions du monde d'ici six mois, sous l'effet des conflits et d'un super El Niño (The Friday memo)."
+          ],
+          "why": "Un choc climatique frappe d'abord là où la guerre et la pauvreté ont déjà affaibli les populations : c'est la leçon de l'an 536, « pire année de l'histoire humaine » (The Friday memo).",
+          "rep": 2,
+          "sources": [
+            "Cosmos Finance",
+            "The Friday memo",
+            "Météo-France (web)"
+          ],
+          "url": "https://www.tameteo.com/actualites/actualite/ete-2026-la-france-connait-son-ete-le-plus-chaud-depuis-1900-changement-climatique.html",
+          "prog": "Changement climatique, sécurité alimentaire, vulnérabilités"
+        }
+      ]
+    },
+    {
+      "title": "Capitalisme : héritages et inégalités",
+      "stories": [
+        {
+          "img": "img/2026-12-04/buffett.jpg",
+          "alt": "Warren Buffett s'exprimant devant un panneau à son nom",
+          "credit": "AP Photo / Nati Harnik, via Gray News",
+          "eyebrow": "Disparition",
+          "title": "Warren Buffett, la « conscience » du capitalisme",
+          "text": [
+            "Warren Buffett est mort mardi à 96 ans, a annoncé Berkshire Hathaway (Gray News). Il laisse un empire valorisé plus de 1 000 Md$, confié l'an dernier à Greg Abel (MoneyStack).",
+            "Il avait gardé ses usines textiles ouvertes des années parce qu'elles faisaient vivre leurs villes ; ses lettres annuelles aux actionnaires contenaient une leçon presque à chaque paragraphe (MoneyStack, d'après le New York Times)."
+          ],
+          "why": "En mai, l'action Berkshire perdait 12 % sur un an quand le S&P 500 gagnait 25 % (MoneyStack). La question est désormais de savoir si la culture de long terme tenait à l'homme ou à l'entreprise.",
+          "rep": 2,
+          "sources": [
+            "MoneyStack",
+            "Aktionnaire",
+            "Gray News (web)"
+          ],
+          "url": "https://www.cleveland19.com/2026/12/01/billionaire-investor-warren-buffett-dies-96/",
+          "prog": "Gouvernance d'entreprise, actionnariat, investissement de long terme"
+        },
+        {
+          "eyebrow": "Inégalités",
+          "title": "Les milliardaires n'ont jamais été aussi riches",
+          "text": [
+            "La fortune cumulée des milliardaires a bondi de près de 25 % en un an, à 19 700 Md$ ; ils sont désormais 3 302, selon UBS. Leur patrimoine a plus que doublé depuis 2017 (Cosmos Finance, Swissinfo).",
+            "Chez KKR, les deux codirecteurs généraux vont recevoir chacun plus de 700 M$ d'actions, malgré un titre en baisse de 25 % depuis janvier (Aktionnaire)."
+          ],
+          "why": "La hausse tient surtout aux marchés financiers et aux valeurs technologiques et de l'IA : quand le rendement du capital dépasse la croissance, le patrimoine se concentre.",
+          "rep": 2,
+          "sources": [
+            "Cosmos Finance",
+            "Aktionnaire",
+            "Swissinfo (web)"
+          ],
+          "url": "https://www.swissinfo.ch/eng/the-world-now-has-3,302-billionaires-and-theyre-getting-richer/91674049",
+          "more": [
+            "<b>Écart entre les sexes.</b> En 2023, 21 % des femmes en couple avec un homme dépendaient financièrement de lui, contre 8 % des hommes. En moyenne, les femmes de 25 ans et plus gagnent 28 % de moins (Cosmos Finance, d'après l'Insee)."
+          ],
+          "prog": "Répartition des richesses, patrimoine, inégalités de genre"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    [
+      "Mode d'occasion",
+      "Vinted discuterait d'une levée de fonds qui la valoriserait 16 Md€, deux fois plus qu'aujourd'hui, selon Bloomberg (Aktionnaire)."
+    ],
+    [
+      "Automobile",
+      "Stellantis envisage de partager son usine Opel en Allemagne avec un constructeur chinois (Aktionnaire)."
+    ],
+    [
+      "Logement",
+      "Le gouvernement a échoué à faire adopter sa loi pour relancer la construction, faute d'accord sur l'attribution des HLM (Aktionnaire)."
+    ],
+    [
+      "Bangladesh",
+      "Après un mois de grève, les usines textiles rouvrent avec un salaire minimum de 124 € par mois, près de moitié moins que ce que réclamaient les ouvrières (MoneyStack)."
+    ],
+    [
+      "Bourse",
+      "Anthropic entrera au Nasdaq-100 le 21 décembre, grâce à la règle d'entrée rapide des nouvelles cotations (CNBC)."
+    ],
+    [
+      "Royaume-Uni",
+      "Stephen Bush appelle le Labour à élargir encore la base des payeurs de la redevance pour sauver la BBC (FT Opinion)."
+    ],
+    [
+      "Santé au travail",
+      "Les arrêts maladie ont augmenté de plus de 20 % dans l'OCDE depuis 2015 ; la France est cinquième d'Europe avec un peu plus de quatre semaines par an (Aktionnaire)."
+    ]
+  ],
+  "good": "La dépendance financière des femmes en couple recule nettement : 21 % étaient concernées en 2023, contre 44 % en 1975, selon une étude de l'Insee (Cosmos Finance).",
+  "map": {
+    "start": "nsa",
+    "nodes": [
+      {
+        "id": "nsa",
+        "x": 200,
+        "y": 34,
+        "l": [
+          "Alerte de la NSA",
+          "découvertes de l'IA"
+        ],
+        "t": "Le déclencheur",
+        "d": "Le 2 décembre, la NSA demande d'accélérer le passage au post-quantique (Fortune)."
+      },
+      {
+        "id": "courbes",
+        "x": 100,
+        "y": 122,
+        "l": [
+          "Courbes elliptiques",
+          "jugées fragiles"
+        ],
+        "t": "La cible",
+        "d": "Selon la NSA, ce sont surtout ces algorithmes qui doivent être remplacés (Aktionnaire)."
+      },
+      {
+        "id": "geants",
+        "x": 300,
+        "y": 122,
+        "l": [
+          "Huit géants de la tech",
+          "appellent à migrer"
+        ],
+        "t": "Le relais",
+        "d": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle (Fortune)."
+      },
+      {
+        "id": "btc",
+        "x": 100,
+        "y": 210,
+        "l": [
+          "Bitcoin −14 %",
+          "sous 51 000 $"
+        ],
+        "t": "La panique",
+        "d": "Ses portefeuilles reposent sur la cryptographie à courbes elliptiques (Cosmos Finance)."
+      },
+      {
+        "id": "banques",
+        "x": 300,
+        "y": 210,
+        "l": [
+          "Banques : facture",
+          "de plusieurs milliards"
+        ],
+        "t": "Le coût",
+        "d": "Les régulateurs pressent les banques de moderniser leur chiffrement (myFT)."
+      },
+      {
+        "id": "strat",
+        "x": 100,
+        "y": 298,
+        "l": [
+          "Strategy −15 %",
+          "Coinbase −10 %"
+        ],
+        "t": "La contagion",
+        "d": "Les valeurs liées aux cryptos décrochent à Wall Street (Cosmos Finance, IBTimes)."
+      },
+      {
+        "id": "cyber",
+        "x": 300,
+        "y": 298,
+        "l": [
+          "Cloudflare +16 %",
+          "cybersécurité prisée"
+        ],
+        "t": "Les gagnants",
+        "d": "Les investisseurs achètent ceux qui vendent la protection (Aktionnaire)."
+      },
+      {
+        "id": "pq",
+        "x": 200,
+        "y": 386,
+        "l": [
+          "Course au chiffrement",
+          "post-quantique"
+        ],
+        "t": "L'enjeu",
+        "d": "Moderniser avant que la menace ne devienne opérationnelle."
+      }
+    ],
+    "edges": [
+      [
+        "nsa",
+        "courbes"
+      ],
+      [
+        "nsa",
+        "geants"
+      ],
+      [
+        "courbes",
+        "btc"
+      ],
+      [
+        "geants",
+        "banques"
+      ],
+      [
+        "btc",
+        "strat"
+      ],
+      [
+        "banques",
+        "cyber"
+      ],
+      [
+        "strat",
+        "pq"
+      ],
+      [
+        "cyber",
+        "pq"
+      ]
+    ]
+  },
+  "dossiers": [
+    {
+      "eyebrow": "Monnaie",
+      "title": "Une monnaie sans banque centrale peut-elle survivre à la perte de confiance ?",
+      "q": "Le bitcoin promettait une monnaie garantie par les mathématiques plutôt que par un État. Que vaut cette promesse quand les mathématiques elles-mêmes vacillent ?",
+      "steps": [
+        [
+          "Le principe",
+          "La confiance par le calcul.",
+          "Clé publique, clé privée : retrouver l'une à partir de l'autre est réputé impossible."
+        ],
+        [
+          "Le contexte",
+          "Un actif déjà fragilisé.",
+          "Neuf semaines de baisse, −38 % depuis janvier, taux en hausse (Cosmos Finance)."
+        ],
+        [
+          "Le choc",
+          "L'alerte de la NSA.",
+          "Des découvertes d'entreprises d'IA menacent la cryptographie actuelle."
+        ],
+        [
+          "La panique",
+          "−14 % en une séance.",
+          "Plus d'un milliard de positions liquidées en quelques heures (Cosmos Finance)."
+        ],
+        [
+          "Le défi",
+          "Se réformer sans chef.",
+          "Sans dirigeant, le réseau doit convaincre tous ses participants de changer de protection."
+        ]
+      ],
+      "split": [
+        [
+          "Une monnaie résiliente",
+          "Des algorithmes post-quantiques existent déjà ; l'IA aide aussi à corriger les failles ; banques et États seraient touchés autant que le bitcoin."
+        ],
+        [
+          "Une confiance fragile",
+          "Sans prêteur en dernier ressort ni autorité capable de décider vite, une simple menace théorique suffit à provoquer une ruée."
+        ]
+      ],
+      "refs": [
+        "<b>Michel Aglietta et André Orléan.</b> La monnaie est d'abord une institution de confiance collective, pas un simple instrument technique.",
+        "<b>Friedrich Hayek.</b> Pour une vraie concurrence des monnaies (1976) : des monnaies privées en concurrence plutôt qu'un monopole public.",
+        "<b>Charles Kindleberger.</b> Manias, Panics and Crashes : les paniques financières se nourrissent d'un récit, plus que de faits nouveaux.",
+        "<b>Hyman Minsky.</b> La stabilité engendre l'instabilité : l'euphorie et l'endettement préparent les krachs."
+      ],
+      "accroche": "Le 3 décembre 2026, le bitcoin a perdu jusqu'à 14 % en une séance après une alerte de la NSA, sans qu'aucune attaque contre sa cryptographie n'ait été démontrée.",
+      "sujets": [
+        "La monnaie peut-elle se passer de l'État ?",
+        "Qu'est-ce qui fonde la confiance dans la monnaie ?",
+        "Les crises financières sont-elles inévitables ?"
+      ]
+    },
+    {
+      "eyebrow": "Finances publiques",
+      "title": "Faut-il taxer davantage le travail ou le capital ?",
+      "q": "Le budget 2027 alourdit le coût du travail, pendant que la fortune des milliardaires bat des records. Où chercher les recettes sans casser l'emploi ?",
+      "steps": [
+        [
+          "Le besoin",
+          "Des dépenses sociales lourdes.",
+          "Un euro de dépense publique sur quatre va aux retraites (MoneyStack)."
+        ],
+        [
+          "Le choix",
+          "Toucher au travail.",
+          "Intéressement et participation intégrés aux allègements de cotisations : 3,7 Md€ (MoneyStack)."
+        ],
+        [
+          "L'alerte",
+          "Le patronat s'inquiète.",
+          "Le Medef évoque 200 000 emplois menacés et 11 Md€ de surcoût (Cosmos Finance, Économie Matin)."
+        ],
+        [
+          "Le contraste",
+          "Le capital prospère.",
+          "19 700 Md$ de fortune cumulée pour les milliardaires, +25 % en un an (Cosmos Finance)."
+        ]
+      ],
+      "split": [
+        [
+          "Alléger le travail",
+          "Le coût du travail pèse sur l'embauche, surtout des jeunes et des moins qualifiés ; mieux vaut taxer ce qui est moins mobile, comme la consommation ou l'immobilier."
+        ],
+        [
+          "Mettre le capital à contribution",
+          "Les revenus du capital progressent plus vite que les salaires ; les taxer davantage réduirait les inégalités sans pénaliser directement l'emploi."
+        ]
+      ],
+      "refs": [
+        "<b>Thomas Piketty.</b> Le Capital au XXIe siècle (2013) : quand r > g, le patrimoine se concentre.",
+        "<b>Arthur Laffer.</b> Trop d'impôt tue l'impôt : au-delà d'un seuil, la hausse des taux réduit les recettes.",
+        "<b>Théorie de l'incidence fiscale.</b> Celui qui paie l'impôt n'est pas forcément celui qui le supporte : tout dépend des élasticités.",
+        "<b>Rapport Gallois (2012).</b> Le coût du travail comme facteur de perte de compétitivité de l'industrie française."
+      ],
+      "accroche": "En France, 27 000 € de salaire plus 3 000 € de primes coûtent moins cher à l'employeur qu'un salaire de 30 000 € : le budget 2027 veut corriger cet écart.",
+      "sujets": [
+        "La fiscalité peut-elle être à la fois juste et efficace ?",
+        "Faut-il baisser le coût du travail pour lutter contre le chômage ?",
+        "L'État doit-il réduire les inégalités de patrimoine ?"
+      ]
+    },
+    {
+      "eyebrow": "Énergie",
+      "title": "Le nucléaire, pari de la souveraineté",
+      "q": "Avec huit réacteurs de plus que les six EPR2, la France double la mise sur l'atome. Est-ce le bon instrument de son indépendance énergétique ?",
+      "steps": [
+        [
+          "L'héritage",
+          "Le plan Messmer.",
+          "Dans les années 1970, la France bâtit son parc pour échapper aux chocs pétroliers."
+        ],
+        [
+          "Aujourd'hui",
+          "68 % de l'électricité.",
+          "Un record mondial en 2025, contre 15 % pour l'éolien et le solaire (Cosmos Finance)."
+        ],
+        [
+          "Le renouvellement",
+          "Six EPR2.",
+          "Près de 100 Md€ frais financiers compris (Cosmos Finance)."
+        ],
+        [
+          "L'accélération",
+          "Huit réacteurs de plus.",
+          "Et trois projets de petits réacteurs modulaires (Cosmos Finance, Aktionnaire)."
+        ],
+        [
+          "Le risque",
+          "Coûts et délais.",
+          "Le coût final dépend surtout du financement et de la maîtrise des chantiers."
+        ]
+      ],
+      "split": [
+        [
+          "Pour",
+          "Électricité pilotable et peu carbonée, indépendance face aux importations d'énergie, savoir-faire industriel à préserver."
+        ],
+        [
+          "Contre",
+          "Coûts et retards des chantiers, capitaux immobilisés pour des décennies, renouvelables moins chères à installer."
+        ]
+      ],
+      "refs": [
+        "<b>Investissement et actualisation.</b> Un projet à très long terme est jugé en actualisant ses coûts et bénéfices ; le taux choisi change tout.",
+        "<b>François Lenglet.</b> Les nouveaux réacteurs doivent préserver l'indépendance énergétique (cité par Cosmos Finance).",
+        "<b>Élie Cohen.</b> Le Colbertisme high tech : la réussite des grands programmes industriels de l'État français."
+      ],
+      "accroche": "En 2025, le nucléaire a produit 68 % de l'électricité française, et la France s'apprête à lancer quatorze nouveaux réacteurs.",
+      "sujets": [
+        "L'État doit-il mener une politique industrielle ?",
+        "La transition énergétique est-elle compatible avec la souveraineté ?",
+        "Comment financer les investissements de long terme ?"
+      ]
+    }
+  ],
+  "flash": [
+    [
+      "−14 %",
+      "Bitcoin jeudi",
+      "Brièvement sous 51 000 $, plus bas depuis plus de deux ans."
+    ],
+    [
+      "126 000 $",
+      "Record du bitcoin",
+      "Il en a perdu près de 58 % depuis."
+    ],
+    [
+      "852 500",
+      "Bitcoins de Strategy",
+      "Le stock vaut environ 32 % de moins que son prix d'achat (IBTimes)."
+    ],
+    [
+      "8",
+      "Géants signataires",
+      "Appel commun à passer au chiffrement post-quantique."
+    ],
+    [
+      "96 ans",
+      "Warren Buffett",
+      "Mort le 1er décembre ; empire de plus de 1 000 Md$."
+    ],
+    [
+      "200 000",
+      "Emplois menacés",
+      "Selon le Medef, à cause du budget 2027."
+    ],
+    [
+      "68 %",
+      "Part du nucléaire",
+      "Dans l'électricité française en 2025."
+    ],
+    [
+      "3 302",
+      "Milliardaires",
+      "Pour 19 700 Md$ de fortune cumulée, selon UBS."
+    ],
+    [
+      "79,5 %",
+      "Participation en Espagne",
+      "Record depuis plus de 40 ans aux législatives du 29 novembre."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "Quelle agence a appelé à accélérer le passage au chiffrement post-quantique ?",
+      "o": [
+        "La Fed",
+        "La NSA",
+        "La SEC",
+        "Le FBI"
+      ],
+      "a": 1,
+      "e": "La NSA, le 2 décembre, après des découvertes d'entreprises d'IA."
+    },
+    {
+      "q": "Quel type de cryptographie la NSA juge-t-elle à remplacer en priorité ?",
+      "o": [
+        "Le chiffrement symétrique AES",
+        "Les courbes elliptiques",
+        "Les fonctions de hachage",
+        "Le code de César"
+      ],
+      "a": 1,
+      "e": "La plupart des grandes cryptomonnaies utilisent justement la cryptographie à courbes elliptiques."
+    },
+    {
+      "q": "Combien de semaines de baisse consécutives le bitcoin vient-il d'aligner ?",
+      "o": [
+        "3",
+        "5",
+        "9",
+        "14"
+      ],
+      "a": 2,
+      "e": "Une série inédite depuis 2014 (Cosmos Finance)."
+    },
+    {
+      "q": "Devant quelle commission Jensen Huang a-t-il témoigné le 3 décembre ?",
+      "o": [
+        "La commission bancaire du Sénat",
+        "La commission des forces armées",
+        "La Cour suprême",
+        "La FTC"
+      ],
+      "a": 0,
+      "e": "Il y a reconnu l'existence de circuits de contrebande de puces Nvidia vers la Chine."
+    },
+    {
+      "q": "Qui dirige Berkshire Hathaway depuis le retrait de Warren Buffett ?",
+      "o": [
+        "Charlie Munger",
+        "Howard Buffett",
+        "Greg Abel",
+        "Ajit Jain"
+      ],
+      "a": 2,
+      "e": "Buffett lui a passé la main l'an dernier (MoneyStack)."
+    },
+    {
+      "q": "Quelle part de l'électricité française le nucléaire a-t-il produite en 2025 ?",
+      "o": [
+        "45 %",
+        "56 %",
+        "68 %",
+        "80 %"
+      ],
+      "a": 2,
+      "e": "Un record mondial, contre 15 % pour l'éolien et le solaire."
+    },
+    {
+      "q": "Selon Piketty, quand le patrimoine tend-il à se concentrer ?",
+      "o": [
+        "Quand r > g",
+        "Quand r < g",
+        "Quand l'inflation est nulle",
+        "Quand le chômage baisse"
+      ],
+      "a": 0,
+      "e": "Si le rendement du capital dépasse la croissance, les patrimoines hérités progressent plus vite que les revenus du travail."
+    },
+    {
+      "q": "Quel parti doit gouverner l'Espagne avec Vox ?",
+      "o": [
+        "Le PSOE",
+        "Sumar",
+        "Le Parti populaire",
+        "Ciudadanos"
+      ],
+      "a": 2,
+      "e": "Le Parti populaire d'Alberto Núñez Feijóo a battu Pedro Sánchez le 29 novembre."
+    }
+  ],
+  "colle": {
+    "title": "Les marchés financiers sont-ils rationnels ?",
+    "parts": [
+      [
+        "Les marchés intègrent l'information",
+        [
+          "Efficience au sens de Fama : l'alerte de la NSA est intégrée en quelques heures dans le prix du bitcoin",
+          "Réallocation logique : les banques reculent, Cloudflare et la cybersécurité montent"
+        ]
+      ],
+      [
+        "Mais ils surréagissent aux récits",
+        [
+          "Une menace théorique, sans attaque démontrée, provoque −14 % et un milliard de liquidations",
+          "Keynes et le concours de beauté, Kindleberger et les paniques : chacun vend parce que les autres vendent"
+        ]
+      ],
+      [
+        "La rationalité dépend des institutions",
+        [
+          "Effet de levier et produits dérivés amplifient les chocs ; les ETF accélèrent les sorties (6,5 Md$)",
+          "Régulation et politique monétaire (hausse des taux attendue) encadrent les excès"
+        ]
+      ]
+    ]
+  },
+  "matrix": {
+    "cols": [
+      "myFT Daily Digest",
+      "FT Opinion",
+      "Aktionnaire",
+      "Cosmos Finance",
+      "The Next Big Sh*t",
+      "MoneyStack",
+      "The Friday memo",
+      "Fortune",
+      "IBTimes",
+      "The Hill",
+      "CNBC",
+      "AP",
+      "Gray News",
+      "Économie Matin",
+      "Public Sénat",
+      "Swissinfo",
+      "Météo-France",
+      "Charles Schwab"
+    ],
+    "rows": [
+      [
+        "Alerte cryptographique et bitcoin",
+        [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        "Huang devant le Sénat",
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        "Robots chinois",
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        "Emploi et moral des patrons",
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        "Nucléaire",
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        "Mort de Warren Buffett",
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        "Taux de la Fed",
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        "Milliardaires et inégalités",
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        "Droite en Europe",
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        "Climat et faim",
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    ]
+  },
+  "sources": [
+    [
+      "myFT Daily Digest",
+      "newsletter, ven. 4",
+      "Alerte de la NSA, banques, bitcoin, audition de Huang, robots chinois"
+    ],
+    [
+      "FT Opinion",
+      "newsletter, ven. 4",
+      "BBC et redevance, concentration des levées de fonds en Europe"
+    ],
+    [
+      "Aktionnaire",
+      "newsletter, ven. 4",
+      "Cryptographie et bitcoin, Cloudflare, Huang, Vinted, KKR, Stellantis, nucléaire, arrêts maladie"
+    ],
+    [
+      "Cosmos Finance (Économix)",
+      "newsletter, ven. 4",
+      "Krach du bitcoin, nucléaire, Medef, milliardaires, Insee, robots, climat"
+    ],
+    [
+      "The Next Big Sh*t",
+      "newsletter, ven. 4",
+      "Bitcoin, MWM, roll-ups IA, emploi des jeunes, moral des patrons, Macron et les juniors"
+    ],
+    [
+      "MoneyStack",
+      "newsletter, ven. 4",
+      "Warren Buffett, retraites, épargne salariale, IA européenne, Fed, robots, emploi"
+    ],
+    [
+      "The Friday memo",
+      "newsletter, jeu. 3",
+      "Frederiksen et Meloni, Mélenchon 2027, alerte alimentaire de l'ONU"
+    ],
+    [
+      "Fortune",
+      "web, 3 déc.",
+      "Date de l'alerte de la NSA, signataires de la déclaration, Coinbase, Cloudflare"
+    ],
+    [
+      "IBTimes",
+      "web, 3 déc.",
+      "Strategy : 852 500 bitcoins, pertes latentes"
+    ],
+    [
+      "The Hill",
+      "web, 3 déc.",
+      "Principaux moments de l'audition de Huang"
+    ],
+    [
+      "CNBC",
+      "web, 3 déc.",
+      "Audition de Huang ; entrée d'Anthropic au Nasdaq-100"
+    ],
+    [
+      "AP (via ADN)",
+      "web, 29 nov.",
+      "Résultats des élections espagnoles"
+    ],
+    [
+      "Gray News (Cleveland 19)",
+      "web, 1er déc.",
+      "Annonce de la mort de Warren Buffett"
+    ],
+    [
+      "Économie Matin",
+      "web, 20 oct.",
+      "Estimation du Medef sur l'emploi et le budget 2027"
+    ],
+    [
+      "Public Sénat",
+      "web, 2026",
+      "Contexte de la relance du nucléaire"
+    ],
+    [
+      "Swissinfo",
+      "web, déc. 2025",
+      "Nombre de milliardaires selon UBS"
+    ],
+    [
+      "Météo-France (via Tameteo)",
+      "web, 3 sept.",
+      "Été 2026 le plus chaud depuis 1900"
+    ],
+    [
+      "Charles Schwab",
+      "web, 28 oct.",
+      "Décision d'octobre de la Fed"
+    ],
+    [
+      "Axios",
+      "web, 1er déc.",
+      "Groupe de cryptographes face aux percées de l'IA"
+    ]
+  ],
+  "ia": {
+    "toc": "L'IA force la bascule post-quantique, Claude réussit 28 défis de recherche sur 48, et les modèles à poids ouverts se multiplient.",
+    "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+    "signalTitle": "Quand l'IA touche aux fondations",
+    "signal": [
+      {
+        "img": "img/2026-12-04/chiffrement.jpg",
+        "alt": "Cadenas parmi des chiffres binaires",
+        "credit": "via myFT Daily Digest",
+        "eyebrow": "Sécurité",
+        "title": "Les laboratoires d'IA déclenchent la bascule post-quantique",
+        "text": [
+          "Selon le FT, des découvertes d'OpenAI et d'Anthropic ont poussé la NSA à demander, le 2 décembre, une transition accélérée vers la cryptographie post-quantique. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle ont signé une déclaration commune dans le même sens (myFT, Fortune).",
+          "Coinbase a déclaré une alerte interne « Code Red » pour accélérer ses protections ; un de ses cryptographes estime que les actifs « ne sont pas menacés aujourd'hui ». La NSA a aussi invité les laboratoires d'IA à la prudence dans leurs recherches en cryptographie (Fortune, The Neuron)."
+        ],
+        "why": "C'est la première fois que des capacités de modèles d'IA déclenchent une consigne de sécurité nationale de cette ampleur. Aucune attaque concrète n'a été démontrée ; la réponse passe par la migration des protocoles, un chantier de plusieurs années pour les banques, les plateformes et les États.",
+        "sources": [
+          "myFT Daily Digest",
+          "Fortune (web)",
+          "The Neuron (web)"
+        ],
+        "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/"
+      },
+      {
+        "eyebrow": "Recherche",
+        "title": "Claude améliore 28 travaux de recherche publiés sur 48",
+        "text": [
+          "Des chercheurs de Berkeley ont retiré d'une copie de 48 dépôts de code publiés la partie qui implémente leur contribution principale, puis donné cinq heures à des agents pour faire mieux. Pour réussir, il fallait battre l'original sur toutes les mesures, y compris sur des charges inédites (The Neuron).",
+          "Claude Opus 5.5, utilisé dans Claude Code, réussit 28 défis sur 48 (58 %), devant Gemini 4 Carbon et Gemini 4 Argon avec 26 chacun. Aucun des 12 agents testés n'a réussi 16 des défis."
+        ],
+        "why": "Le banc d'essai FrontierCS 2 ne mesure plus la résolution d'exercices mais l'amélioration de travaux de recherche réels, dans 13 domaines de l'informatique. Reste à vérifier que ces gains tiennent hors d'un cadre contrôlé.",
+        "sources": [
+          "The Neuron (web)"
+        ],
+        "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+      },
+      {
+        "eyebrow": "Poids ouverts",
+        "title": "Amazon, Alibaba et l'Europe ouvrent leurs modèles",
+        "text": [
+          "Amazon publie Ergo, son premier modèle à poids ouverts, spécialisé dans le code et les tâches d'agent : plus de 400 jetons par seconde sur Bedrock, pour 1 $ par million de jetons en entrée et 3 $ en sortie (The Neuron).",
+          "Alibaba sort Qwen4-35B-A3B sous licence Apache 2.0, dont seuls 3 milliards de paramètres sont actifs à chaque jeton. Le consortium OpenEuroLLM publie un modèle de 9 milliards de paramètres avec ses poids, ses données, son code et ses journaux d'entraînement."
+        ],
+        "why": "Les modèles ouverts permettent de faire tourner une IA chez soi, sans abonnement ni envoi de données. Mouvement inverse : DeepSeek pourrait restreindre ses prochaines publications, par crainte d'usages dans des cyberattaques (The Neuron).",
+        "sources": [
+          "The Neuron (web)",
+          "SiliconANGLE (web)",
+          "DEV Community (web)"
+        ],
+        "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/"
+      }
+    ],
+    "models": [
+      {
+        "name": "Ergo",
+        "maker": "Amazon",
+        "date": "1er déc.",
+        "access": "Poids ouverts ; 1 100 milliards de paramètres, pensé pour le code et les agents ; utilisable sur Amazon Bedrock. Un mode turbo à 2 200 jetons par seconde est en préversion limitée.",
+        "price": "1 $ / 3 $ par million de jetons (entrée / sortie) sur Bedrock"
+      },
+      {
+        "name": "Qwen4-35B-A3B",
+        "maker": "Alibaba",
+        "date": "4 déc.",
+        "access": "Premier modèle ouvert de la famille Qwen4, sur Hugging Face et ModelScope, avec une version FP8 ; environ 3 milliards de paramètres actifs, assez léger pour une machine personnelle bien équipée.",
+        "price": "Gratuit (Apache 2.0)"
+      },
+      {
+        "name": "OpenEuroLLM Prelude 9B",
+        "maker": "OpenEuroLLM",
+        "date": "3 déc.",
+        "access": "Modèle de base européen, texte seulement, entraîné sur environ 10 000 milliards de jetons ; poids, données, code et journaux publiés.",
+        "price": "Gratuit (Apache 2.0)"
+      },
+      {
+        "name": "MedGemma 2",
+        "maker": "Google",
+        "date": "4 déc.",
+        "access": "Modèle ouvert pour la santé, bâti sur Gemma 4, utilisable sur serveur ou hors ligne ; destiné aux développeurs, pas à un usage médical direct.",
+        "price": "Gratuit (poids ouverts)"
+      },
+      {
+        "name": "Crashtral",
+        "maker": "Mistral",
+        "date": "annoncé le 3 déc.",
+        "access": "Modèle de physique qui prédit en quelques secondes la trajectoire d'un véhicule lors d'un choc ; destiné aux constructeurs automobiles, disponible en janvier selon NBS.",
+        "price": "Offre professionnelle"
+      }
+    ],
+    "claudeTitle": "Outils",
+    "claude": [
+      {
+        "k": "Claude",
+        "t": "Claude sur Apple Watch",
+        "d": "Application officielle, gratuite sur toutes les offres : conversations vocales, reprise des échanges récents, changement de modèle, validation depuis le poignet des actions d'un outil connecté. Il faut watchOS 26 et l'iPhone à proximité environ tous les 14 jours pour se reconnecter (MacRumors, aide Claude)."
+      },
+      {
+        "k": "Claude Code",
+        "t": "Chercher une commande dans l'aide",
+        "d": "La version 2.1.336 ajoute une recherche dans les listes de commandes de /help, et rend cliquables les noms de fichiers dans le terminal de Claude Code Desktop (macOS et Linux).",
+        "cmd": "/help",
+        "cmdLabel": "Dans Claude Code"
+      }
+    ],
+    "repos": [
+      {
+        "name": "cathrynlavery/diagram-design",
+        "stars": "78,8 k",
+        "week": "+759 en un jour",
+        "lang": "HTML",
+        "what": "Un skill pour agents qui dessine des schémas dans un seul fichier HTML + SVG autonome : 54 types de diagrammes, à vos couleurs.",
+        "why": "Pour produire des schémas propres (frises, cartes de causes, organigrammes) à partir d'une simple demande, réutilisables dans des fiches ou des présentations.",
+        "cmd": "npx skills add cathrynlavery/diagram-design"
+      },
+      {
+        "name": "zhouxiaoka/autoclip",
+        "stars": "21,8 k",
+        "week": "+694 en un jour",
+        "lang": "Python",
+        "what": "Alternative libre à OpusClip : découpe des vidéos longues (podcasts, cours, interviews) en extraits courts, avec sous-titres, cadrage et titres, en local.",
+        "why": "Un vrai outil de production vidéo sans abonnement, pilotable depuis Claude Code grâce à son serveur MCP.",
+        "cmd": "claude mcp add autoclip -- uvx autoclip-mcp"
+      },
+      {
+        "name": "firecrawl/firecrawl",
+        "stars": "216,5 k",
+        "week": "+966 en un jour",
+        "lang": "TypeScript",
+        "what": "Transforme des pages web en texte propre ou en données structurées pour les agents.",
+        "why": "La brique de base pour automatiser une veille ou constituer une base documentaire à partir de sites. La version hébergée est payante au-delà d'un quota ; le code est ouvert.",
+        "cmd": "npx -y firecrawl-cli@latest scrape https://firecrawl.dev"
+      }
+    ],
+    "briefs": [
+      [
+        "Cybersécurité",
+        "GPT-6.2 Astra a réussi les 12 essais d'un banc d'essai britannique difficile en cybersécurité, protections désactivées ; le NCSC appelle les organisations à revoir leur préparation (The Neuron)."
+      ],
+      [
+        "OpenAI",
+        "L'entreprise aurait manqué ses objectifs internes de chiffre d'affaires : environ 50 Md$ en rythme annuel fin novembre, quasi stable sur deux mois (The Neuron)."
+      ],
+      [
+        "Bourse",
+        "Anthropic entrera au Nasdaq-100 le 21 décembre ; l'action a clôturé à 121,04 $ le 3 décembre (CNBC)."
+      ],
+      [
+        "Usages",
+        "Sur 22 outils d'IA, cinq seulement croissent tout en gardant leurs utilisateurs : Claude, ChatGPT, Gemini, Mistral et DeepSeek ; 81 % des visiteurs de ChatGPT reviennent (MoneyStack, d'après Similarweb)."
+      ],
+      [
+        "Santé",
+        "Le NHS anglais approuve CaRi-Heart, un outil d'Oxford qui évalue le risque d'infarctus jusqu'à dix ans à l'avance à partir d'un scanner cardiaque (The Neuron)."
+      ],
+      [
+        "Washington",
+        "Le groupe de travail de la Maison-Blanche sur l'IA fixe ses premières échéances de sécurité aux développeurs de modèles les plus avancés (The Neuron)."
+      ]
+    ],
+    "sources": [
+      [
+        "The Neuron",
+        "web, 3 et 4 déc.",
+        "FrontierCS 2, Ergo, MedGemma 2, Crashtral, DeepSeek, GPT-6.2 Astra, OpenAI, NHS"
+      ],
+      [
+        "Fortune",
+        "web, 3 déc.",
+        "Alerte de la NSA, déclaration commune, Coinbase"
+      ],
+      [
+        "SiliconANGLE",
+        "web, 3 déc.",
+        "Modèles à poids ouverts de la semaine"
+      ],
+      [
+        "DEV Community",
+        "web, 3 déc.",
+        "OpenEuroLLM Prelude 9B"
+      ],
+      [
+        "MacRumors",
+        "web, 1er déc.",
+        "Claude sur Apple Watch"
+      ],
+      [
+        "Changelog Claude Code",
+        "web, v2.1.336",
+        "Recherche dans /help, corrections"
+      ],
+      [
+        "CNBC",
+        "web, 3 déc.",
+        "Entrée d'Anthropic au Nasdaq-100"
+      ],
+      [
+        "GitHub",
+        "web, 4 déc.",
+        "Dépôts en tendance et commandes d'installation"
+      ]
+    ]
+  }
+}
