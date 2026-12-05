@@ -1,0 +1,1329 @@
+{
+ "date": "2026-12-05",
+ "label": "Samedi 5 décembre 2026",
+ "period": "4 au 5 décembre",
+ "sourcesCount": 3,
+ "countLabel": "3 newsletters + 12 sources web",
+ "hero": {
+  "img": "img/2026-12-05/wallstreet.jpg",
+  "alt": "Panneau de Wall Street devant un drapeau américain à New York",
+  "credit": "via Yahoo Finance",
+  "eyebrow": "À la une",
+  "title": "Emplois en baisse, peur de l'IA : Wall Street décroche",
+  "lede": "L'économie américaine a perdu 6 000 emplois en novembre, alors qu'on en attendait environ 90 000 de plus. Le même jour, la crainte que l'IA casse les systèmes de chiffrement a fait chuter le Nasdaq de 2,37 % et le bitcoin sous 50 000 dollars. Banques, BCE et OCDE parlent désormais d'un risque économique réel."
+ },
+ "brief": [
+  [
+   "États-Unis",
+   "Novembre : −6 000 emplois, contre environ +90 000 attendus ; le chômage recule pourtant à 4,0 % (FT Newswrap, Morningstar)."
+  ],
+  [
+   "Marchés",
+   "Le Nasdaq perd 2,37 % et le S&P 500 1,47 % ; le bitcoin passe sous 50 000 $ pour la première fois depuis environ deux ans (myFT, CNBC)."
+  ],
+  [
+   "Tech",
+   "Nvidia reporte son rapport trimestriel après avoir trouvé des « faiblesses significatives » dans ses contrôles, liées à Jensen Huang (myFT, CBS News)."
+  ],
+  [
+   "Croissance",
+   "L'OCDE relève sa prévision mondiale pour 2026 à 3,2 %, portée par l'investissement dans l'IA, mais juge le risque cyber « important » (FT Newswrap, OCDE)."
+  ],
+  [
+   "Diplomatie",
+   "Moscou convoque les ambassadeurs français et britannique pour un faux compte rendu d'appel entre Macron et Burnham (FT Newswrap, Al Jazeera)."
+  ]
+ ],
+ "figures": [
+  {
+   "v": "−6 000",
+   "l": "emplois perdus aux États-Unis en novembre, contre environ +90 000 attendus (FT Newswrap)",
+   "dir": "down"
+  },
+  {
+   "v": "−2,37 %",
+   "l": "chute du Nasdaq Composite vendredi, à 24 186,78 points (CNBC)",
+   "dir": "down"
+  },
+  {
+   "v": "3,2 %",
+   "l": "croissance mondiale prévue par l'OCDE pour 2026, contre 2,9 % en septembre (OCDE)",
+   "dir": "up"
+  },
+  {
+   "v": "6 %",
+   "l": "nouveau taux directeur de la Banque centrale indienne, +0,5 point (FT Newswrap, Forbes India)",
+   "dir": "up"
+  }
+ ],
+ "themes": [
+  {
+   "title": "Marchés : la peur change de visage",
+   "stories": [
+    {
+     "eyebrow": "Emploi",
+     "title": "Le marché du travail américain cale",
+     "text": [
+      "En novembre, les États-Unis ont perdu 6 000 emplois, très loin de la hausse d'environ 90 000 attendue. Le chiffre d'octobre a aussi été revu en baisse, de +165 000 à +144 000 (FT Newswrap, Morningstar).",
+      "Paradoxe : le taux de chômage recule de 4,1 % à 4,0 %, son plus bas depuis janvier 2025. Selon un analyste de Franklin Templeton, c'est parce que des actifs quittent le marché du travail, pas parce qu'on embauche plus. Le salaire horaire moyen progresse de 0,2 %, à 38,10 $ (Morningstar)."
+     ],
+     "why": "Un chômage qui baisse peut cacher une économie qui ralentit : tout dépend du nombre de personnes qui cherchent un emploi. Les taux à deux ans ont reculé après la publication (myFT) : les investisseurs parient sur une Fed moins pressée de relever ses taux en 2027 (Morningstar).",
+     "rep": 2,
+     "sources": [
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "Morningstar (web)"
+     ],
+     "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts",
+     "more": [
+      "<b>Taux d'activité.</b> Le chômage ne compte que ceux qui cherchent un emploi : si des gens renoncent, le taux baisse mécaniquement.",
+      "<b>La Fed.</b> Selon Morningstar, les marchés s'attendent à ce qu'elle ralentisse le rythme de ses hausses de taux."
+     ],
+     "prog": "Chômage et ses mesures, marché du travail, politique monétaire"
+    },
+    {
+     "img": "img/2026-12-05/bitcoin.jpg",
+     "alt": "Pièces de bitcoin posées sur un téléphone affichant un cours",
+     "credit": "via Yahoo Finance",
+     "eyebrow": "Crypto",
+     "title": "Le bitcoin passe sous 50 000 dollars",
+     "text": [
+      "Vendredi, le bitcoin est tombé sous 50 000 $ pour la première fois depuis environ deux ans ; il cotait 48 490 $ en fin de séance, en baisse de 8,1 % (Yahoo Finance). Le FT relie la chute à la crainte que l'IA puisse casser sa sécurité (myFT).",
+      "Les dirigeants du secteur s'inquiètent : sans organe de décision central, le bitcoin peine à changer de protection. Sans mise à jour du chiffrement, on parlerait du bitcoin qui « meurt », prévient un des auteurs de BIP 361, une proposition de réforme (FT Newswrap)."
+     ],
+     "why": "La décentralisation, qui faisait l'attrait du bitcoin, devient une faiblesse : personne ne peut imposer vite une mise à jour. Aucune attaque concrète contre sa cryptographie n'a pourtant été démontrée à ce jour (Yahoo Finance).",
+     "rep": 2,
+     "sources": [
+      "myFT Daily Digest",
+      "FT Newswrap",
+      "Yahoo Finance (web)"
+     ],
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-dives-below-50k-first-210621456.html",
+     "prog": "Monnaie et confiance, instabilité financière"
+    },
+    {
+     "eyebrow": "Banques",
+     "title": "La BCE pousse les banques à renforcer leur chiffrement",
+     "text": [
+      "Les banques s'attendent à une refonte de leur cybersécurité chiffrée à plusieurs milliards de dollars. Selon une source du FT, la BCE va écrire aux plus grandes banques de la zone euro pour leur demander de se protéger et de rendre compte de leurs progrès (FT Newswrap).",
+      "Le Centre national de cybersécurité britannique et la NSA américaine ont lancé des avertissements similaires cette semaine (FT Newswrap)."
+     ],
+     "why": "La sécurité des paiements est un bien commun : si une banque est attaquée, la confiance dans tout le système peut en pâtir. C'est pourquoi le superviseur, et non chaque banque seule, fixe le rythme.",
+     "rep": 1,
+     "sources": [
+      "FT Newswrap",
+      "TNW (web)"
+     ],
+     "url": "https://thenextweb.com/news/ecb-eurozone-banks-tighter-cyber-security-ai"
+    }
+   ]
+  },
+  {
+   "title": "La tech sous surveillance",
+   "stories": [
+    {
+     "img": "img/2026-12-05/huang.jpg",
+     "alt": "Jensen Huang assis face aux photographes lors d'une audition au Congrès",
+     "credit": "via myFT Daily Digest",
+     "eyebrow": "Nvidia",
+     "title": "Nvidia ne peut pas publier ses comptes à temps",
+     "text": [
+      "Nvidia a déclaré à la SEC qu'elle ne pouvait pas déposer son rapport du trimestre clos le 25 octobre. L'entreprise a découvert des « faiblesses significatives » dans ses contrôles internes, liées au comportement de Jensen Huang et d'un ancien dirigeant (myFT, CBS News).",
+      "Les failles portent sur la déclaration des conflits d'intérêts par la direction. Nvidia précise que ses comptes passés ne sont pas faux. Donald Trump a dit n'avoir vu « rien de criminel » dans le témoignage de Huang au Congrès (myFT, CBS News)."
+     ],
+     "why": "Les contrôles internes garantissent que les chiffres publiés sont fiables : c'est la base de la confiance des investisseurs. L'action a perdu jusqu'à 8 % ; Huang doit encore être entendu à huis clos le 10 décembre par la commission du renseignement de la Chambre.",
+     "rep": 2,
+     "sources": [
+      "myFT Daily Digest",
+      "FT Newswrap",
+      "CBS News (web)"
+     ],
+     "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/",
+     "more": [
+      "<b>Gouvernance.</b> Un dirigeant tout-puissant et un conseil mal informé : un cas d'école de problème principal-agent."
+     ],
+     "prog": "Gouvernance d'entreprise, théorie de l'agence, information financière"
+    },
+    {
+     "eyebrow": "Bourse",
+     "title": "Anthropic entre dans le Nasdaq 100 le 21 décembre",
+     "text": [
+      "Introduite en Bourse mi-novembre, Anthropic rejoindra l'indice Nasdaq 100 le 21 décembre grâce à une règle d'entrée accélérée pour les nouvelles cotations (FT Newswrap, CNBC).",
+      "J.P. Morgan estime que les fonds indiciels devront acheter environ 12,7 Md$ d'actions ; le poids initial d'Anthropic dans l'indice serait d'environ 0,8 % (CNBC)."
+     ],
+     "why": "Les fonds passifs copient un indice : quand une société y entre, ils doivent l'acheter, quel que soit son prix. Cette gestion passive pèse de plus en plus lourd sur les cours.",
+     "rep": 2,
+     "sources": [
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "CNBC (web)"
+     ],
+     "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+     "prog": "Marchés financiers, gestion passive"
+    },
+    {
+     "img": "img/2026-12-05/labos.jpg",
+     "alt": "Logos d'OpenAI et d'Anthropic sur des écrans",
+     "credit": "via myFT Daily Digest",
+     "eyebrow": "Sécurité",
+     "title": "OpenAI et Anthropic mal protégés contre les hackers d'État",
+     "text": [
+      "Selon des audits cités par le FT, les deux laboratoires ne se protègent pas assez contre des attaques sophistiquées visant à voler les poids de leurs modèles, notamment de la part de hackers d'État chinois (myFT).",
+      "Au Royaume-Uni, Anthropic refuse de remettre aux députés un rapport d'évaluation non censuré, au nom de la confidentialité commerciale (myFT)."
+     ],
+     "why": "Les poids d'un modèle sont le fruit de milliards de dollars de calcul : les voler, c'est copier le produit. Le dossier pose la question du contrôle démocratique sur des entreprises privées devenues stratégiques.",
+     "rep": 1,
+     "sources": [
+      "myFT Daily Digest"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Croissance et banques centrales",
+   "stories": [
+    {
+     "eyebrow": "OCDE",
+     "title": "L'IA soutient la croissance mondiale",
+     "text": [
+      "L'OCDE prévoit désormais 3,2 % de croissance mondiale en 2026, contre 2,9 % en septembre, puis 3,3 % en 2027 et 2028. Les investissements et le commerce liés à l'IA soutiennent l'activité (OCDE).",
+      "Le Royaume-Uni connaît la plus forte révision du G7 : 1,6 % cette année au lieu de 1,1 %. Mais l'OCDE juge « important » le risque de cyberattaques menées par l'IA (FT Newswrap)."
+     ],
+     "why": "Selon l'OCDE, l'IA a aidé l'économie mondiale à résister à la flambée des prix due à la guerre en Iran. Son secrétaire général, Mathias Cormann, appelle les États à reconstituer leurs marges budgétaires (OCDE, FT Newswrap).",
+     "rep": 2,
+     "sources": [
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "OCDE (web)"
+     ],
+     "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+     "more": [
+      "<b>Productivité.</b> L'OCDE envisage que les gains de productivité de l'IA arrivent plus vite que prévu (OCDE)."
+     ],
+     "prog": "Croissance, innovation et productivité, chocs d'offre"
+    },
+    {
+     "eyebrow": "Inde",
+     "title": "L'Inde relève ses taux d'un demi-point",
+     "text": [
+      "La Banque centrale indienne a relevé son taux directeur de 0,5 point, à 6 %, sa plus forte hausse depuis quatre ans (FT Newswrap, Forbes India).",
+      "Les économistes attendaient plutôt 0,25 point. L'inflation dépasse le plafond de tolérance de 6 %, sur fond de croissance solide et de roupie en hausse (Forbes India, FT Newswrap)."
+     ],
+     "why": "Monter les taux renchérit le crédit, freine la demande et donc les prix. La banque centrale accepte un peu moins de croissance pour défendre la valeur de la monnaie.",
+     "rep": 1,
+     "sources": [
+      "FT Newswrap",
+      "Forbes India (web)"
+     ],
+     "url": "https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352",
+     "prog": "Politique monétaire, inflation, pays émergents"
+    },
+    {
+     "eyebrow": "Zone euro",
+     "title": "Inflation en recul, hausse de la BCE attendue",
+     "text": [
+      "L'inflation de la zone euro est revenue à 3,7 % en novembre, contre 4,0 % en octobre ; l'inflation sous-jacente recule à 2,4 % (RTÉ).",
+      "Les marchés s'attendent malgré tout à une hausse d'un quart de point lors de la réunion de la BCE des 16 et 17 décembre, la troisième de l'année (RTÉ)."
+     ],
+     "why": "La BCE relève ses taux depuis juin, après la flambée du pétrole et du gaz due à la guerre en Iran. Elle hésite sur la suite : l'inflation baisse, mais reste loin de l'objectif de 2 %.",
+     "rep": 0,
+     "sources": [
+      "RTÉ (web)"
+     ],
+     "url": "https://www.rte.ie/news/business/2026/1201/1601278-euro-zone-flash-inflation-november-reading/"
+    }
+   ]
+  },
+  {
+   "title": "Géopolitique et régulation",
+   "stories": [
+    {
+     "img": "img/2026-12-05/casey.jpg",
+     "alt": "L'ambassadeur britannique Nigel Casey entouré de journalistes à Moscou",
+     "credit": "AFP, via Al Jazeera",
+     "eyebrow": "Russie",
+     "title": "Moscou s'appuie sur un faux appel Macron-Burnham",
+     "text": [
+      "La Russie a convoqué les ambassadeurs de France et du Royaume-Uni au sujet d'un compte rendu d'appel entre Emmanuel Macron et le Premier ministre britannique Andy Burnham. Les responsables occidentaux y voient une campagne de désinformation coordonnée (FT Newswrap).",
+      "Le texte, qui évoque l'Ukraine, Kaliningrad et la Crimée, a d'abord circulé en japonais puis a été publié le 1er décembre sur Medium. Paris et Londres affirment qu'aucun appel n'a eu lieu ; la France a convoqué à son tour un diplomate russe (Al Jazeera, CBS News)."
+     ],
+     "why": "La désinformation est une arme à bas coût : un faux document suffit à créer un incident diplomatique. Elle vise ici à écarter les Européens des discussions sur la paix en Ukraine.",
+     "rep": 1,
+     "sources": [
+      "FT Newswrap",
+      "Al Jazeera (web)",
+      "CBS News (web)"
+     ],
+     "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know",
+     "prog": "Relations internationales, guerre hybride"
+    },
+    {
+     "img": "img/2026-12-05/navire.jpg",
+     "alt": "Porte-conteneurs naviguant près d'une côte boisée",
+     "credit": "via AP / Local10",
+     "eyebrow": "Climat",
+     "title": "Pas de taxe carbone mondiale sur les navires",
+     "text": [
+      "Les discussions de l'Organisation maritime internationale se sont achevées vendredi sans accord sur un prix du carbone pour le transport maritime (FT Newswrap, AP).",
+      "Selon le FT, les États-Unis ont menacé leurs partenaires de sanctions sur leurs navires et leurs cargaisons s'ils soutenaient le projet. Washington défend un dispositif volontaire ; l'UE et des États insulaires du Pacifique veulent une taxe obligatoire (FT Newswrap, AP)."
+     ],
+     "why": "Les émissions des navires ne relèvent d'aucun pays en particulier : seule une règle mondiale peut les taxer. Sans les États-Unis, le passager clandestin l'emporte.",
+     "rep": 1,
+     "sources": [
+      "FT Newswrap",
+      "AP (web)"
+     ],
+     "url": "https://www.local10.com/business/2026/12/04/countries-again-delay-decision-on-global-fee-for-shipping-emissions/",
+     "more": [
+      "<b>Externalité.</b> Le coût climatique du transport n'est pas payé par ceux qui le causent : c'est le cas typique où Pigou recommande une taxe."
+     ],
+     "prog": "Externalités, biens communs mondiaux, gouvernance mondiale"
+    },
+    {
+     "img": "img/2026-12-05/youtubeurs.jpg",
+     "alt": "HugoDécrypte face à un invité politique dans un studio sombre",
+     "credit": "via franceinfo",
+     "eyebrow": "France",
+     "title": "Les youtubeurs politiques soumis au chronomètre",
+     "text": [
+      "L'Arcom a annoncé le 19 novembre que les principaux créateurs de contenus politiques devront respecter le pluralisme pendant la présidentielle : équité entre candidats dès le 16 mars, stricte égalité des temps de parole à partir du 5 avril (HyperTextes).",
+      "Sont visées les chaînes à forte audience qui proposent régulièrement de l'info ou des entretiens politiques, comme HugoDécrypte ; les podcasts uniquement audio ne sont pas concernés (franceinfo)."
+     ],
+     "why": "Des créateurs comme Jean Massiet ou Gaspard G craignent des règles pensées pour des rédactions télé. HyperTextes note un angle mort : c'est l'algorithme de YouTube, pas le chronomètre, qui décide de ce que l'on voit.",
+     "rep": 1,
+     "sources": [
+      "HyperTextes",
+      "franceinfo (web)"
+     ],
+     "url": "https://www.franceinfo.fr/economie/medias/on-vous-presente-les-nouvelles-regles-de-pluralisme-que-l-arcom-veut-appliquer-aux-influenceurs-comme-hugodecrypte-ou-guillaume-pley-pour-la-presidentielle_8292011.html",
+     "prog": "Médias et démocratie, régulation"
+    }
+   ]
+  },
+  {
+   "title": "France : la facture des retraites",
+   "stories": [
+    {
+     "eyebrow": "Retraites",
+     "title": "Les baby-boomers touchent près du double de leurs cotisations",
+     "text": [
+      "En France, près d'un euro de dépense publique sur quatre finance les pensions : plus que l'éducation, les transports, la police, l'armée et le logement réunis (HyperTextes).",
+      "Selon une analyse du Financial Times, les baby-boomers recevront presque deux fois ce qu'ils ont cotisé, tandis que les actifs d'aujourd'hui ne feront que récupérer leur mise (HyperTextes)."
+     ],
+     "why": "Dans un système par répartition, les actifs paient les pensions des retraités. Quand le nombre de retraités augmente plus vite que celui des actifs, la charge se reporte sur les jeunes générations.",
+     "rep": 1,
+     "sources": [
+      "HyperTextes"
+     ],
+     "more": [
+      "<b>Origine.</b> Le système a été pensé après-guerre, quand près d'une personne âgée sur deux vivait dans la pauvreté (HyperTextes)."
+     ],
+     "prog": "Protection sociale, répartition et capitalisation, équité entre générations"
+    },
+    {
+     "eyebrow": "Budget",
+     "title": "Le budget 2027 suspendu au vote du Sénat",
+     "text": [
+      "Rejeté par l'Assemblée en première lecture le 4 novembre, le projet de budget 2027 est examiné au Sénat dans sa version gouvernementale. Les sénateurs ont adopté la partie recettes le 29 novembre, par 194 voix contre 119 (NosParlementaires).",
+      "Le vote sur l'ensemble du texte est prévu le 9 décembre ; le délai constitutionnel de 70 jours expire le 17 décembre à minuit (NosParlementaires)."
+     ],
+     "why": "Si le Parlement ne se prononce pas dans les délais, le gouvernement peut appliquer son budget par ordonnance. L'usage du 49.3 reste aussi évoqué.",
+     "rep": 0,
+     "sources": [
+      "NosParlementaires (web)"
+     ],
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  [
+   "Inde",
+   "Le Parlement indien pourrait passer de 543 à 850 députés, dont un tiers de sièges réservés aux femmes (FT Newswrap)."
+  ],
+  [
+   "Musique",
+   "YouTube ne versera plus de droits d'abonnement pour la musique entièrement générée par IA, jugée « peu travaillée » (myFT)."
+  ],
+  [
+   "Médias",
+   "Le directeur général de la BBC estime que les entreprises d'IA représentent un « réel danger » pour les médias britanniques (myFT)."
+  ],
+  [
+   "Fiscalité",
+   "Le fisc britannique réclame jusqu'à 500 M£ de TVA à IAG, maison mère de British Airways, sur ses points de fidélité Avios (FT Newswrap)."
+  ],
+  [
+   "Chine",
+   "Le drapeau taïwanais dans « GTA VI » provoque la colère de médias d'État chinois ; des contenus liés au jeu sont censurés (FT Newswrap)."
+  ],
+  [
+   "Souveraineté",
+   "Le GPS coûte environ 2 Md$ par an aux contribuables américains ; l'Europe a son propre système, Galileo, sous contrôle civil (HyperTextes)."
+  ],
+  [
+   "Recrutement",
+   "63 % des candidats interrogés ont déjà passé un entretien d'embauche avec une IA, et 38 % ont abandonné un recrutement à cause de cela (HyperTextes)."
+  ]
+ ],
+ "good": "DHL a publié la liste de ses livraisons les plus insolites de 2026 : un gorille des plaines de l'Ouest, victime de trafic, ramené en République du Congo, et des centaines d'échantillons de semences ukrainiennes mis à l'abri en Norvège (FT Newswrap).",
+ "map": {
+  "start": "ia",
+  "nodes": [
+   {
+    "id": "ia",
+    "x": 100,
+    "y": 34,
+    "l": [
+     "L'IA menace",
+     "le chiffrement"
+    ],
+    "t": "La crainte",
+    "d": "Banques, crypto et OCDE alertent sur les cyberattaques dopées à l'IA (FT Newswrap)."
+   },
+   {
+    "id": "emploi",
+    "x": 300,
+    "y": 34,
+    "l": [
+     "Emploi US :",
+     "−6 000 en novembre"
+    ],
+    "t": "Le signal",
+    "d": "Environ +90 000 étaient attendus (FT Newswrap)."
+   },
+   {
+    "id": "btc",
+    "x": 100,
+    "y": 122,
+    "l": [
+     "Bitcoin",
+     "sous 50 000 $"
+    ],
+    "t": "La victime",
+    "d": "Sans organe central, il peine à changer de protection (myFT, FT Newswrap)."
+   },
+   {
+    "id": "nvidia",
+    "x": 300,
+    "y": 122,
+    "l": [
+     "Nvidia reporte",
+     "ses comptes"
+    ],
+    "t": "La défiance",
+    "d": "Faiblesses de contrôle liées à Jensen Huang (myFT, CBS News)."
+   },
+   {
+    "id": "nasdaq",
+    "x": 200,
+    "y": 210,
+    "l": [
+     "Nasdaq −2,37 %",
+     "S&P 500 −1,47 %"
+    ],
+    "t": "La chute",
+    "d": "Les valeurs technologiques reculent le plus (CNBC)."
+   },
+   {
+    "id": "banques",
+    "x": 100,
+    "y": 298,
+    "l": [
+     "Banques : refonte",
+     "de la cybersécurité"
+    ],
+    "t": "La riposte",
+    "d": "La BCE va demander des comptes aux grandes banques (FT Newswrap)."
+   },
+   {
+    "id": "taux",
+    "x": 300,
+    "y": 298,
+    "l": [
+     "Taux à 2 ans",
+     "en baisse"
+    ],
+    "t": "Le pari",
+    "d": "Les investisseurs anticipent une Fed moins dure (myFT, Morningstar)."
+   },
+   {
+    "id": "ocde",
+    "x": 200,
+    "y": 386,
+    "l": [
+     "OCDE : l'IA, moteur",
+     "et risque à la fois"
+    ],
+    "t": "Le bilan",
+    "d": "3,2 % de croissance mondiale prévue, mais un risque cyber « important » (OCDE, FT Newswrap)."
+   }
+  ],
+  "edges": [
+   [
+    "ia",
+    "btc"
+   ],
+   [
+    "ia",
+    "nasdaq"
+   ],
+   [
+    "emploi",
+    "nasdaq"
+   ],
+   [
+    "nvidia",
+    "nasdaq"
+   ],
+   [
+    "emploi",
+    "taux"
+   ],
+   [
+    "btc",
+    "banques"
+   ],
+   [
+    "nasdaq",
+    "banques"
+   ],
+   [
+    "nasdaq",
+    "taux"
+   ],
+   [
+    "banques",
+    "ocde"
+   ],
+   [
+    "taux",
+    "ocde"
+   ]
+  ]
+ },
+ "dossiers": [
+  {
+   "eyebrow": "Finance",
+   "title": "L'IA est-elle devenue un risque systémique ?",
+   "q": "L'IA devait doper la productivité. Elle fait aussi craindre pour le chiffrement qui protège banques et paiements. Une innovation peut-elle menacer la stabilité du système financier tout entier ?",
+   "steps": [
+    [
+     "L'innovation",
+     "Des modèles toujours plus puissants.",
+     "Ils trouvent des failles que les humains ne voyaient pas."
+    ],
+    [
+     "La menace",
+     "Le chiffrement mis en doute.",
+     "Banques, crypto et OCDE alertent sur les cyberattaques dopées à l'IA (FT Newswrap)."
+    ],
+    [
+     "La contagion",
+     "Les marchés décrochent.",
+     "Nasdaq −2,37 %, bitcoin sous 50 000 $ (CNBC, Yahoo Finance)."
+    ],
+    [
+     "La riposte",
+     "Les superviseurs s'en mêlent.",
+     "La BCE va demander aux grandes banques de se protéger (FT Newswrap)."
+    ],
+    [
+     "L'enjeu",
+     "Qui paie la sécurité ?",
+     "Une refonte chiffrée à plusieurs milliards pour les banques (FT Newswrap)."
+    ]
+   ],
+   "split": [
+    [
+     "Un risque systémique",
+     "Toutes les institutions reposent sur les mêmes protections : une faille commune peut toucher tout le système en même temps, comme dans une crise de liquidité."
+    ],
+    [
+     "Un risque maîtrisable",
+     "Aucune attaque n'a été démontrée ; des algorithmes post-quantiques existent ; l'IA sert aussi à défendre, et l'OCDE y voit d'abord un moteur de croissance."
+    ]
+   ],
+   "refs": [
+    "<b>Joseph Schumpeter.</b> La destruction créatrice : l'innovation détruit des positions établies en même temps qu'elle crée de la richesse.",
+    "<b>Hyman Minsky.</b> L'instabilité naît de l'intérieur du système financier, dans les périodes d'euphorie.",
+    "<b>Frank Knight.</b> Le risque se mesure, l'incertitude non : la menace de l'IA relève encore de l'incertitude.",
+    "<b>Ulrich Beck.</b> La société du risque : le progrès technique produit lui-même de nouveaux dangers."
+   ],
+   "accroche": "Le 4 décembre 2026, le Nasdaq a perdu 2,37 % et le bitcoin est passé sous 50 000 dollars, sur la seule crainte que l'IA puisse casser les systèmes de chiffrement.",
+   "sujets": [
+    "L'innovation est-elle source d'instabilité ?",
+    "Faut-il réguler l'innovation financière ?",
+    "Les crises financières sont-elles inévitables ?"
+   ]
+  },
+  {
+   "eyebrow": "Protection sociale",
+   "title": "La répartition, un pacte entre générations en crise ?",
+   "q": "Les baby-boomers français toucheraient près du double de ce qu'ils ont cotisé. Le système par répartition est-il devenu injuste pour les jeunes générations ?",
+   "steps": [
+    [
+     "Le pacte",
+     "Les actifs paient les retraités.",
+     "Un système pensé après-guerre contre la pauvreté des personnes âgées (HyperTextes)."
+    ],
+    [
+     "La démographie",
+     "Plus de retraités, moins d'actifs.",
+     "Le rapport entre cotisants et pensionnés se dégrade."
+    ],
+    [
+     "Le coût",
+     "Un euro public sur quatre.",
+     "Plus que l'éducation, l'armée et le logement réunis (HyperTextes)."
+    ],
+    [
+     "Le déséquilibre",
+     "Des rendements inégaux.",
+     "Près du double pour les boomers, une simple récupération pour les actifs (FT, via HyperTextes)."
+    ],
+    [
+     "Le choix",
+     "Qui doit s'ajuster ?",
+     "Âge de départ, niveau des pensions ou cotisations : chaque levier pèse sur un groupe."
+    ]
+   ],
+   "split": [
+    [
+     "Un pacte à préserver",
+     "La répartition protège de l'inflation et des krachs boursiers ; elle a fait reculer la pauvreté des personnes âgées ; tous les retraités ne sont pas aisés."
+    ],
+    [
+     "Un pacte à réformer",
+     "La charge croissante pèse sur les jeunes et sur l'investissement public ; sanctuariser les pensions hypothèque le budget de demain."
+    ]
+   ],
+   "refs": [
+    "<b>Alfred Sauvy.</b> Les retraites sont toujours payées par la production des actifs, quel que soit le système.",
+    "<b>Paul Samuelson.</b> Le modèle à générations imbriquées (1958) : la répartition rapporte autant que la croissance de la population et des salaires.",
+    "<b>Gøsta Esping-Andersen.</b> Les trois mondes de l'État-providence : la France, modèle « conservateur » fondé sur les cotisations.",
+    "<b>Bismarck et Beveridge.</b> Assurance liée au travail ou protection universelle : les deux logiques du système français."
+   ],
+   "accroche": "En France, près d'un euro de dépense publique sur quatre finance les pensions, plus que l'éducation, la police, l'armée et le logement réunis.",
+   "sujets": [
+    "La protection sociale est-elle encore soutenable ?",
+    "Faut-il opposer les générations ?",
+    "Répartition ou capitalisation ?"
+   ]
+  },
+  {
+   "eyebrow": "Monnaie",
+   "title": "Pourquoi les banques centrales relèvent-elles leurs taux ?",
+   "calc": true,
+   "q": "L'Inde monte ses taux de 0,5 point, la BCE devrait le faire en décembre. Comment une hausse de taux freine-t-elle l'inflation, et à quel prix ?",
+   "steps": [
+    [
+     "Le constat",
+     "L'inflation dépasse la cible.",
+     "En Inde, elle franchit le plafond de 6 % (Forbes India)."
+    ],
+    [
+     "L'outil",
+     "Le taux directeur monte.",
+     "+0,5 point en Inde, à 6 % (FT Newswrap)."
+    ],
+    [
+     "Le crédit",
+     "Emprunter coûte plus cher.",
+     "Ménages et entreprises consomment et investissent moins."
+    ],
+    [
+     "La valorisation",
+     "Les actifs perdent de la valeur.",
+     "Des revenus futurs actualisés à un taux plus élevé valent moins aujourd'hui."
+    ],
+    [
+     "Le résultat",
+     "La demande ralentit, les prix aussi.",
+     "Au prix d'un peu moins de croissance."
+    ]
+   ],
+   "refs": [
+    "<b>Knut Wicksell.</b> Quand le taux d'intérêt est sous le taux « naturel », le crédit s'emballe et les prix montent.",
+    "<b>John Taylor.</b> La règle de Taylor : relever les taux plus que la hausse de l'inflation.",
+    "<b>Milton Friedman.</b> L'inflation est toujours un phénomène monétaire ; la politique monétaire agit avec retard.",
+    "<b>Irving Fisher.</b> Taux nominal = taux réel + inflation anticipée."
+   ],
+   "accroche": "Le 4 décembre 2026, la Banque centrale indienne a relevé son taux directeur de 0,5 point, sa plus forte hausse en quatre ans.",
+   "sujets": [
+    "La politique monétaire peut-elle tout ?",
+    "Faut-il combattre l'inflation à tout prix ?",
+    "L'indépendance des banques centrales"
+   ]
+  }
+ ],
+ "flash": [
+  [
+   "−6 000",
+   "Emplois US en novembre",
+   "Contre environ +90 000 attendus."
+  ],
+  [
+   "4,0 %",
+   "Chômage américain",
+   "Plus bas depuis janvier 2025, car des actifs quittent le marché."
+  ],
+  [
+   "−2,37 %",
+   "Nasdaq vendredi",
+   "S&P 500 −1,47 %."
+  ],
+  [
+   "48 490 $",
+   "Bitcoin en fin de séance",
+   "Sous 50 000 $ pour la première fois depuis environ deux ans."
+  ],
+  [
+   "3,2 %",
+   "Croissance mondiale 2026",
+   "Prévision de l'OCDE, contre 2,9 % en septembre."
+  ],
+  [
+   "1,6 %",
+   "Croissance britannique 2026",
+   "Plus forte révision du G7, contre 1,1 %."
+  ],
+  [
+   "6 %",
+   "Taux directeur indien",
+   "+0,5 point, plus forte hausse en quatre ans."
+  ],
+  [
+   "12,7 Md$",
+   "Achats attendus d'actions Anthropic",
+   "Par les fonds indiciels, selon J.P. Morgan."
+  ],
+  [
+   "1 sur 4",
+   "Euros publics pour les retraites",
+   "Plus que l'éducation, l'armée et le logement réunis."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Combien d'emplois l'économie américaine a-t-elle perdus en novembre ?",
+   "o": [
+    "6 000",
+    "60 000",
+    "90 000",
+    "144 000"
+   ],
+   "a": 0,
+   "e": "6 000, alors qu'on attendait environ 90 000 créations."
+  },
+  {
+   "q": "Pourquoi le chômage américain a-t-il baissé malgré les pertes d'emplois ?",
+   "o": [
+    "Hausse des embauches publiques",
+    "Des actifs ont quitté le marché du travail",
+    "Changement de méthode",
+    "Retour des immigrés"
+   ],
+   "a": 1,
+   "e": "Le taux ne compte que ceux qui cherchent : si des gens renoncent, il baisse."
+  },
+  {
+   "q": "Quelle prévision de croissance mondiale l'OCDE retient-elle pour 2026 ?",
+   "o": [
+    "2,6 %",
+    "2,9 %",
+    "3,2 %",
+    "3,6 %"
+   ],
+   "a": 2,
+   "e": "3,2 %, contre 2,9 % en septembre."
+  },
+  {
+   "q": "À combien la Banque centrale indienne a-t-elle porté son taux directeur ?",
+   "o": [
+    "5,5 %",
+    "5,75 %",
+    "6 %",
+    "6,5 %"
+   ],
+   "a": 2,
+   "e": "6 %, après une hausse de 0,5 point."
+  },
+  {
+   "q": "Quand Anthropic entrera-t-elle dans le Nasdaq 100 ?",
+   "o": [
+    "11 décembre",
+    "17 décembre",
+    "21 décembre",
+    "4 janvier"
+   ],
+   "a": 2,
+   "e": "Le 21 décembre, via une règle d'entrée accélérée."
+  },
+  {
+   "q": "Qu'a découvert Nvidia dans ses contrôles internes ?",
+   "o": [
+    "Une fraude comptable",
+    "Des « faiblesses significatives »",
+    "Un piratage",
+    "Une erreur de change"
+   ],
+   "a": 1,
+   "e": "Des faiblesses liées à la déclaration des conflits d'intérêts de la direction."
+  },
+  {
+   "q": "Quel mot Oxford a-t-il élu mot de l'année 2026 ?",
+   "o": [
+    "Brain rot",
+    "Rage bait",
+    "Slopaganda",
+    "Doomerism"
+   ],
+   "a": 2,
+   "e": "Slopaganda : la propagande produite à la chaîne par l'IA."
+  },
+  {
+   "q": "Qu'est-ce que l'Arcom impose aux grands youtubeurs politiques à partir du 5 avril ?",
+   "o": [
+    "Une licence",
+    "L'égalité des temps de parole",
+    "Une taxe",
+    "L'interdiction d'inviter des candidats"
+   ],
+   "a": 1,
+   "e": "Équité dès le 16 mars, puis stricte égalité à partir du 5 avril."
+  }
+ ],
+ "colle": {
+  "title": "L'innovation est-elle source d'instabilité économique ?",
+  "parts": [
+   [
+    "L'innovation, moteur de croissance",
+    [
+     "Schumpeter : la destruction créatrice renouvelle l'appareil productif",
+     "L'OCDE relève sa prévision mondiale à 3,2 % grâce à l'investissement dans l'IA"
+    ]
+   ],
+   [
+    "Mais elle crée de nouveaux risques",
+    [
+     "La peur que l'IA casse le chiffrement fait chuter le Nasdaq de 2,37 % et le bitcoin sous 50 000 $",
+     "Minsky et Kindleberger : euphorie, récits et paniques ; la gouvernance défaillante de Nvidia nourrit la défiance"
+    ]
+   ],
+   [
+    "Des institutions pour encadrer l'instabilité",
+    [
+     "Superviseurs (BCE, NSA, NCSC) qui imposent une montée en sécurité",
+     "Coopération internationale nécessaire, comme le montre l'échec de la taxe carbone maritime"
+    ]
+   ]
+  ]
+ },
+ "matrix": {
+  "cols": [
+   "myFT Daily Digest",
+   "FT Newswrap",
+   "HyperTextes",
+   "Morningstar",
+   "CNBC",
+   "Yahoo Finance",
+   "CBS News",
+   "OCDE",
+   "Al Jazeera",
+   "Forbes India",
+   "AP",
+   "franceinfo",
+   "NosParlementaires",
+   "RTÉ",
+   "TNW"
+  ],
+  "rows": [
+   [
+    "IA, cyber et marchés",
+    [
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    "Emploi américain",
+    [
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Nvidia et Huang",
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Anthropic au Nasdaq 100",
+    [
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Prévisions de l'OCDE",
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Faux appel Macron-Burnham",
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Taux indiens",
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Taxe carbone maritime",
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Arcom et youtubeurs",
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Retraites et budget",
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "myFT Daily Digest",
+   "newsletter, sam. 5",
+   "Nvidia, Anthropic, sécurité des laboratoires, YouTube, BBC, OCDE, bitcoin"
+  ],
+  [
+   "FT Newswrap",
+   "newsletter, ven. 4",
+   "Emploi américain, IA et cybersécurité, BCE, OCDE, Russie, Inde, taxe carbone maritime"
+  ],
+  [
+   "HyperTextes",
+   "newsletter, ven. 4",
+   "Retraites, GPS et Galileo, recruteurs IA, Arcom, slopaganda"
+  ],
+  [
+   "Morningstar",
+   "web, 4 déc.",
+   "Détail du rapport sur l'emploi de novembre"
+  ],
+  [
+   "CNBC",
+   "web, 3 et 4 déc.",
+   "Clôture des marchés, entrée d'Anthropic dans le Nasdaq 100"
+  ],
+  [
+   "Yahoo Finance",
+   "web, 4 déc.",
+   "Bitcoin sous 50 000 $"
+  ],
+  [
+   "CBS News",
+   "web, 4 et 5 déc.",
+   "Rapport reporté de Nvidia, faux appel Macron-Burnham"
+  ],
+  [
+   "OCDE",
+   "web, 4 déc.",
+   "Perspectives économiques de décembre"
+  ],
+  [
+   "Al Jazeera",
+   "web, 4 déc.",
+   "Convocation des ambassadeurs à Moscou"
+  ],
+  [
+   "Forbes India",
+   "web, 4 déc.",
+   "Hausse du taux directeur indien"
+  ],
+  [
+   "AP (via Local10)",
+   "web, 4 déc.",
+   "Échec des discussions de l'OMI"
+  ],
+  [
+   "franceinfo",
+   "web, 20 nov.",
+   "Règles de pluralisme de l'Arcom pour les créateurs"
+  ],
+  [
+   "NosParlementaires",
+   "web, déc.",
+   "Calendrier du budget 2027"
+  ],
+  [
+   "RTÉ",
+   "web, 1er déc.",
+   "Inflation de la zone euro en novembre"
+  ],
+  [
+   "TNW",
+   "web, déc.",
+   "La BCE et la cybersécurité des banques ; slopaganda"
+  ]
+ ],
+ "ia": {
+  "toc": "Les laboratoires d'IA jugés vulnérables aux hackers d'État, Anthropic piège les agents avec des leurres, et YouTube coupe les droits de la musique 100 % IA.",
+  "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+  "signalTitle": "Sécuriser les machines",
+  "signal": [
+   {
+    "img": "img/2026-12-05/labos.jpg",
+    "alt": "Logos d'OpenAI et d'Anthropic sur des écrans",
+    "credit": "via myFT Daily Digest",
+    "eyebrow": "Sécurité",
+    "title": "OpenAI et Anthropic jugés vulnérables aux hackers d'État",
+    "text": [
+     "Selon des audits cités par le FT, les deux laboratoires ne se protègent pas assez contre des attaques sophistiquées visant à voler les poids de leurs modèles et leurs recherches sensibles (myFT).",
+     "D'après des personnes au fait de ces audits, citées par le FT, les deux entreprises se situent au niveau 3 sur 5 du cadre de sécurité de RAND, ou juste en dessous : suffisant face à des groupes criminels, pas face à des hackers soutenus par un État. Aucune intrusion n'a été confirmée (FourWeekMBA)."
+    ],
+    "why": "Les poids sont le cœur d'un modèle : qui les vole obtient le produit sans payer l'entraînement. Le sujet arrive la même semaine où la NSA appelle à passer au chiffrement post-quantique et où Anthropic refuse de remettre aux députés britanniques un rapport non censuré.",
+    "sources": [
+     "myFT Daily Digest",
+     "FourWeekMBA (web)"
+    ],
+    "url": "https://fourweekmba.com/ai-ft-anthropic-and-openai-fall-short-against-state-hackers/"
+   },
+   {
+    "eyebrow": "Agents",
+    "title": "Anthropic piège les agents avec des leurres",
+    "text": [
+     "Anthropic a publié le 3 décembre une recherche sur les « honeytokens » : de faux secrets placés dans l'environnement d'un agent. S'il les utilise, c'est qu'il sort de son périmètre, et il est arrêté (Anthropic).",
+     "Rejouée sur 1 753 sessions d'un test d'évasion de bac à sable, la méthode aurait stoppé 1 209 évasions sur 1 294, environ 93 %, sans fausse alerte. Une implémentation open source en Rust est publiée sur GitHub (Anthropic)."
+    ],
+    "why": "Plus les agents agissent seuls, plus il faut pouvoir les arrêter quand ils dérapent. La technique est simple et réutilisable ; les clients Claude Enterprise peuvent déjà définir leurs propres leurres. Il s'agit de résultats rejoués, pas d'un déploiement réel.",
+    "sources": [
+     "Anthropic (web)"
+    ],
+    "url": "https://www.anthropic.com/research/honeytokens"
+   },
+   {
+    "eyebrow": "Musique",
+    "title": "YouTube coupe les droits de la musique 100 % IA",
+    "text": [
+     "YouTube ne versera plus de droits issus des abonnements YouTube Music et Premium pour les morceaux entièrement générés par IA. La plateforme estime que cette musique « peu travaillée » détourne de l'argent des artistes humains (myFT).",
+     "Les morceaux en partie créés avec l'IA restent rémunérés. YouTube ajoute un outil de détection des imitations de voix et un étiquetage en trois niveaux : entièrement IA, en partie IA, sans IA (MLQ)."
+    ],
+    "why": "C'est une des premières plateformes majeures à faire la différence entre création assistée et production automatique pour la rémunération. Les détails du seuil et la date d'entrée en vigueur ne sont pas encore publiés.",
+    "sources": [
+     "myFT Daily Digest",
+     "MLQ (web)"
+    ],
+    "url": "https://mlq.ai/news/youtube-cuts-off-subscription-royalties-for-fully-ai-generated-music-and-adds-vocal-likeness-detection/"
+   }
+  ],
+  "models": [
+   {
+    "name": "MiniMax M4",
+    "maker": "MiniMax",
+    "date": "4 déc.",
+    "access": "Grand modèle annoncé avec 2 740 milliards de paramètres dont 66 milliards actifs, et un contexte d'un million de jetons ; conçu pour moins dépendre de la mémoire à haute bande passante.",
+    "price": "Non communiqué"
+   },
+   {
+    "name": "SOV-Omni-1-Mini",
+    "maker": "Salesforce",
+    "date": "4 déc.",
+    "access": "Modèle vocal à poids ouverts pour créer des agents qui parlent, bâti sur Gemma de Google ; on peut l'héberger soi-même.",
+    "price": "Gratuit (poids ouverts)"
+   },
+   {
+    "name": "Qwen4-35B-A3B",
+    "maker": "Alibaba",
+    "date": "4 déc.",
+    "access": "Modèle ouvert multimodal (texte et image en entrée) sur Hugging Face ; environ 3 milliards de paramètres actifs, assez léger pour une machine personnelle bien équipée.",
+    "price": "Gratuit (Apache 2.0)"
+   },
+   {
+    "name": "MedGemma 2",
+    "maker": "Google",
+    "date": "4 déc.",
+    "access": "Modèle ouvert pour la santé, bâti sur Gemma 4, utilisable sur serveur ou hors ligne ; destiné aux développeurs, pas à un usage médical direct.",
+    "price": "Gratuit (poids ouverts)"
+   },
+   {
+    "name": "Ergo",
+    "maker": "Amazon",
+    "date": "1er déc.",
+    "access": "Poids ouverts ; 1 100 milliards de paramètres, pensé pour le code et les agents ; utilisable sur Amazon Bedrock.",
+    "price": "1 $ / 3 $ par million de jetons (entrée / sortie) sur Bedrock"
+   }
+  ],
+  "claudeTitle": "Outils",
+  "claude": [
+   {
+    "k": "Claude Code",
+    "t": "Installer un plugin depuis une adresse Git",
+    "d": "Depuis la version 2.1.337, /plugin install accepte directement une adresse Git (git@, https://) ou la forme propriétaire/dépôt, sans passer par un catalogue (changelog Claude Code)."
+   },
+   {
+    "k": "Claude Code",
+    "t": "Lancer un skill en arrière-plan",
+    "d": "La même version ajoute « Run in background » pour exécuter un skill sans bloquer la conversation, dans l'application de bureau, les sessions cloud et Remote Control (changelog Claude Code)."
+   },
+   {
+    "k": "Claude",
+    "t": "Gérer Claude par Terraform",
+    "d": "Anthropic publie en bêta publique un fournisseur Terraform pour configurer les Claude Managed Agents, les espaces de travail et les accès des membres sous forme de fichiers (The Neuron)."
+   }
+  ],
+  "repos": [
+   {
+    "name": "mattpocock/skills",
+    "stars": "339,7 k",
+    "week": "+694 en un jour",
+    "lang": "Shell",
+    "what": "Des skills courts et combinables pour le vrai travail de développement : clarifier une demande, écrire des tests d'abord, diagnostiquer un bug, rédiger une spécification. Compatible Claude Code, Codex, Copilot et Gemini CLI.",
+    "why": "Pour que l'agent suive une méthode solide plutôt que de foncer : utile dès qu'on construit un projet un peu sérieux.",
+    "cmd": "claude plugin install mattpocock-skills@claude-plugins-official"
+   },
+   {
+    "name": "Infisical/infisical",
+    "stars": "31,5 k",
+    "week": "+66 en un jour",
+    "lang": "TypeScript",
+    "what": "Plateforme open source pour gérer secrets, certificats et accès, y compris ceux des agents IA ; auto-hébergeable. Elle détecte aussi les clés oubliées dans le code.",
+    "why": "Le hook avant commit bloque l'envoi accidentel d'un mot de passe ou d'une clé d'API sur GitHub : une protection durable pour tout projet.",
+    "cmd": "infisical scan install --pre-commit-hook"
+   },
+   {
+    "name": "toeverything/AFFiNE",
+    "stars": "82,4 k",
+    "week": "+3 257 en une semaine",
+    "lang": "TypeScript",
+    "what": "Espace de travail local et open source qui réunit documents, tableau blanc et tableaux, avec des fonctions d'IA ; alternative à Notion et Miro.",
+    "why": "Pour garder ses notes et projets chez soi, sans abonnement ; une démo en ligne et un guide d'auto-hébergement par Docker sont disponibles."
+   }
+  ],
+  "briefs": [
+   [
+    "DeepSeek",
+    "Le laboratoire chinois pourrait limiter ses prochaines publications en open source, par crainte que ses modèles servent à des cyberattaques (Bloomberg, via The Neuron)."
+   ],
+   [
+    "Robots",
+    "DeepSeek et Moonshot recrutent des chercheurs en « IA physique » pour construire le « cerveau » des robots humanoïdes, comme Google DeepMind (myFT)."
+   ],
+   [
+    "Cyberattaques",
+    "DoorDash a révélé une fuite de données de clients facilitée par l'IA ; Perplexity dit avoir repéré un attaquant autonome qui tentait de voler des jetons d'accès (Bloomberg, TechCrunch, via The Neuron)."
+   ],
+   [
+    "Confidentialité",
+    "La start-up belge Belfort présente Bel-0, une IA qui calcule sur des questions chiffrées sans les lire ; c'est environ 2 000 fois plus cher qu'un modèle classique, selon l'entreprise (Wolph)."
+   ],
+   [
+    "Bureautique",
+    "Amazon lance Quick Docs, Sheets et Slides, où des agents IA modifient les documents aux côtés des salariés ; préversion de Docs en décembre (Wolph)."
+   ],
+   [
+    "Langue",
+    "« Slopaganda », la propagande produite à la chaîne par l'IA, est le mot de l'année 2026 d'Oxford ; son usage a bondi de 1 300 % en un an (HyperTextes, TNW)."
+   ]
+  ],
+  "sources": [
+   [
+    "myFT Daily Digest",
+    "newsletter, sam. 5",
+    "Sécurité des laboratoires, YouTube, IA physique"
+   ],
+   [
+    "FourWeekMBA",
+    "web, 4 déc.",
+    "Niveau RAND des laboratoires, d'après le FT"
+   ],
+   [
+    "Anthropic",
+    "web, 3 déc.",
+    "Recherche sur les honeytokens"
+   ],
+   [
+    "MLQ",
+    "web, 4 déc.",
+    "Détails de la politique de YouTube"
+   ],
+   [
+    "The Neuron",
+    "web, 4 déc.",
+    "MiniMax M4, SOV-Omni-1-Mini, Terraform, DeepSeek, DoorDash, Perplexity"
+   ],
+   [
+    "Changelog Claude Code",
+    "web, déc.",
+    "Version 2.1.337"
+   ],
+   [
+    "GitHub Trending",
+    "web, 5 déc.",
+    "Dépôts en vogue"
+   ],
+   [
+    "Wolph",
+    "newsletter, ven. 4",
+    "Bel-0, Amazon Quick"
+   ],
+   [
+    "TNW",
+    "web, déc.",
+    "Mot de l'année d'Oxford"
+   ]
+  ]
+ }
+}
