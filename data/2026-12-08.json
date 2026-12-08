@@ -1,0 +1,1515 @@
+{
+ "date": "2026-12-08",
+ "label": "Mardi 8 décembre 2026",
+ "period": "6 au 8 décembre",
+ "sourcesCount": 8,
+ "countLabel": "8 newsletters + 9 sources web",
+ "hero": {
+  "img": "img/2026-12-08/musk.jpg",
+  "alt": "Elon Musk, la main dans les cheveux, l'air soucieux",
+  "credit": "AFP, via Al Jazeera",
+  "eyebrow": "À la une",
+  "title": "Tesla et SpaceX renoncent à la plus grande fusion de l'histoire",
+  "lede": "Les deux entreprises d'Elon Musk ont mis fin lundi à leurs négociations, faute d'accord sur la valorisation. Le rapprochement aurait créé un géant d'environ 3 400 milliards de dollars. L'action Tesla a chuté d'environ 11 %, à deux jours d'une hausse des taux attendue de la Fed et en pleine tempête autour de Nvidia."
+ },
+ "brief": [
+  [
+   "Entreprises",
+   "Tesla et SpaceX abandonnent leur projet de fusion à 3 400 Md$, faute d'accord sur la valorisation ; Tesla chute d'environ 11 % (Cosmos, Aktionnaire, NPR)."
+  ],
+  [
+   "États-Unis",
+   "La Fed devrait relever ses taux mercredi malgré un rapport sur l'emploi négatif : −6 000 postes en novembre (FT Newswrap, Fox Business)."
+  ],
+  [
+   "Tech",
+   "Nvidia reporte son rapport trimestriel après avoir signalé des « faiblesses significatives » de ses contrôles internes (FT Newswrap, TNW)."
+  ],
+  [
+   "France",
+   "Sébastien Lecornu annonce 100 000 boursiers de plus et la fin de Parcoursup en 2028 ; le RN ne devrait pas voter la censure (Aktionnaire, info.gouv.fr)."
+  ],
+  [
+   "Bourse",
+   "Le Nasdaq et le NYSE Arca ouvrent désormais 23 heures par jour, cinq jours par semaine (Aktionnaire, Cosmos, Morgan Lewis)."
+  ]
+ ],
+ "figures": [
+  {
+   "v": "−11 %",
+   "l": "chute de l'action Tesla après l'abandon de la fusion avec SpaceX (Aktionnaire, NPR)",
+   "dir": "down"
+  },
+  {
+   "v": "−6 000",
+   "l": "emplois perdus aux États-Unis en novembre, contre +90 000 attendus (Fox Business)",
+   "dir": "down"
+  },
+  {
+   "v": "0,2 %",
+   "l": "croissance de la France prévue par l'OCDE en 2026, contre 0,7 % en juin (OCDE)",
+   "dir": "down"
+  },
+  {
+   "v": "49,6 %",
+   "l": "part des salaires dans le revenu national américain, sous la moitié pour la première fois depuis 1929 (Cosmos)",
+   "dir": "down"
+  }
+ ],
+ "themes": [
+  {
+   "title": "Le mariage raté d'Elon Musk",
+   "stories": [
+    {
+     "eyebrow": "Fusion",
+     "title": "Tesla et SpaceX renoncent à s'unir",
+     "text": [
+      "Dans un document transmis au régulateur boursier américain, Tesla explique que les comités chargés de l'opération ne sont pas parvenus à un accord, « notamment sur les conditions financières et la valorisation » (Cosmos, NPR). Tesla valait environ 1 600 Md$, SpaceX environ 1 800 Md$ : l'ensemble aurait pesé près de 3 400 Md$ (Cosmos).",
+      "SpaceX devait absorber Tesla par un échange d'actions, avec une prime d'environ 20 % pour les actionnaires de Tesla. Mais plus SpaceX offrait d'actions, plus ses propres actionnaires étaient dilués (Cosmos). Tesla, qui avait gagné 19 % en deux semaines, a perdu environ 11 % (Aktionnaire, NPR)."
+     ],
+     "why": "L'enjeu était aussi le contrôle : Elon Musk détient environ 80 % des droits de vote de SpaceX mais environ 20 % du capital de Tesla (Cosmos). Les deux groupes continueront de coopérer, notamment sur Terafab, leur projet commun de semi-conducteurs (Cosmos).",
+     "rep": 3,
+     "sources": [
+      "Économix (Cosmos Finance)",
+      "Aktionnaire",
+      "FT Newswrap",
+      "NPR (web)",
+      "Al Jazeera (web)"
+     ],
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+     "more": [
+      "<b>Les bilans.</b> Tesla dispose d'environ 45 Md$ de liquidités pour 9,4 Md$ de dette ; SpaceX porte 46,1 Md$ de dette pour financer ses projets spatiaux et d'IA (Cosmos).",
+      "<b>Pas dit son dernier mot ?</b> Pour l'analyste Dan Ives, un accord reste possible plus tard, mais il est « clairement » abandonné pour l'instant (NPR)."
+     ],
+     "prog": "Concentration, gouvernance d'entreprise, théorie de l'agence"
+    },
+    {
+     "eyebrow": "Espace",
+     "title": "Amazon mise sur Blue Origin",
+     "text": [
+      "Amazon soutient Blue Origin, la société spatiale de Jeff Bezos, sur la base d'une valorisation de 140 Md$. C'est la première fois que l'entreprise lève des capitaux extérieurs (FT Newswrap).",
+      "La course spatiale privée se joue donc aussi sur les marchés financiers, au moment où SpaceX renonce à absorber Tesla."
+     ],
+     "why": "Les projets spatiaux coûtent très cher et rapportent tard : ils dépendent de la capacité à attirer des investisseurs prêts à patienter.",
+     "rep": 1,
+     "sources": [
+      "FT Newswrap"
+     ],
+     "prog": "Financement de l'innovation, stratégies des firmes"
+    }
+   ]
+  },
+  {
+   "title": "Wall Street entre la Fed et Nvidia",
+   "stories": [
+    {
+     "eyebrow": "Fed",
+     "title": "Une hausse des taux attendue mercredi",
+     "text": [
+      "Selon l'enquête FT-Chicago Booth, 84 % des économistes américains interrogés s'attendent à ce que la Fed relève mercredi son taux directeur d'un quart de point, depuis la fourchette actuelle de 3,75-4 % (FT Newswrap). Une seconde hausse pourrait suivre (myFT).",
+      "La tâche est compliquée par le rapport sur l'emploi : l'économie a perdu 6 000 postes en novembre, contre +90 000 attendus. Le chômage est tombé à 4 %, mais surtout parce que moins de personnes cherchent un emploi (FT Newswrap, Fox Business)."
+     ],
+     "why": "La Fed fait face à un dilemme classique : l'inflation reste trop forte, mais l'emploi faiblit et l'indice Nasdaq 100 a perdu plus de 9 % depuis sa dernière réunion. Donald Trump réclame au contraire des baisses « GÉANTES » (FT Newswrap).",
+     "rep": 3,
+     "sources": [
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "Aktionnaire",
+      "Fox Business (web)"
+     ],
+     "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+     "more": [
+      "<b>Le dollar remonte.</b> Grâce à une Fed plus stricte, le dollar a gagné près de 10 % face à un panier de devises depuis janvier (FT Newswrap).",
+      "<b>Le taux qui gouverne le monde.</b> Le rendement à 10 ans des emprunts d'État américains, proche de 5 % selon Money Stack, donne le ton aux marchés : « le coût de l'argent est de retour » (FT Newswrap)."
+     ],
+     "prog": "Politique monétaire, inflation et chômage, courbe de Phillips"
+    },
+    {
+     "img": "img/2026-12-08/huang.jpg",
+     "alt": "Jensen Huang assis derrière un chevalet à son nom lors d'une audition au Congrès",
+     "credit": "Tom Brenner / AP, via Aktionnaire",
+     "eyebrow": "Nvidia",
+     "title": "Nvidia reporte ses comptes et inquiète",
+     "text": [
+      "Nvidia a repoussé le dépôt de son rapport trimestriel après avoir identifié des « faiblesses significatives » dans ses contrôles internes, liées à l'enquête sur la relation de son patron Jensen Huang avec une ancienne dirigeante de Megaspeed (TNW, Aktionnaire).",
+      "Aucune anomalie n'a été trouvée dans les comptes publiés, mais des erreurs pourraient ne pas être détectées à temps. L'action a perdu 7,8 % vendredi puis plus de 5 % lundi, entraînant les valeurs technologiques (TNW, FT Newswrap)."
+     ],
+     "why": "Devant le Congrès, Jensen Huang a reconnu pour la première fois que des puces Nvidia ont fini en Chine par contrebande (Money Stack). Il doit être de nouveau entendu à huis clos le 10 décembre (Aktionnaire).",
+     "rep": 3,
+     "sources": [
+      "FT Newswrap",
+      "Aktionnaire",
+      "Money Stack",
+      "TNW (web)"
+     ],
+     "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
+     "more": [
+      "<b>Contrôle interne.</b> Ensemble des procédures qui garantissent la fiabilité des comptes. Une « faiblesse significative » signifie qu'une erreur importante pourrait passer inaperçue."
+     ],
+     "prog": "Gouvernance, information financière, rivalité sino-américaine"
+    },
+    {
+     "eyebrow": "IA",
+     "title": "OpenAI sous les prévisions, les fournisseurs trinquent",
+     "text": [
+      "Les revenus mensuels d'OpenAI seraient 20 % inférieurs à ses prévisions internes. L'entreprise finit novembre avec un chiffre d'affaires annualisé d'environ 50 Md$, à peu près le même niveau qu'il y a deux mois (Aktionnaire).",
+      "Les fournisseurs de puces et de cloud ont fini la semaine dans le rouge : AMD a perdu plus de 9 %, CoreWeave près de 14 % (Aktionnaire)."
+     ],
+     "why": "Les investissements massifs dans l'IA reposent sur l'espoir de revenus futurs. Si la croissance des utilisateurs ralentit, c'est toute la chaîne qui doit être réévaluée.",
+     "rep": 1,
+     "sources": [
+      "Aktionnaire"
+     ],
+     "prog": "Bulles financières, investissement et anticipations"
+    }
+   ]
+  },
+  {
+   "title": "Bourse : la nuit, la crypto et les pirates",
+   "stories": [
+    {
+     "img": "img/2026-12-08/nyse.jpg",
+     "alt": "Le parquet de la Bourse de New York vu d'en haut, avec ses écrans",
+     "credit": "via Aktionnaire",
+     "eyebrow": "Marchés",
+     "title": "Wall Street ouvre 23 heures sur 24",
+     "text": [
+      "Le Nasdaq, le NYSE Arca et trois autres places américaines sont désormais ouverts du dimanche 21 h au vendredi 20 h (heure de New York), avec une pause d'une heure chaque soir (Aktionnaire, Morgan Lewis).",
+      "Objectif : attirer les investisseurs asiatiques et européens. Les échanges de nuit ne pèsent encore que 0,9 % des volumes, selon la SEC, mais pourraient atteindre 4 à 6 % d'ici cinq ans, selon Bloomberg (Cosmos, Aktionnaire)."
+     ],
+     "why": "Moins d'acheteurs et de vendeurs la nuit, c'est plus de risque de forts écarts de prix : BlackRock a mesuré des écarts acheteur-vendeur près de dix fois plus grands sur ses ETF la nuit (Aktionnaire). 75 % des traders interrogés par Bloomberg sont contre.",
+     "rep": 3,
+     "sources": [
+      "Aktionnaire",
+      "Économix (Cosmos Finance)",
+      "FT Newswrap",
+      "Morgan Lewis (web)"
+     ],
+     "url": "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions",
+     "more": [
+      "<b>Liquidité.</b> Facilité à acheter ou vendre vite sans faire bouger le prix. Elle est plus faible quand peu d'acteurs sont présents."
+     ],
+     "prog": "Marchés financiers, efficience et liquidité"
+    },
+    {
+     "eyebrow": "Crypto",
+     "title": "Le bitcoin dévisse, les plateformes se blindent",
+     "text": [
+      "Le bitcoin a perdu 14 % en une séance après une alerte de la NSA sur des IA capables de menacer la cryptographie, même si l'agence ne juge la menace ni immédiate ni généralisée (Money Stack).",
+      "Coinbase, Binance et d'autres accélèrent leur passage à la cryptographie « post-quantique » après une chute de 20 % du bitcoin (Aktionnaire). Les entreprises américaines évaluent leurs failles, et les banquiers s'agacent du coût de cette protection (FT Newswrap)."
+     ],
+     "why": "Le 2 décembre, neuf géants rivaux (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI et Oracle) avaient appelé ensemble à adopter au plus vite ce chiffrement, sans fixer de date limite (Wolph).",
+     "rep": 3,
+     "sources": [
+      "Money Stack",
+      "Aktionnaire",
+      "FT Newswrap",
+      "Wolph"
+     ],
+     "prog": "Monnaie et confiance, risques systémiques"
+    },
+    {
+     "eyebrow": "Japon",
+     "title": "Une cyberattaque fait dérailler une introduction en Bourse",
+     "text": [
+      "La plus grande introduction en Bourse japonaise de l'année, celle de WHI Holdings pour 652 M$, a été annulée après une cyberattaque : des pirates auraient eu accès à plus de 2 000 fichiers de données personnelles (Aktionnaire).",
+      "Pour le FT, c'est la première grande cotation stoppée par la vague de piratages dopés à l'IA (FT Newswrap). Les capitaux levés au Japon depuis janvier sont au plus bas depuis 2009 (Aktionnaire)."
+     ],
+     "why": "Le Japon dépasse désormais les États-Unis en nombre de piratages signalés par habitant (Aktionnaire) : la cybersécurité devient une condition d'accès aux marchés.",
+     "rep": 2,
+     "sources": [
+      "Aktionnaire",
+      "FT Newswrap"
+     ],
+     "prog": "Financement des entreprises, risques numériques"
+    }
+   ]
+  },
+  {
+   "title": "France : budget, jeunesse et justice",
+   "stories": [
+    {
+     "img": "img/2026-12-08/lecornu.jpg",
+     "alt": "Sébastien Lecornu derrière un pupitre « Conférence de presse, Paris, le 7 décembre 2026 »",
+     "credit": "Julien de Rosa / pool / EPA, via Aktionnaire",
+     "eyebrow": "Éducation",
+     "title": "Lecornu répond aux lycéens",
+     "text": [
+      "Le Premier ministre a annoncé 100 000 boursiers supplémentaires l'an prochain, soit 750 000 au total, un « pic historique », et 60 000 places de plus dans l'enseignement supérieur, dont 30 000 dès la rentrée 2027 (Aktionnaire, Cosmos).",
+      "Parcoursup sera remplacé pour la campagne 2028 ; dès 2027, chaque refus devra être expliqué. Les classes de seconde seront progressivement plafonnées à 28 élèves, d'abord dans les établissements défavorisés (info.gouv.fr, Cosmos)."
+     ],
+     "why": "Ces mesures doivent entrer dans le budget 2027. Elles ont un effet politique immédiat : Marine Le Pen a confirmé que les députés RN ne devraient pas voter la censure, alors qu'un premier 49.3 était attendu mardi (Aktionnaire).",
+     "rep": 2,
+     "sources": [
+      "Aktionnaire",
+      "Économix (Cosmos Finance)",
+      "info.gouv.fr (web)"
+     ],
+     "url": "https://www.info.gouv.fr/actualite/parcoursup-classes-bourses-ce-qui-change-pour-les-lyceens-et-les-etudiants",
+     "prog": "École et inégalités, politique budgétaire"
+    },
+    {
+     "eyebrow": "Budget",
+     "title": "Budget 2027 : le scénario du pire chiffré",
+     "text": [
+      "Le ministre des Comptes publics juge le vote du budget « hautement improbable ». Le gouvernement prépare une loi spéciale pour assurer les dépenses indispensables début 2027 ; selon Bercy, le déficit atteindrait alors 5,9 % du PIB au lieu de 5 % visés (Aktionnaire).",
+      "Au Sénat, un amendement supprime les avantages des anciens Premiers ministres (900 000 € d'économies par an), et les sénateurs ont voté un plafond de 1 000 € pour l'abattement fiscal des retraités, contre 4 439 € aujourd'hui (Cosmos)."
+     ],
+     "why": "Une loi spéciale reconduit les dépenses sans permettre les économies prévues : c'est pourquoi le déficit serait plus élevé.",
+     "rep": 2,
+     "sources": [
+      "Aktionnaire",
+      "Économix (Cosmos Finance)"
+     ],
+     "prog": "Politique budgétaire, dette publique, institutions de la Ve République"
+    },
+    {
+     "img": "img/2026-12-08/bollore.jpg",
+     "alt": "Un homme âgé gifle Vincent Bolloré dans un couloir du tribunal de Paris",
+     "credit": "C. Petit Tesson / MaxPPP, via Aktionnaire",
+     "eyebrow": "Justice",
+     "title": "Bolloré jugé pour corruption, giflé à son arrivée",
+     "text": [
+      "Vincent Bolloré comparaît jusqu'au 17 décembre pour « corruption d'agent public étranger ». Il est accusé d'avoir soutenu en 2010, via sa filiale SDV Afrique, les campagnes présidentielles au Togo et en Guinée en échange du contrôle de ports (Aktionnaire).",
+      "L'affaire du port de Lomé étant prescrite selon Aktionnaire, l'accusation porte sur la Guinée. Il risque jusqu'à dix ans de prison et 375 000 € d'amende. À son arrivée lundi, il a été giflé par Michel Bosio, proche de Michel Rocard (Aktionnaire, Cosmos)."
+     ],
+     "why": "Le procès interroge les liens entre grandes entreprises françaises et pouvoirs africains. Bolloré Africa Logistics, qui gérait ports et chemins de fer, a été vendue 5,7 Md€ en 2022 (Aktionnaire).",
+     "rep": 2,
+     "sources": [
+      "Aktionnaire",
+      "Économix (Cosmos Finance)"
+     ],
+     "prog": "Mondialisation, firmes multinationales, corruption et institutions"
+    }
+   ]
+  },
+  {
+   "title": "Économie mondiale : des moteurs qui chauffent",
+   "stories": [
+    {
+     "eyebrow": "OCDE",
+     "title": "Les trois menaces de 2027",
+     "text": [
+      "L'OCDE prévoit une croissance mondiale de 3,2 % en 2026 et 3,3 % en 2027, portée par l'IA : Amazon, Alphabet, Microsoft, Meta et Oracle devraient investir plus de 700 Md$ en 2026 (Cosmos, OCDE). La France ne suit pas : 0,2 % en 2026, puis 0,5 % en 2027 (OCDE).",
+      "Trois menaces : l'énergie, avec des stocks mondiaux de pétrole en baisse de 462 millions de barils entre février et octobre ; un retournement de l'IA ; et la dette publique, attendue à 113,4 % du PIB dans l'OCDE en 2028 (Cosmos)."
+     ],
+     "why": "Selon l'OCDE, « les capacités d'absorption des chocs […] s'épuisent ». Si les trois chocs se combinaient, la croissance mondiale tomberait à 2,6 % en 2027 (Cosmos).",
+     "rep": 2,
+     "sources": [
+      "Économix (Cosmos Finance)",
+      "Aktionnaire",
+      "OCDE (web)"
+     ],
+     "url": "https://www.oecd.org/fr/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/france_d3efb097.html",
+     "more": [
+      "<b>États-Unis.</b> Déficit public attendu à 7,4 % du PIB en 2026 et dette au-delà de 130 % du PIB en 2028 (Cosmos)."
+     ],
+     "prog": "Croissance et fluctuations, dette publique, chocs pétroliers"
+    },
+    {
+     "eyebrow": "Partage de la valeur",
+     "title": "Aux États-Unis, le travail passe sous 50 %",
+     "text": [
+      "Pour la première fois depuis 1929, salaires et avantages sociaux représentent moins de la moitié du revenu national américain : 49,6 % au troisième trimestre 2026 (Cosmos).",
+      "Cette part recule malgré la croissance, tandis que les profits et les revenus du capital progressent. Le FT souligne aussi que la vraie mauvaise nouvelle, ce sont les salaires plus que l'emploi (Cosmos, myFT)."
+     ],
+     "why": "La stabilité du partage salaires-profits était un « fait stylisé » de Kaldor. Sa remise en cause relance le débat sur la technologie, le pouvoir de marché et les inégalités.",
+     "rep": 2,
+     "sources": [
+      "Économix (Cosmos Finance)",
+      "myFT Daily Digest"
+     ],
+     "prog": "Répartition des revenus, inégalités, progrès technique"
+    },
+    {
+     "img": "img/2026-12-08/chine.jpg",
+     "alt": "Porte-conteneurs à quai dans un immense port chinois",
+     "credit": "via myFT Daily Digest",
+     "eyebrow": "Chine",
+     "title": "Les exportations chinoises bondissent d'un tiers",
+     "text": [
+      "Les exportations chinoises ont bondi d'un tiers malgré les résistances de l'Union européenne et des États-Unis (myFT).",
+      "Les dirigeants chinois ont annoncé des politiques budgétaire et monétaire plus souples, face au ralentissement immobilier et à une demande intérieure faible (FT Newswrap)."
+     ],
+     "why": "Quand la demande intérieure ne suit pas, la Chine écoule sa production à l'étranger, ce qui nourrit les tensions commerciales. L'UE prépare d'ailleurs des règles « made in Europe » pour ses voitures.",
+     "rep": 2,
+     "sources": [
+      "myFT Daily Digest",
+      "FT Newswrap"
+     ],
+     "prog": "Commerce international, protectionnisme, déséquilibres mondiaux"
+    },
+    {
+     "eyebrow": "Industrie",
+     "title": "Voiture « made in Europe » : Renault convoqué",
+     "text": [
+      "Le gouvernement convoque le patron de Renault, François Provost, qui critique le projet européen de favoriser les voitures produites en Europe : assemblage dans l'UE et au moins 70 % de composants européens en valeur (Cosmos).",
+      "Renault juge ces critères trop durs vu sa dépendance aux batteries importées. Les capitales de l'UE mènent des discussions « confuses » sur les voitures et le carbone, et les partenaires commerciaux critiquent la politique européenne (FT Newswrap, myFT)."
+     ],
+     "why": "Protéger l'industrie européenne de la concurrence chinoise peut aussi pénaliser des constructeurs européens qui dépendent de composants importés.",
+     "rep": 3,
+     "sources": [
+      "Économix (Cosmos Finance)",
+      "FT Newswrap",
+      "myFT Daily Digest"
+     ],
+     "prog": "Politique industrielle, protectionnisme, chaînes de valeur"
+    }
+   ]
+  },
+  {
+   "title": "Pouvoirs en mouvement",
+   "stories": [
+    {
+     "eyebrow": "Institutions",
+     "title": "Lagarde part à Davos, Hernández de Cos à la BCE",
+     "text": [
+      "Christine Lagarde a été élue à l'unanimité pour présider le Forum économique mondial de Davos ; elle doit quitter la BCE en février 2027 (Money Stack, Euronews).",
+      "Son successeur désigné, Pablo Hernández de Cos, promet d'« agir de manière décisive » en cas de turbulences sur les dettes européennes, sans compromettre la lutte contre l'inflation (myFT, FT Newswrap)."
+     ],
+     "why": "La BCE doit à la fois garder des prix stables et éviter qu'une crise de la dette d'un pays fragilise toute la zone euro. Les deux objectifs peuvent entrer en conflit.",
+     "rep": 3,
+     "sources": [
+      "Money Stack",
+      "myFT Daily Digest",
+      "FT Newswrap",
+      "Euronews (web)"
+     ],
+     "url": "https://www.euronews.com/2026/12/04/world-economic-forum-board-backs-christine-lagarde-as-next-president-after-unanimous-vote",
+     "prog": "Banque centrale, zone euro, dette publique"
+    },
+    {
+     "eyebrow": "Israël",
+     "title": "Eisenkot dit pouvoir remplacer Nétanyahou",
+     "text": [
+      "L'ancien chef d'état-major Gadi Eisenkot affirme pouvoir former un gouvernement « d'urgence » en Israël, ce qui pourrait mettre fin au long règne de Benjamin Nétanyahou (FT Newswrap, Aktionnaire).",
+      "Le FT décrit des négociations de coalition difficiles menées par l'opposition (myFT)."
+     ],
+     "why": "Un changement de gouvernement en Israël pèserait sur la guerre régionale et sur les relations avec Washington.",
+     "rep": 3,
+     "sources": [
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "Aktionnaire"
+     ],
+     "prog": "Relations internationales, Moyen-Orient"
+    },
+    {
+     "eyebrow": "Ukraine",
+     "title": "Trump menace l'aide militaire à Kiev",
+     "text": [
+      "Donald Trump menace de couper l'aide militaire à l'Ukraine si le gouvernement américain est paralysé faute de budget ; le Congrès doit voter les crédits d'ici la fin de la semaine (myFT).",
+      "Le Royaume-Uni va au contraire livrer de nouveaux missiles Storm Shadow, alors que la Russie intensifie ses bombardements (FT Newswrap)."
+     ],
+     "why": "Le soutien à l'Ukraine dépend de plus en plus des aléas budgétaires américains, ce qui pousse les Européens à prendre le relais.",
+     "rep": 2,
+     "sources": [
+      "myFT Daily Digest",
+      "FT Newswrap"
+     ],
+     "prog": "Relations internationales, puissance et alliances"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  [
+   "Inégalités",
+   "Les femmes ont 12,2 % de chances en moins que les hommes d'être promues chaque année : 3,6 % contre 4,1 % entre 2012 et 2022, selon l'Insee (Cosmos, Moneyvox)."
+  ],
+  [
+   "Logement",
+   "68 % des communes soumises aux quotas de HLM, soit 757 sur 1 115, n'ont pas atteint leurs objectifs en 2023-2025 (Cosmos, Aktionnaire)."
+  ],
+  [
+   "Fiscalité",
+   "L'introduction en Bourse d'Anthropic aurait rapporté 1 Md$ de recettes fiscales en plus à la Californie, la moitié de son déficit prévu (Aktionnaire)."
+  ],
+  [
+   "Aérien",
+   "Air France-KLM devient Aravel Group et veut bâtir un champion européen avec SAS (Money Stack)."
+  ],
+  [
+   "Médias",
+   "Le New York Times rachète Letterboxd pour 330 M$, plus de 20 fois ses bénéfices prévus en 2026 (Aktionnaire)."
+  ],
+  [
+   "Climat",
+   "2026 sera l'année la plus chaude jamais mesurée en France, avec environ 15 °C de moyenne, selon Météo-France (Cosmos)."
+  ],
+  [
+   "Pensions",
+   "Martin Wolf plaide pour des retraites à cotisations collectives, pour que l'individu ne porte pas seul tous les risques (FT Opinion)."
+  ]
+ ],
+ "good": "L'IA transforme déjà la santé : malgré ses limites, médecins et infirmiers l'utilisent de plus en plus pour diagnostiquer et soigner, par exemple pour accélérer l'analyse des scanners (FT Newswrap).",
+ "map": {
+  "start": "ia",
+  "nodes": [
+   {
+    "id": "ia",
+    "x": 100,
+    "y": 34,
+    "l": [
+     "Boom de l'IA :",
+     "700 Md$ investis"
+    ],
+    "t": "Le moteur",
+    "d": "Les cinq géants de la tech investissent plus que l'industrie pétrolière (Cosmos)."
+   },
+   {
+    "id": "infl",
+    "x": 300,
+    "y": 34,
+    "l": [
+     "Inflation tenace",
+     "aux États-Unis"
+    ],
+    "t": "Le problème",
+    "d": "Les prix ne ralentissent pas assez (FT Newswrap)."
+   },
+   {
+    "id": "nvidia",
+    "x": 100,
+    "y": 122,
+    "l": [
+     "Nvidia, OpenAI :",
+     "doutes sur l'IA"
+    ],
+    "t": "La fissure",
+    "d": "Comptes reportés, revenus sous les prévisions (TNW, Aktionnaire)."
+   },
+   {
+    "id": "fed",
+    "x": 300,
+    "y": 122,
+    "l": [
+     "Fed : hausse",
+     "attendue mercredi"
+    ],
+    "t": "La riposte",
+    "d": "84 % des économistes attendent +0,25 point (FT Newswrap)."
+   },
+   {
+    "id": "taux",
+    "x": 200,
+    "y": 210,
+    "l": [
+     "Taux à 10 ans",
+     "proches de 5 %"
+    ],
+    "t": "Le coût de l'argent",
+    "d": "Le taux qui donne le ton aux marchés mondiaux (FT Newswrap)."
+   },
+   {
+    "id": "tech",
+    "x": 100,
+    "y": 298,
+    "l": [
+     "Les valeurs tech",
+     "décrochent"
+    ],
+    "t": "La correction",
+    "d": "Nasdaq 100 : plus de −9 % depuis fin octobre (FT Newswrap)."
+   },
+   {
+    "id": "musk",
+    "x": 300,
+    "y": 298,
+    "l": [
+     "Tesla-SpaceX :",
+     "fusion abandonnée"
+    ],
+    "t": "Le coup de froid",
+    "d": "Désaccord sur la valorisation, Tesla −11 % (Cosmos)."
+   },
+   {
+    "id": "ocde",
+    "x": 200,
+    "y": 386,
+    "l": [
+     "OCDE : amortisseurs",
+     "presque épuisés"
+    ],
+    "t": "Le risque",
+    "d": "Croissance mondiale à 2,6 % si les chocs se cumulent (Cosmos)."
+   }
+  ],
+  "edges": [
+   [
+    "ia",
+    "nvidia"
+   ],
+   [
+    "infl",
+    "fed"
+   ],
+   [
+    "fed",
+    "taux"
+   ],
+   [
+    "nvidia",
+    "tech"
+   ],
+   [
+    "taux",
+    "tech"
+   ],
+   [
+    "musk",
+    "tech"
+   ],
+   [
+    "tech",
+    "ocde"
+   ],
+   [
+    "ia",
+    "ocde"
+   ]
+  ]
+ },
+ "dossiers": [
+  {
+   "eyebrow": "Politique monétaire",
+   "title": "Pourquoi monter les taux quand l'emploi recule ?",
+   "q": "L'économie américaine a perdu des emplois en novembre, et pourtant la Fed s'apprête à relever ses taux. Une banque centrale doit-elle privilégier la lutte contre l'inflation, même au prix de l'emploi ?",
+   "steps": [
+    [
+     "L'inflation résiste",
+     "Les prix montent trop vite.",
+     "La Fed juge l'inflation durablement trop élevée (FT Newswrap)."
+    ],
+    [
+     "La riposte",
+     "Relever le taux directeur.",
+     "De 3,75-4 % vers 4-4,25 %, attendu par 84 % des économistes (FT Newswrap)."
+    ],
+    [
+     "Le canal",
+     "Le crédit devient plus cher.",
+     "Le taux à 10 ans approche 5 %, les emprunts coûtent plus (Money Stack)."
+    ],
+    [
+     "Le coût",
+     "Moins d'embauches, Bourse en baisse.",
+     "−6 000 emplois en novembre, Nasdaq 100 à plus de −9 % (FT Newswrap)."
+    ],
+    [
+     "La pression",
+     "Le pouvoir politique proteste.",
+     "Trump réclame des baisses « géantes » (FT Newswrap)."
+    ]
+   ],
+   "calc": true,
+   "split": [
+    [
+     "Monter les taux",
+     "Une inflation installée coûte plus cher à éteindre plus tard ; la crédibilité de la banque centrale ancre les anticipations ; le chômage reste bas à 4 %."
+    ],
+    [
+     "Attendre",
+     "L'emploi se retourne ; les marchés sont fragiles ; une hausse de trop peut provoquer une récession et une crise financière."
+    ]
+   ],
+   "refs": [
+    "<b>Milton Friedman.</b> L'inflation est partout et toujours un phénomène monétaire.",
+    "<b>A. W. Phillips.</b> L'arbitrage à court terme entre inflation et chômage.",
+    "<b>John Taylor.</b> La règle de Taylor relie le taux directeur à l'inflation et à l'écart de production.",
+    "<b>Kydland et Prescott.</b> L'indépendance et la crédibilité de la banque centrale contre l'incohérence temporelle."
+   ],
+   "accroche": "Le 9 décembre 2026, la Fed s'apprête à relever ses taux alors que l'économie américaine vient de perdre 6 000 emplois.",
+   "sujets": [
+    "Faut-il sacrifier l'emploi pour lutter contre l'inflation ?",
+    "L'indépendance des banques centrales est-elle menacée ?",
+    "La politique monétaire peut-elle tout ?"
+   ]
+  },
+  {
+   "eyebrow": "Finances publiques",
+   "title": "La France a-t-elle encore les moyens d'une politique budgétaire ?",
+   "q": "Sans budget voté, le déficit pourrait atteindre 5,9 % du PIB en 2027, alors que la croissance française est quasi nulle. L'État peut-il encore relancer l'économie, ou doit-il d'abord réduire sa dette ?",
+   "steps": [
+    [
+     "La croissance cale",
+     "0,2 % en 2026.",
+     "La France fait moins bien que la zone euro (1 %) (OCDE)."
+    ],
+    [
+     "Le budget bloque",
+     "Pas de majorité.",
+     "Vote jugé « hautement improbable », 49.3 en vue (Aktionnaire)."
+    ],
+    [
+     "La loi spéciale",
+     "On reconduit les dépenses.",
+     "Les économies prévues ne peuvent pas s'appliquer (Aktionnaire)."
+    ],
+    [
+     "Le déficit dérape",
+     "5,9 % au lieu de 5 %.",
+     "Selon Bercy (Aktionnaire)."
+    ],
+    [
+     "La contrainte",
+     "La charge de la dette monte.",
+     "Les intérêts pourraient peser jusqu'à 1,3 point de PIB de plus dans le G7 (Cosmos)."
+    ]
+   ],
+   "split": [
+    [
+     "Relancer",
+     "Le multiplicateur budgétaire est fort en période de faible croissance ; couper les dépenses aggraverait la récession."
+    ],
+    [
+     "Consolider",
+     "Une dette élevée réduit les marges en cas de choc ; les ménages épargnent en prévision d'impôts futurs ; les taux montent."
+    ]
+   ],
+   "refs": [
+    "<b>John Maynard Keynes.</b> Le multiplicateur : la dépense publique soutient la demande.",
+    "<b>Robert Barro.</b> L'équivalence ricardienne : la dette d'aujourd'hui, ce sont les impôts de demain.",
+    "<b>Olivier Blanchard.</b> Tant que le taux d'intérêt reste sous le taux de croissance, la dette est soutenable.",
+    "<b>Alberto Alesina.</b> Les consolidations par la baisse des dépenses peuvent être moins coûteuses."
+   ],
+   "accroche": "En décembre 2026, la France prévoit 0,2 % de croissance et prépare une loi spéciale faute de budget voté.",
+   "sujets": [
+    "La dette publique est-elle un fardeau pour les générations futures ?",
+    "La politique budgétaire est-elle encore efficace ?",
+    "Faut-il réduire le déficit en période de faible croissance ?"
+   ]
+  },
+  {
+   "eyebrow": "Répartition",
+   "title": "Le travail perd-il sa part de la richesse ?",
+   "q": "Aux États-Unis, les salaires représentent moins de la moitié du revenu national, une première depuis 1929. Le progrès technique profite-t-il surtout au capital ?",
+   "steps": [
+    [
+     "Le constat",
+     "49,6 % pour les salaires.",
+     "Au 3e trimestre 2026 (Cosmos)."
+    ],
+    [
+     "La cause technique",
+     "L'IA remplace des tâches.",
+     "700 Md$ investis par cinq géants de la tech en 2026 (Cosmos)."
+    ],
+    [
+     "La concentration",
+     "Des entreprises « superstars ».",
+     "Profits et revenus du capital progressent (Cosmos)."
+    ],
+    [
+     "Les salaires",
+     "Les hausses ralentissent.",
+     "Pour le FT, la vraie mauvaise nouvelle, ce sont les salaires (myFT)."
+    ],
+    [
+     "La conséquence",
+     "Les inégalités augmentent.",
+     "La richesse créée est moins redistribuée aux salariés (Cosmos)."
+    ]
+   ],
+   "refs": [
+    "<b>Nicholas Kaldor.</b> La stabilité du partage salaires-profits, fait stylisé de la croissance.",
+    "<b>Thomas Piketty.</b> Quand r > g, le capital concentre la richesse.",
+    "<b>David Autor.</b> Les entreprises superstars et le recul de la part du travail.",
+    "<b>Karl Marx.</b> La lutte pour le partage de la valeur ajoutée."
+   ],
+   "accroche": "En 2026, pour la première fois depuis 1929, les travailleurs américains reçoivent moins de la moitié du revenu national.",
+   "sujets": [
+    "Le progrès technique crée-t-il du chômage ?",
+    "Le partage de la valeur ajoutée est-il juste ?",
+    "Croissance et inégalités vont-elles de pair ?"
+   ]
+  }
+ ],
+ "flash": [
+  [
+   "3 400 Md$",
+   "Fusion Tesla-SpaceX abandonnée",
+   "Elle aurait été la plus grande de l'histoire."
+  ],
+  [
+   "−11 %",
+   "Action Tesla",
+   "Après l'abandon de la fusion, lundi."
+  ],
+  [
+   "−6 000",
+   "Emplois américains en novembre",
+   "Contre +90 000 attendus ; chômage à 4 %."
+  ],
+  [
+   "3,75-4 %",
+   "Taux directeur de la Fed",
+   "Une hausse d'un quart de point est attendue mercredi."
+  ],
+  [
+   "23 h / 24",
+   "Horaires du Nasdaq et du NYSE Arca",
+   "Du dimanche soir au vendredi soir."
+  ],
+  [
+   "0,2 %",
+   "Croissance française en 2026",
+   "Selon l'OCDE ; 0,5 % prévu en 2027."
+  ],
+  [
+   "5,9 %",
+   "Déficit public 2027 sans budget voté",
+   "Contre 5 % visés, selon Bercy."
+  ],
+  [
+   "750 000",
+   "Boursiers en France l'an prochain",
+   "Après 100 000 bourses supplémentaires."
+  ],
+  [
+   "49,6 %",
+   "Part des salaires dans le revenu national américain",
+   "Plus bas depuis 1929."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Pourquoi Tesla et SpaceX ont-ils renoncé à fusionner ?",
+   "o": [
+    "Refus des autorités de concurrence",
+    "Désaccord sur la valorisation",
+    "Opposition d'Elon Musk",
+    "Manque de financement"
+   ],
+   "a": 1,
+   "e": "Les comités n'ont pas trouvé d'accord, notamment sur les conditions financières et la valorisation."
+  },
+  {
+   "q": "Quelle part des droits de vote de SpaceX Elon Musk détient-il environ ?",
+   "o": [
+    "20 %",
+    "50 %",
+    "80 %",
+    "100 %"
+   ],
+   "a": 2,
+   "e": "Environ 80 %, contre environ 20 % du capital de Tesla."
+  },
+  {
+   "q": "Combien d'emplois l'économie américaine a-t-elle perdus en novembre ?",
+   "o": [
+    "6 000",
+    "60 000",
+    "90 000",
+    "600 000"
+   ],
+   "a": 0,
+   "e": "6 000, alors que les économistes attendaient +90 000."
+  },
+  {
+   "q": "Que s'apprête à faire la Fed mercredi ?",
+   "o": [
+    "Baisser ses taux",
+    "Relever ses taux d'un quart de point",
+    "Racheter des obligations",
+    "Ne rien changer"
+   ],
+   "a": 1,
+   "e": "84 % des économistes de l'enquête FT-Chicago Booth attendent une hausse d'un quart de point."
+  },
+  {
+   "q": "Pourquoi Nvidia a-t-il reporté son rapport trimestriel ?",
+   "o": [
+    "Une cyberattaque",
+    "Des faiblesses de ses contrôles internes",
+    "Une fusion en cours",
+    "Une grève"
+   ],
+   "a": 1,
+   "e": "Des « faiblesses significatives » liées à l'enquête sur son patron."
+  },
+  {
+   "q": "Quelle croissance l'OCDE prévoit-elle pour la France en 2026 ?",
+   "o": [
+    "0,2 %",
+    "0,7 %",
+    "1 %",
+    "3,2 %"
+   ],
+   "a": 0,
+   "e": "0,2 %, contre 0,7 % prévus en juin."
+  },
+  {
+   "q": "Quand Parcoursup doit-il être remplacé ?",
+   "o": [
+    "Rentrée 2026",
+    "Campagne 2027",
+    "Campagne 2028",
+    "2030"
+   ],
+   "a": 2,
+   "e": "Pour la campagne 2028 ; dès 2027, les refus devront être expliqués."
+  },
+  {
+   "q": "Qui doit succéder à Christine Lagarde à la tête de la BCE ?",
+   "o": [
+    "Larry Fink",
+    "Pablo Hernández de Cos",
+    "Mario Draghi",
+    "François Villeroy de Galhau"
+   ],
+   "a": 1,
+   "e": "Pablo Hernández de Cos ; Christine Lagarde part présider le Forum de Davos."
+  }
+ ],
+ "colle": {
+  "title": "Faut-il sacrifier l'emploi pour lutter contre l'inflation ?",
+  "parts": [
+   [
+    "L'inflation est un mal qu'il faut combattre en priorité",
+    [
+     "Elle érode le pouvoir d'achat et désorganise les anticipations (Friedman)",
+     "La Fed s'apprête à relever ses taux malgré −6 000 emplois"
+    ]
+   ],
+   [
+    "Mais la lutte contre l'inflation a un coût réel",
+    [
+     "Courbe de Phillips : moins d'inflation, plus de chômage à court terme",
+     "Marchés en baisse, emploi qui se retourne, pression politique de Trump"
+    ]
+   ],
+   [
+    "Une banque centrale crédible limite ce coût",
+    [
+     "Crédibilité et indépendance (Kydland et Prescott) : ancrer les anticipations",
+     "Agir par petites étapes, comme le quart de point attendu"
+    ]
+   ]
+  ]
+ },
+ "matrix": {
+  "cols": [
+   "Aktionnaire",
+   "Économix (Cosmos Finance)",
+   "Money Stack",
+   "myFT Daily Digest",
+   "FT Newswrap",
+   "FT Opinion",
+   "The Next Big Sh*t",
+   "Wolph",
+   "NPR",
+   "Al Jazeera",
+   "TNW",
+   "Fox Business",
+   "Morgan Lewis",
+   "OCDE",
+   "info.gouv.fr",
+   "Euronews",
+   "Moneyvox"
+  ],
+  "rows": [
+   [
+    "Tesla-SpaceX",
+    [
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Fed et emploi américain",
+    [
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Nvidia",
+    [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Bourse 23 h / 24",
+    [
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Bitcoin et chiffrement",
+    [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Lagarde et la BCE",
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    "Israël : Eisenkot",
+    [
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Made in Europe",
+    [
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Lecornu et la jeunesse",
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    "OCDE",
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Procès Bolloré",
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Inégalités femmes-hommes",
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    "IA et publicité",
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Buffett et l'Amérique",
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "Aktionnaire",
+   "newsletter, lun. 7 et mar. 8",
+   "Tesla-SpaceX, Nvidia, Bourse 23 h / 24, OpenAI, Lecornu, budget, Bolloré, Japon, brèves"
+  ],
+  [
+   "Économix (Cosmos Finance)",
+   "newsletter, lun. 7 et mar. 8",
+   "Tesla-SpaceX, OCDE, part des salaires, Renault, Insee, HLM, retraites, climat"
+  ],
+  [
+   "Money Stack",
+   "newsletter, mar. 8",
+   "Bitcoin, Nvidia, Lagarde, Aravel, IA et présidentielle"
+  ],
+  [
+   "myFT Daily Digest",
+   "newsletter, lun. 7 et mar. 8",
+   "Fed, Chine, Ukraine, BCE, Eisenkot, dollar"
+  ],
+  [
+   "FT Newswrap",
+   "newsletter, lun. 7",
+   "Tesla-SpaceX, Nvidia, Fed, Bourse de nuit, chiffrement, Blue Origin, santé"
+  ],
+  [
+   "FT Opinion",
+   "newsletter, lun. 7",
+   "Buffett et l'Amérique, retraites collectives, mathématiques et IA"
+  ],
+  [
+   "The Next Big Sh*t",
+   "newsletter, lun. 7",
+   "Publicité des groupes d'IA, sites bannis par Google"
+  ],
+  [
+   "Wolph",
+   "newsletter, lun. 7",
+   "Appel de neuf géants de la tech au chiffrement post-quantique"
+  ],
+  [
+   "NPR",
+   "web, 7 déc.",
+   "Abandon de la fusion Tesla-SpaceX, réaction de l'action"
+  ],
+  [
+   "Al Jazeera",
+   "web, 7 déc.",
+   "Fusion Tesla-SpaceX, photo de la une"
+  ],
+  [
+   "TNW",
+   "web, déc.",
+   "Report du rapport trimestriel de Nvidia"
+  ],
+  [
+   "Fox Business",
+   "web, 4 déc.",
+   "Rapport sur l'emploi américain de novembre"
+  ],
+  [
+   "Morgan Lewis",
+   "web, déc.",
+   "Horaires de la séance 23 h / 24"
+  ],
+  [
+   "OCDE",
+   "web, 4 déc.",
+   "Perspectives économiques, prévisions pour la France"
+  ],
+  [
+   "info.gouv.fr",
+   "web, 7 déc.",
+   "Mesures pour les lycéens et les étudiants"
+  ],
+  [
+   "Euronews",
+   "web, 4 déc.",
+   "Élection de Christine Lagarde à la tête du WEF"
+  ],
+  [
+   "Moneyvox",
+   "web, déc.",
+   "Étude de l'Insee sur les promotions"
+  ]
+ ],
+ "ia": {
+  "toc": "OpenAI sous ses prévisions, Cohere publie une transcription ouverte, les assistants « dots » de ChatGPT arrivent en France, et trois moteurs pour faire tourner l'IA chez soi.",
+  "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+  "signalTitle": "L'IA rentre à la maison",
+  "signal": [
+   {
+    "eyebrow": "Industrie",
+    "title": "OpenAI cale, les marchés doutent",
+    "text": [
+     "Les revenus mensuels d'OpenAI seraient 20 % inférieurs à ses prévisions internes : environ 50 Md$ de chiffre d'affaires annualisé fin novembre, presque le même niveau qu'il y a deux mois (Aktionnaire).",
+     "Les fournisseurs ont suivi à la baisse : AMD a perdu plus de 9 % sur la semaine, CoreWeave près de 14 % (Aktionnaire). Nvidia, de son côté, a reporté ses comptes trimestriels (TNW)."
+    ],
+    "why": "Les groupes d'IA dépensent pourtant massivement pour convaincre : plus de 230 M$ de publicité télé aux États-Unis en moins de quatre mois, dont 64,9 M$ pour OpenAI seul, alors que seuls 10 % des Américains sont plus enthousiastes qu'inquiets face à l'IA (The Next Big Sh*t).",
+    "sources": [
+     "Aktionnaire",
+     "The Next Big Sh*t",
+     "TNW (web)"
+    ],
+    "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"
+   },
+   {
+    "eyebrow": "Modèles ouverts",
+    "title": "Cohere publie une transcription qui tourne en local",
+    "text": [
+     "Cohere a publié le 7 décembre Transcribe 2 et Transcribe 2 Nano, des modèles de reconnaissance vocale téléchargeables : 14 langues, détection automatique de la langue, horodatage mot par mot, texte brut ou nettoyé (Simon Willison, The Neuron).",
+     "La version Nano vise les appareils du quotidien. Les deux sont sous licence Apache 2.0 ; Cohere annonce un taux d'erreur de 4,39 % sur sept tests en anglais, selon ses propres mesures (The Neuron)."
+    ],
+    "why": "Transcrire des cours, des réunions ou des podcasts sans envoyer l'audio à un service en ligne devient possible gratuitement, avec une licence qui autorise aussi un usage commercial.",
+    "sources": [
+     "Simon Willison (web)",
+     "The Neuron (web)"
+    ],
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+   },
+   {
+    "eyebrow": "Assistants",
+    "title": "Les « dots » de ChatGPT arrivent en France",
+    "text": [
+     "Depuis le 2 décembre, OpenAI ouvre à l'Europe, au Royaume-Uni et à la Suisse ses « dots », des agents qui restent actifs en continu. Ils sont inclus dans les abonnements Plus, Pro et Business (Wolph).",
+     "Un dot se connecte à la messagerie et à l'agenda Google, Microsoft ou iCloud, et peut, sans qu'on le lui demande, signaler une hausse sur une facture ou un conflit d'agenda. Chaque e-mail qu'il rédige peut être relu avant l'envoi (Wolph)."
+    ],
+    "why": "C'est le passage de l'assistant qu'on interroge à l'assistant qui agit de lui-même. L'intérêt est réel pour surveiller des dépenses ou un agenda, à condition d'accepter de lui ouvrir sa boîte mail.",
+    "sources": [
+     "Wolph",
+     "The Neuron (web)"
+    ],
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+   }
+  ],
+  "models": [
+   {
+    "name": "Cohere Transcribe 2",
+    "maker": "Cohere",
+    "date": "7 déc.",
+    "access": "Reconnaissance vocale téléchargeable, 14 langues, horodatage mot par mot.",
+    "price": "Gratuit (Apache 2.0)"
+   },
+   {
+    "name": "Cohere Transcribe 2 Nano",
+    "maker": "Cohere",
+    "date": "7 déc.",
+    "access": "Version légère pour ordinateurs et appareils du quotidien.",
+    "price": "Gratuit (Apache 2.0)"
+   },
+   {
+    "name": "OpenEuroLLM Prelude 9B",
+    "maker": "Consortium OpenEuroLLM",
+    "date": "7 déc.",
+    "access": "Modèle de base européen, 35 langues, avec poids, données et code d'entraînement ; ce n'est pas un assistant de conversation.",
+    "price": "Gratuit (Apache 2.0)"
+   },
+   {
+    "name": "Chronos-3",
+    "maker": "Amazon",
+    "date": "déc.",
+    "access": "Modèles de prévision téléchargeables qui acceptent un contexte écrit ; Amazon annonce environ 30 % d'erreur en moins avec du texte, selon ses tests.",
+    "price": "Non communiqué"
+   },
+   {
+    "name": "Qwen4-35B-A3B",
+    "maker": "Alibaba",
+    "date": "4 déc.",
+    "access": "Modèle ouvert texte et image sur Hugging Face, utilisable sur une machine personnelle bien équipée.",
+    "price": "Gratuit (Apache 2.0)"
+   }
+  ],
+  "claudeTitle": "Outils",
+  "claude": [
+   {
+    "k": "Claude Code",
+    "t": "Laisser Claude piloter Chrome pour tester une page",
+    "d": "Le serveur MCP officiel de Chrome DevTools donne à Claude Code les outils de développement de Chrome : ouvrir une page, lire la console, mesurer les performances. Il s'installe en plugin avec ses compétences (README Chrome DevTools MCP).",
+    "cmd": "/plugin marketplace add ChromeDevTools/chrome-devtools-mcp",
+    "cmdLabel": "Dans Claude Code"
+   },
+   {
+    "k": "Claude Code",
+    "t": "Répondre à sa façon aux questions à choix",
+    "d": "La version 2.1.339 permet de taper directement sur une option pour répondre avec ses propres mots ; Échap renvoie le texte dans la zone de saisie. Les demandes d'autorisation attendent aussi qu'on ait envoyé ou mis de côté (Ctrl+S) un message en cours (changelog Claude Code).",
+    "cmd": "claude update",
+    "cmdLabel": "Terminal"
+   }
+  ],
+  "repos": [
+   {
+    "name": "Niko1221/Strata",
+    "stars": "56,7 k",
+    "week": "+2 852 en un jour",
+    "lang": "C++",
+    "what": "Moteur et application pour faire tourner de grands modèles d'IA sur un ordinateur ordinaire, avec un installateur en un clic pour Windows, Linux et Mac.",
+    "why": "Pour discuter avec un modèle ouvert sans abonnement ni données envoyées, sur puces Intel, AMD, Nvidia ou Apple. Licence MIT.",
+    "cmd": "curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh"
+   },
+   {
+    "name": "magnitudedev/magnitude",
+    "stars": "12,1 k",
+    "week": "+1 026 en un jour",
+    "lang": "Rust",
+    "what": "Moteur d'inférence qui répartit un modèle entre la carte graphique, la mémoire vive et le SSD, pour faire tourner de gros modèles sur des Mac et PC courants.",
+    "why": "Il se règle seul selon la machine, sans paramètres à ajuster. Fonctionne aussi sur un simple processeur. Licence Apache 2.0.",
+    "cmd": "curl -fsSL https://magnitude.dev/install.sh | sh"
+   },
+   {
+    "name": "tt-a1i/archify",
+    "stars": "105,8 k",
+    "week": "+712 en un jour",
+    "lang": "JavaScript",
+    "what": "Compétence pour Claude Code et d'autres agents qui transforme une idée, un plan ou un projet de code en schéma interactif ou en page de réponse d'une page.",
+    "why": "Pour comprendre d'un coup d'œil un projet ou expliquer un plan, avec dix types de schémas. Licence Apache 2.0.",
+    "cmd": "Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt"
+   }
+  ],
+  "briefs": [
+   [
+    "Musique",
+    "YouTube va réduire la rémunération des musiques entièrement générées par IA et donner aux artistes un outil pour signaler les imitations de leur voix (The Neuron)."
+   ],
+   [
+    "Médias",
+    "Google a banni plusieurs sites de Ouest-France, 20 Minutes et Reworld Média, qui publiaient des milliers d'articles générés par IA sans relecture humaine (The Next Big Sh*t)."
+   ],
+   [
+    "Apple",
+    "Selon Bloomberg, Apple envisage une boutique d'agents d'IA tiers ou des agents intégrés aux applications pour Siri ; rien n'est annoncé (The Neuron)."
+   ],
+   [
+    "Recherche",
+    "Le concours ARC Prize 2026 a désigné ses lauréats ; le grand prix de 700 000 $ de l'ARC-AGI-3 reste non attribué (The Neuron)."
+   ],
+   [
+    "Financement",
+    "DatologyAI, spécialiste des données d'entraînement, lève 100 M$ à une valorisation de 1 Md$ (The Neuron)."
+   ],
+   [
+    "Politique",
+    "Cinq candidats à la présidentielle ont débattu d'IA : tous veulent former et miser sur le nucléaire, mais divergent sur l'Europe et la taxation (Money Stack)."
+   ]
+  ],
+  "sources": [
+   [
+    "Aktionnaire",
+    "newsletter, lun. 7",
+    "Revenus d'OpenAI, fournisseurs en baisse"
+   ],
+   [
+    "The Next Big Sh*t",
+    "newsletter, lun. 7",
+    "Publicité des groupes d'IA, sites bannis par Google"
+   ],
+   [
+    "Wolph",
+    "newsletter, lun. 7",
+    "Dots de ChatGPT en Europe, appel au chiffrement post-quantique"
+   ],
+   [
+    "Money Stack",
+    "newsletter, mar. 8",
+    "Débat des candidats sur l'IA"
+   ],
+   [
+    "Simon Willison",
+    "web, 7 déc.",
+    "Cohere Transcribe 2"
+   ],
+   [
+    "The Neuron",
+    "web, 7 et 8 déc.",
+    "Modèles, YouTube, Apple, ARC Prize, DatologyAI"
+   ],
+   [
+    "TNW",
+    "web, déc.",
+    "Comptes de Nvidia"
+   ],
+   [
+    "Changelog Claude Code",
+    "web, déc.",
+    "Version 2.1.339"
+   ],
+   [
+    "GitHub Trending",
+    "web, 8 déc.",
+    "Dépôts en vogue et README"
+   ]
+  ]
+ }
+}
