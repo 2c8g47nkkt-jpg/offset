@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-09",
+  "label": "Mercredi 9 décembre 2026",
+  "period": "8 au 9 décembre",
+  "sourcesCount": 4,
+  "countLabel": "4 newsletters + 4 sources web",
+  "hero": {
+    "img": "img/2026-12-09/macron.jpg",
+    "alt": "Emmanuel Macron, casque EDF sur la tête, entouré d'ouvriers en gilet orange sur le chantier EPR2 de Penly",
+    "credit": "Ludovic Marin / AFP, via Aktionnaire",
+    "eyebrow": "À la une",
+    "title": "Macron lance jusqu'à 20 EPR2, en partie financés par le Livret A",
+    "lede": "Emmanuel Macron a confirmé mardi huit nouveaux réacteurs, en plus des six déjà prévus, et demandé à EDF d'étudier trois sites de plus. Bruxelles a donné un feu vert politique au financement : un prêt adossé à l'épargne réglementée couvrant jusqu'à 60 % du coût des six premiers. EDF doit valider l'investissement jeudi."
+  },
+  "brief": [
+    ["Énergie", "Macron confirme 8 EPR2 de plus, soit 14 réacteurs, et fait étudier 6 autres ; Bruxelles valide le prêt adossé au Livret A (Aktionnaire, Connaissance des Énergies)."],
+    ["France", "Sébastien Lecornu engage le 49.3 sur le budget de la Sécurité sociale ; les motions de censure seront examinées vendredi (Aktionnaire, Public Sénat)."],
+    ["États-Unis", "La Fed devrait relever ses taux ce soir, à 4-4,25 % ; Donald Trump réclame « le taux le plus bas de tous les pays » (Aktionnaire, CNBC)."],
+    ["Tech", "Les États-Unis inculpent un patron chinois lié à Megaspeed dans l'affaire de la contrebande de puces Nvidia (myFT, CNBC)."],
+    ["Entreprises", "Samsung rachète l'américain Modexus, spécialiste du refroidissement des centres de données, pour 14,5 Md$, son plus gros achat (myFT, CNBC)."]
+  ],
+  "figures": [
+    {"v": "+8", "l": "réacteurs EPR2 annoncés, qui s'ajoutent aux 6 déjà prévus (Aktionnaire, Connaissance des Énergies)", "dir": "up"},
+    {"v": "14 Md€", "l": "déficit visé de la Sécurité sociale en 2027, contre 22,3 Md€ en 2026 (Aktionnaire, Public Sénat)", "dir": "down"},
+    {"v": "−10 %", "l": "valeur en dollars des obligations françaises depuis janvier, pire résultat des grands émetteurs (Aktionnaire)", "dir": "down"},
+    {"v": "14,5 Md$", "l": "prix du rachat de Modexus par Samsung, record pour le groupe (CNBC)", "dir": "up"}
+  ],
+  "themes": [
+    {
+      "title": "Le grand retour de l'atome",
+      "stories": [
+        {
+          "eyebrow": "Nucléaire",
+          "title": "Huit réacteurs de plus, et peut-être six autres",
+          "text": [
+            "Après un conseil de politique nucléaire à l'Élysée, Emmanuel Macron a officialisé huit nouveaux EPR2 à Chinon, Nogent-sur-Seine, au Blayais et à Creys-Malville. Ils s'ajoutent aux six prévus depuis 2022 à Penly, Gravelines et au Bugey. EDF doit aussi étudier d'ici 2030 trois autres sites, soit jusqu'à 20 réacteurs (Connaissance des Énergies).",
+            "Le premier béton de Penly est prévu en mars 2029 et la première mise en service en 2038. Le président parle du « plus grand chantier énergétique du siècle » et le compare au plan Messmer des années 1970 (La DH, Connaissance des Énergies)."
+          ],
+          "why": "Le parc actuel, qui fournit environ 70 % de l'électricité française, a été construit en peu de temps : ses réacteurs arriveront en fin de vie presque ensemble vers 2040. Il faut éviter cet « effet falaise » alors que la demande d'électricité doit augmenter avec l'électrification des transports et de l'industrie (La DH, Connaissance des Énergies).",
+          "rep": 1,
+          "sources": ["Aktionnaire", "Connaissance des Énergies (web)", "La DH (web)"],
+          "url": "https://www.connaissancedesenergies.org/afp/macron-veut-doter-la-france-dun-nouveau-programme-nucleaire-dampleur-261208",
+          "more": [
+            "<b>Le poids de la France.</b> 57 réacteurs en service ; la France assure près de 60 % de la production nucléaire de l'Union (Aktionnaire).",
+            "<b>La critique.</b> Jean-Luc Mélenchon dénonce des annonces « sans financement » (Connaissance des Énergies)."
+          ],
+          "prog": "Politique énergétique, transition écologique, État stratège"
+        },
+        {
+          "eyebrow": "Financement",
+          "title": "Le Livret A au service des réacteurs",
+          "text": [
+            "Les six premiers EPR2 coûtent 72,8 Md€ de 2020, soit environ 100 Md€ courants, 40 % de plus que le devis de 2022. Un prêt de la Caisse des dépôts, alimenté par l'épargne réglementée, en couvrira 60 %, dans la limite de 60 Md€ ; EDF finance le reste (La DH).",
+            "Le prêt serait à taux zéro pendant la construction, puis à 3 % à partir de 2038. Il s'accompagne d'un prix garanti de 100 € le mégawattheure au maximum : si le marché paie moins, l'État compense EDF ; s'il paie plus, EDF reverse la différence (Aktionnaire, Connaissance des Énergies)."
+          ],
+          "why": "Bruxelles, qui enquêtait sur cette aide d'État depuis mars, a envoyé une « lettre de confort » : un accord politique, la décision formelle étant attendue en 2027. Le projet de budget 2027 chiffre les intérêts à 53,6 Md€ ; Libération estime le total remboursé entre 114 et 161,8 Md€ (Connaissance des Énergies, La DH, Aktionnaire).",
+          "rep": 1,
+          "sources": ["Aktionnaire", "Connaissance des Énergies (web)", "La DH (web)"],
+          "url": "https://www.connaissancedesenergies.org/afp/nouveau-nucleaire-edf-proche-dobtenir-un-accord-de-bruxelles-261207",
+          "more": [
+            "<b>Contrat pour différence.</b> Un prix garanti dans les deux sens : il protège le producteur quand les prix baissent et le consommateur quand ils montent.",
+            "<b>La facture totale.</b> La Cour des comptes estimait que les coûts pour EDF pourraient atteindre 460 Md€ entre 2025 et 2040 (Aktionnaire)."
+          ],
+          "prog": "Financement de l'investissement, épargne, aides d'État et concurrence"
+        }
+      ]
+    },
+    {
+      "title": "Budget : le 49.3, puis la censure ?",
+      "stories": [
+        {
+          "img": "img/2026-12-09/lecornu.jpg",
+          "alt": "Sébastien Lecornu s'exprime micro à la main dans l'hémicycle de l'Assemblée nationale",
+          "credit": "Jeanne Accorsini / SIPA, via Public Sénat",
+          "eyebrow": "Parlement",
+          "title": "Lecornu dégaine le 49.3 sur la Sécu",
+          "text": [
+            "Jugeant un compromis « difficile à trouver », le Premier ministre a engagé mardi la responsabilité de son gouvernement sur la première partie du budget de la Sécurité sociale pour 2027. Le texte est adopté sans vote, sauf si une motion de censure passe (Public Sénat).",
+            "Les socialistes et La France insoumise ont annoncé des motions, examinées vendredi. Le Rassemblement national a renoncé à censurer, à condition que l'abattement fiscal des retraités soit maintenu en entier (Aktionnaire, Public Sénat)."
+          ],
+          "why": "Le gouvernement revoit sa cible : un déficit de la Sécu à 14 Md€ en 2027, contre 22,3 Md€ en 2026 et 12,7 Md€ visés en octobre. Selon Sébastien Lecornu, cette baisse de 8,3 Md€ serait la plus forte depuis 1996. L'objectif de dépenses d'assurance maladie passe à 2,2 % au lieu de 2 % (Aktionnaire, Public Sénat).",
+          "rep": 1,
+          "sources": ["Aktionnaire", "Public Sénat (web)"],
+          "url": "https://www.publicsenat.fr/actualites/politique/budget-de-la-securite-sociale-sebastien-lecornu-active-le-49-3-une-premiere-fois",
+          "more": [
+            "<b>L'article 49.3.</b> Il permet au gouvernement de faire adopter un texte sans vote ; les députés ne peuvent l'en empêcher qu'en le renversant par une motion de censure.",
+            "<b>D'autres 49.3 à venir.</b> Le Premier ministre avertit qu'un rejet ferait courir le « chaos sur les marchés financiers » (Public Sénat)."
+          ],
+          "prog": "Finances publiques, protection sociale, institutions de la Ve République"
+        },
+        {
+          "eyebrow": "Dette",
+          "title": "Les obligations françaises, pires élèves de l'année",
+          "text": [
+            "Les obligations d'État françaises ont perdu 10 % de leur valeur en dollars depuis janvier, contre 1 % pour les bons du Trésor américains, selon l'indice Bloomberg. C'est le pire résultat des grands pays émetteurs de dette (Aktionnaire).",
+            "En cause : un déficit très élevé, l'incertitude sur le budget 2027 et sur l'issue de la présidentielle (Aktionnaire)."
+          ],
+          "why": "Quand le prix d'une obligation baisse, son rendement monte : l'État doit alors emprunter plus cher. C'est l'argument du gouvernement pour faire adopter le budget coûte que coûte.",
+          "rep": 1,
+          "sources": ["Aktionnaire"],
+          "prog": "Dette publique, marchés financiers, soutenabilité"
+        }
+      ]
+    },
+    {
+      "title": "Washington sous tension",
+      "stories": [
+        {
+          "img": "img/2026-12-09/trump.jpg",
+          "alt": "Donald Trump parle devant un micro, sur fond bleu",
+          "credit": "AFP, via CNBC",
+          "eyebrow": "Fed",
+          "title": "La Fed devrait monter ses taux, Trump fulmine",
+          "text": [
+            "La Réserve fédérale annonce ce soir sa décision. Elle devrait relever son taux directeur d'un quart de point, à 4-4,25 %, pour freiner une inflation au-dessus de sa cible (Aktionnaire, CNBC). Les économistes s'attendent à deux hausses d'affilée (myFT).",
+            "Donald Trump réclame au contraire « le taux le plus bas de tous les pays ». Selon CNBC, une de ses collaboratrices a écrit aux membres du conseil de la Fed le week-end dernier pour transmettre cette demande."
+          ],
+          "why": "Les prévisionnistes interrogés par CNBC voient l'inflation finir l'année à 3,7 %. Le prix du diesel reste plus de 25 % au-dessus de son niveau d'avant la guerre avec l'Iran (myFT). Pour FT Opinion, la vraie mauvaise nouvelle de l'emploi, ce sont les salaires plus que les créations de postes.",
+          "rep": 3,
+          "sources": ["Aktionnaire", "myFT Daily Digest", "FT Opinion", "CNBC (web)"],
+          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+          "more": [
+            "<b>Shutdown en vue.</b> Le financement de l'État fédéral expire vendredi soir ; le Congrès cherche une loi provisoire jusqu'en mars (CNBC).",
+            "<b>Démographie.</b> Le solde migratoire américain devient négatif, ce qui menace la main-d'œuvre et les recettes fiscales (myFT)."
+          ],
+          "prog": "Politique monétaire, indépendance des banques centrales"
+        },
+        {
+          "img": "img/2026-12-09/huang.jpg",
+          "alt": "Jensen Huang en veste de cuir devant le logo Nvidia",
+          "credit": "via Aktionnaire",
+          "eyebrow": "Nvidia",
+          "title": "Contrebande de puces : un patron chinois inculpé",
+          "text": [
+            "La justice américaine accuse Shuwei « Sam » Shao, patron d'une entreprise chinoise, d'avoir financé pour Megaspeed l'achat de serveurs équipés de puces Nvidia soumises à restriction, puis organisé leur envoi en Chine (CNBC, myFT).",
+            "Selon le New York Times, cité par CNBC, plusieurs dirigeants de Megaspeed étaient en contact avec le ministère chinois de la Sécurité d'État. Jensen Huang, qui a eu une liaison avec une ancienne dirigeante de l'entreprise, doit retourner devant le Congrès jeudi (Aktionnaire)."
+          ],
+          "why": "Lors de 11 heures d'audition, le patron de Nvidia a répondu « je ne me souviens pas » ou « je ne sais pas » 260 fois. Son directeur juridique a affirmé qu'il était informé du blocage des ventes à Megaspeed dès octobre 2025, contrairement à ce qu'il avait dit (Aktionnaire).",
+          "rep": 3,
+          "sources": ["Aktionnaire", "myFT Daily Digest", "The Next Big Sh*t", "CNBC (web)"],
+          "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+          "more": [
+            "<b>Contrôles à l'exportation.</b> Washington interdit la vente de certaines puces avancées à la Chine pour garder une avance technologique et militaire.",
+            "<b>Menace.</b> La NSA affirme que des acteurs étrangers « ciblent activement » les grandes entreprises d'IA américaines (myFT)."
+          ],
+          "prog": "Rivalité sino-américaine, gouvernance d'entreprise"
+        }
+      ]
+    },
+    {
+      "title": "Entreprises : l'IA rebat les cartes",
+      "stories": [
+        {
+          "eyebrow": "Fusions",
+          "title": "Samsung paie 14,5 Md$ pour refroidir l'IA",
+          "text": [
+            "Samsung Electronics rachète 100 % de l'américain Modexus, qui fabrique des systèmes de refroidissement par air et par liquide pour les centres de données. C'est son plus gros achat, devant Harman (8 Md$ en 2017) (CNBC, myFT).",
+            "Modexus valait 10,88 Md$ en Bourse mardi : Samsung paie donc une forte prime. L'action Modexus a bondi de plus de 23 % après l'annonce, celle de Samsung a perdu 2,5 % (CNBC)."
+          ],
+          "why": "Les puces d'IA chauffent énormément. Samsung veut profiter du boom des centres de données au-delà de ses mémoires, mais un analyste d'eToro note que les deux activités dépendent du même risque : un ralentissement des investissements dans l'IA (CNBC).",
+          "rep": 1,
+          "sources": ["myFT Daily Digest", "CNBC (web)"],
+          "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+          "prog": "Stratégies des firmes, croissance externe"
+        },
+        {
+          "eyebrow": "Bourse",
+          "title": "Le dentifrice bat les puces",
+          "text": [
+            "Depuis octobre, les géants de la consommation (Walmart, Procter & Gamble, Altria) font mieux que le Nasdaq-100 de 24 points, et que les fabricants de puces de 36 points. Wall Street parle de « toothpaste rally » (The Next Big Sh*t).",
+            "La cause : le doute sur la rentabilité de l'IA. OpenAI tournerait à 50 Md$ de chiffre d'affaires annualisé, 20 % sous ses propres prévisions (The Next Big Sh*t)."
+          ],
+          "why": "C'était la stratégie de Warren Buffett, mort la semaine dernière à 96 ans : en 1999, il boudait les valeurs internet et gardait Coca-Cola et Gillette. Mais attention aux « Nifty Fifty » : en 1972, ces valeurs sûres valaient 42 fois leurs bénéfices, avant le krach de 1973-1974 (The Next Big Sh*t, FT Opinion).",
+          "rep": 2,
+          "sources": ["The Next Big Sh*t", "FT Opinion"],
+          "prog": "Bulles financières, valorisation, comportement des investisseurs"
+        },
+        {
+          "img": "img/2026-12-09/musk.jpg",
+          "alt": "Elon Musk de profil dans un salon officiel",
+          "credit": "via Engadget",
+          "eyebrow": "Droit d'auteur",
+          "title": "Le New York Times attaque Grok",
+          "text": [
+            "Le New York Times poursuit la division IA de SpaceX : il l'accuse d'avoir utilisé sans autorisation des millions de ses articles pour entraîner son assistant Grok (Aktionnaire, myFT).",
+            "Le journal avait déjà engagé une action similaire contre OpenAI et Microsoft (myFT)."
+          ],
+          "why": "La question de fond : entraîner une IA sur des contenus protégés est-il un usage autorisé, ou faut-il payer les auteurs ? La réponse fixera le partage de la valeur entre médias et groupes d'IA.",
+          "rep": 2,
+          "sources": ["Aktionnaire", "myFT Daily Digest"],
+          "prog": "Propriété intellectuelle, régulation de l'innovation"
+        }
+      ]
+    },
+    {
+      "title": "La Chine exporte, l'Europe encaisse",
+      "stories": [
+        {
+          "img": "img/2026-12-09/diesel.jpg",
+          "alt": "Un camion blanc fait le plein à une pompe à diesel aux États-Unis",
+          "credit": "via myFT Daily Digest",
+          "eyebrow": "Commerce",
+          "title": "Les exportations chinoises bondissent d'un tiers",
+          "text": [
+            "Les exportations de la Chine ont augmenté d'environ un tiers sur un an en novembre, malgré la résistance de l'Union européenne et des États-Unis (myFT). Les nouveaux droits de douane de Donald Trump frappent davantage Pékin que ses autres partenaires (myFT).",
+            "Effet de détournement : l'industrie textile européenne dénonce une « crise silencieuse », car les produits chinois bon marché, bloqués aux États-Unis, arrivent en Europe (myFT)."
+          ],
+          "why": "À l'intérieur, la demande reste faible : l'inflation chinoise est retombée à 0,6 % en novembre et les prix à la production ont reculé de 0,3 % sur un mois. Un économiste juge que la déflation reste « un risque » (CNBC).",
+          "rep": 1,
+          "sources": ["myFT Daily Digest", "CNBC (web)"],
+          "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+          "more": [
+            "<b>Détournement de commerce.</b> Quand un pays ferme son marché, les exportateurs se tournent vers les autres : le protectionnisme des uns pèse sur les voisins."
+          ],
+          "prog": "Commerce international, protectionnisme, économie chinoise"
+        },
+        {
+          "eyebrow": "Opinion",
+          "title": "Washington et Pékin, rivaux face au risque de l'IA",
+          "text": [
+            "Pour Gideon Rachman, la rivalité entre les deux superpuissances les empêche de discuter des dangers de l'IA, alors que Boko Haram s'en sert pour rendre ses attaques plus meurtrières et que des pirates nord-coréens volent des milliards en cryptomonnaies (FT Opinion).",
+            "Il espère que la multiplication de ces menaces leur fera découvrir un intérêt commun à contrôler l'IA (FT Opinion)."
+          ],
+          "why": "C'est un dilemme classique de sécurité : chaque pays accélère par peur que l'autre prenne l'avantage, même si tous deux gagneraient à coopérer.",
+          "rep": 1,
+          "sources": ["FT Opinion"],
+          "prog": "Relations internationales, biens publics mondiaux"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    ["New York", "Le maire Zohran Mamdani veut relever de 2 à 3 points l'impôt des plus hauts revenus pour financer bus et maternelles gratuits ; il lui faut l'accord de la gouverneure Kathy Hochul (Aktionnaire)."],
+    ["Arnaques", "Selon l'AMF, 21 % des Français ont été victimes d'une arnaque à un placement financier cette année ; la moitié des victimes a moins de 35 ans (Aktionnaire)."],
+    ["Football", "beIN Sports récupère tous les droits TV de la Ligue 1 pour 2027-2032 ; Canal+ payait près de 600 M€ par an autrefois (Aktionnaire)."],
+    ["Industrie", "Audi envisage de supprimer 12 500 emplois supplémentaires et de réduire le temps de travail de 20 % (Aktionnaire)."],
+    ["Cybersécurité", "Nestlé enquête sur une possible cyberattaque : des pirates disent avoir volé 360 000 fichiers et réclament 80 M$ (Aktionnaire)."],
+    ["Jeux vidéo", "Le fonds saoudien PIF s'apprête à rapprocher Electronic Arts, racheté 55 Md$ cette année, et Savvy Games (myFT)."],
+    ["Emploi", "Aux Pays-Bas, un salaire minimum plus bas pour les jeunes favorise les petits boulots du week-end, devenus rares au Royaume-Uni (FT Opinion)."]
+  ],
+  "good": "La NASA a dévoilé les toutes premières images du télescope spatial Nancy Grace Roman (Aktionnaire).",
+  "map": {
+    "start": "epr",
+    "nodes": [
+      {"id": "elec", "x": 100, "y": 34, "l": ["Plus d'électricité", "à produire"], "t": "Le besoin", "d": "Électrification des transports, de l'industrie et de l'IA (Connaissance des Énergies)."},
+      {"id": "vieux", "x": 300, "y": 34, "l": ["Un parc qui vieillit", "d'ici 2040"], "t": "La contrainte", "d": "Les réacteurs actuels arriveront en fin de vie presque ensemble (La DH)."},
+      {"id": "epr", "x": 200, "y": 122, "l": ["14 à 20 EPR2", "lancés par Macron"], "t": "La décision", "d": "8 réacteurs de plus, 6 autres à l'étude (Connaissance des Énergies)."},
+      {"id": "bxl", "x": 300, "y": 210, "l": ["Feu vert politique", "de Bruxelles"], "t": "L'autorisation", "d": "Une « lettre de confort » sur l'aide d'État (Connaissance des Énergies)."},
+      {"id": "livret", "x": 100, "y": 210, "l": ["Prêt Livret A", "jusqu'à 60 Md€"], "t": "Le financement", "d": "60 % du coût des six premiers réacteurs (La DH)."},
+      {"id": "budget", "x": 100, "y": 298, "l": ["Budget 2027", "et 49.3"], "t": "Le blocage", "d": "Le prêt figure dans le projet de budget, encore en débat (Public Sénat)."},
+      {"id": "oat", "x": 300, "y": 298, "l": ["Obligations", "françaises −10 %"], "t": "La sanction", "d": "Pire résultat des grands émetteurs cette année (Aktionnaire)."},
+      {"id": "cout", "x": 200, "y": 386, "l": ["La dette coûte", "plus cher"], "t": "Le risque", "d": "Des taux plus élevés pèsent sur l'État et sur le coût du programme."}
+    ],
+    "edges": [["elec", "epr"], ["vieux", "epr"], ["epr", "livret"], ["epr", "bxl"], ["livret", "budget"], ["budget", "oat"], ["oat", "cout"], ["livret", "cout"]]
+  },
+  "dossiers": [
+    {
+      "eyebrow": "Politique énergétique",
+      "title": "Faut-il financer le nucléaire avec l'épargne des Français ?",
+      "q": "L'État veut prêter jusqu'à 60 Md€ à EDF grâce au Livret A pour construire de nouveaux réacteurs. L'épargne populaire doit-elle financer les grands projets de long terme, et à quel prix ?",
+      "steps": [
+        ["Le besoin", "Remplacer un parc vieillissant.", "Le nucléaire fournit environ 70 % de l'électricité, mais les réacteurs arrivent en fin de vie vers 2040 (La DH)."],
+        ["Le projet", "14 EPR2, peut-être 20.", "Premier béton en 2029, mise en service à partir de 2038 (Connaissance des Énergies)."],
+        ["Le problème", "Un coût énorme, des revenus lointains.", "100 Md€ courants pour six réacteurs, 40 % de plus qu'en 2022 (La DH)."],
+        ["La solution", "Un prêt bonifié et un prix garanti.", "Prêt de la Caisse des dépôts à 0 % puis 3 %, prix plafonné à 100 €/MWh (Aktionnaire)."],
+        ["Le coût public", "Des intérêts à payer.", "53,6 Md€ selon le projet de budget ; entre 114 et 161,8 Md€ remboursés selon Libération (La DH, Aktionnaire)."]
+      ],
+      "calc": true,
+      "split": [
+        ["Oui, c'est le rôle de l'État", "Un projet sur 80 ans est trop risqué pour le seul marché ; un taux bas réduit fortement le coût de l'électricité ; l'énergie décarbonée est un bien commun."],
+        ["Non, c'est risqué", "Les dérives de coûts sont fréquentes ; l'épargne mobilisée manque au logement social ; l'État prend un risque de plus alors que sa dette inquiète les marchés."]
+      ],
+      "refs": [
+        "<b>Arrow et Lind (1970).</b> L'État, qui répartit le risque sur tous les contribuables, peut actualiser ses projets à un taux plus bas que le privé.",
+        "<b>Richard Musgrave.</b> La fonction d'allocation : l'État intervient quand le marché ne fournit pas assez un bien.",
+        "<b>Élie Cohen.</b> Le « colbertisme high-tech » : les grands programmes industriels pilotés par l'État.",
+        "<b>Nicholas Stern.</b> Le coût de l'inaction climatique dépasse celui de l'investissement dans la transition."
+      ],
+      "accroche": "Le 8 décembre 2026, Emmanuel Macron a qualifié son programme de 14 à 20 réacteurs EPR2 de « plus grand chantier énergétique du siècle », financé en partie par le Livret A.",
+      "sujets": ["L'État doit-il redevenir stratège ?", "Le marché peut-il financer la transition énergétique ?", "L'épargne des ménages doit-elle servir l'investissement public ?"]
+    },
+    {
+      "eyebrow": "Finances publiques",
+      "title": "Que vaut un budget adopté sans vote ?",
+      "q": "Faute de majorité, le gouvernement fait passer le budget de la Sécurité sociale par le 49.3, sous la pression des marchés. La stabilité financière justifie-t-elle de contourner le débat parlementaire ?",
+      "steps": [
+        ["Pas de majorité", "Aucun compromis.", "Le Premier ministre juge un accord « difficile à trouver » (Public Sénat)."],
+        ["Le 49.3", "Adoption sans vote.", "Sauf si une motion de censure renverse le gouvernement (Public Sénat)."],
+        ["Le marchandage", "Le RN s'abstient.", "En échange du maintien de l'abattement fiscal des retraités (Aktionnaire)."],
+        ["Le prix", "Un objectif revu à la baisse.", "Déficit de la Sécu à 14 Md€ au lieu de 12,7 Md€ visés (Public Sénat)."],
+        ["La pression", "Les marchés s'inquiètent.", "Les obligations françaises ont perdu 10 % en dollars cette année (Aktionnaire)."]
+      ],
+      "split": [
+        ["Le 49.3 se justifie", "Il évite l'absence de budget ; il rassure les créanciers ; la Constitution le prévoit et la censure reste possible."],
+        ["Le 49.3 abîme la démocratie", "Il prive les députés d'un vote ; il nourrit la défiance envers les institutions ; il ne règle pas le fond, la dette continue de monter."]
+      ],
+      "refs": [
+        "<b>James Buchanan.</b> L'école des choix publics : les élus tendent à préférer les déficits aux économies impopulaires.",
+        "<b>Olivier Blanchard.</b> La dette reste soutenable tant que le taux d'intérêt reste inférieur à la croissance.",
+        "<b>Reinhart et Rogoff.</b> Une dette élevée peut peser sur la croissance et exposer aux crises de confiance.",
+        "<b>Montesquieu.</b> La séparation des pouvoirs et le rôle du Parlement dans le consentement à l'impôt."
+      ],
+      "accroche": "Le 8 décembre 2026, Sébastien Lecornu a engagé la responsabilité de son gouvernement sur le budget de la Sécurité sociale, en avertissant d'un « chaos sur les marchés financiers » en cas de rejet.",
+      "sujets": ["Les marchés financiers contraignent-ils la démocratie ?", "Faut-il réduire le déficit de la Sécurité sociale ?", "La dette publique est-elle un problème ?"]
+    }
+  ],
+  "flash": [
+    ["14", "Réacteurs EPR2 prévus", "8 annoncés mardi, en plus des 6 de 2022 ; 6 autres à l'étude."],
+    ["100 Md€", "Coût des six premiers EPR2", "En euros courants, hors financement (La DH)."],
+    ["60 Md€", "Plafond du prêt adossé au Livret A", "Il couvre 60 % du coût des six premiers réacteurs."],
+    ["100 €/MWh", "Prix maximal garanti à EDF", "En euros de 2024."],
+    ["14 Md€", "Déficit visé de la Sécu en 2027", "Contre 22,3 Md€ en 2026."],
+    ["4-4,25 %", "Taux directeur attendu de la Fed", "Après une hausse d'un quart de point ce soir."],
+    ["14,5 Md$", "Rachat de Modexus par Samsung", "Le plus gros achat du groupe sud-coréen."],
+    ["260", "« Je ne me souviens pas » de Jensen Huang", "Ou « je ne sais pas », lors de son audition au Congrès."],
+    ["0,6 %", "Inflation en Chine en novembre", "Son plus bas niveau depuis juillet."]
+  ],
+  "quiz": [
+    {"q": "Combien de réacteurs EPR2 la France prévoit-elle désormais de construire, hors sites à l'étude ?", "o": ["6", "8", "14", "57"], "a": 2, "e": "8 nouveaux réacteurs s'ajoutent aux 6 annoncés en 2022."},
+    {"q": "Quelle part du coût des six premiers EPR2 le prêt de la Caisse des dépôts peut-il couvrir ?", "o": ["40 %", "50 %", "60 %", "100 %"], "a": 2, "e": "60 %, dans la limite de 60 Md€ ; EDF finance le reste."},
+    {"q": "D'où vient l'argent prêté par la Caisse des dépôts ?", "o": ["De la BCE", "De l'épargne réglementée comme le Livret A", "D'un emprunt européen", "Des bénéfices d'EDF"], "a": 1, "e": "Le fonds d'épargne de la Caisse des dépôts centralise une partie du Livret A."},
+    {"q": "Que permet l'article 49.3 de la Constitution ?", "o": ["Dissoudre l'Assemblée", "Adopter un texte sans vote, sauf censure", "Organiser un référendum", "Reporter le budget d'un an"], "a": 1, "e": "Le texte est adopté sauf si une motion de censure renverse le gouvernement."},
+    {"q": "Quel déficit de la Sécurité sociale le gouvernement vise-t-il pour 2027 ?", "o": ["8,3 Md€", "12,7 Md€", "14 Md€", "22,3 Md€"], "a": 2, "e": "14 Md€, contre 12,7 Md€ visés en octobre et 22,3 Md€ en 2026."},
+    {"q": "À quel niveau la Fed devrait-elle porter son taux directeur ?", "o": ["3,5-3,75 %", "3,75-4 %", "4-4,25 %", "5 %"], "a": 2, "e": "Une hausse d'un quart de point depuis 3,75-4 %."},
+    {"q": "Que fabrique Modexus, racheté par Samsung ?", "o": ["Des puces mémoire", "Des systèmes de refroidissement pour centres de données", "Des panneaux solaires", "Des smartphones"], "a": 1, "e": "Des systèmes de refroidissement par air et par liquide."},
+    {"q": "Qu'appelle-t-on le « toothpaste rally » ?", "o": ["La hausse des valeurs de la consommation courante", "Le rebond des puces", "La chute du dollar", "La hausse de l'or"], "a": 0, "e": "Les géants de la consommation font mieux que la tech depuis octobre."}
+  ],
+  "colle": {
+    "title": "L'État doit-il financer lui-même les grands investissements de long terme ?",
+    "parts": [
+      ["Le marché seul investit trop peu dans le très long terme", ["Risque élevé, rentabilité lointaine : les investisseurs privés exigent un taux élevé (Arrow et Lind)", "D'où le prêt adossé au Livret A pour les EPR2"]],
+      ["Mais l'intervention publique a un coût et des limites", ["Dérives de coûts : +40 % sur le devis des EPR2 depuis 2022", "Une dette qui inquiète : obligations françaises à −10 % en dollars"]],
+      ["Un partage des rôles entre État et marché", ["Prix garanti dans les deux sens et cofinancement par EDF", "Contrôle européen des aides d'État pour préserver la concurrence"]]
+    ]
+  },
+  "matrix": {
+    "cols": ["Aktionnaire", "myFT Daily Digest", "The Next Big Sh*t", "FT Opinion", "Connaissance des Énergies", "La DH", "Public Sénat", "CNBC"],
+    "rows": [
+      ["Nucléaire EPR2", [1, 0, 0, 0, 1, 1, 0, 0]],
+      ["Fed et économie américaine", [1, 1, 0, 1, 0, 0, 0, 1]],
+      ["Nvidia et Megaspeed", [1, 1, 1, 0, 0, 0, 0, 1]],
+      ["Budget et 49.3", [1, 0, 0, 0, 0, 0, 1, 0]],
+      ["NYT contre Grok", [1, 1, 0, 0, 0, 0, 0, 0]],
+      ["Bourse et doutes sur l'IA", [0, 0, 1, 1, 0, 0, 0, 0]],
+      ["Samsung-Modexus", [0, 1, 0, 0, 0, 0, 0, 1]],
+      ["Chine : commerce et prix", [0, 1, 0, 0, 0, 0, 0, 1]],
+      ["Obligations françaises", [1, 0, 0, 0, 0, 0, 0, 0]]
+    ]
+  },
+  "sources": [
+    ["Aktionnaire", "newsletter, mer. 9", "Nucléaire, 49.3, Fed, obligations françaises, Nvidia, Mamdani, Ligue 1, AMF, brèves"],
+    ["myFT Daily Digest", "newsletter, mer. 9", "Megaspeed, Samsung, Fed, Chine, textile européen, diesel, NYT contre SpaceX"],
+    ["The Next Big Sh*t", "newsletter, mar. 8", "IA et publicité, OpenAI, toothpaste rally, acteurs et IA"],
+    ["FT Opinion", "newsletter, mar. 8", "États-Unis, Chine et IA, emplois des jeunes, salaires, Buffett"],
+    ["Connaissance des Énergies (AFP)", "web, 7 et 8 déc.", "Sites des nouveaux EPR2, lettre de confort de Bruxelles, prix garanti"],
+    ["La DH (AFP)", "web, 7 déc.", "Coût, calendrier et intérêts du programme EPR2"],
+    ["Public Sénat", "web, 8 déc.", "49.3 sur le budget de la Sécurité sociale, nouvelle cible de déficit"],
+    ["CNBC", "web, 8 et 9 déc.", "Fed et Trump, Megaspeed, Samsung-Modexus, inflation chinoise, shutdown"]
+  ],
+  "ia": {
+    "toc": "Google lance Nano Banana 3, Anthropic ferme la porte à la cryptanalyse, la publicité devient le nerf de la guerre de l'IA, et une transcription qui tourne dans le navigateur.",
+    "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+    "signalTitle": "Images, codes secrets et publicité",
+    "signal": [
+      {
+        "eyebrow": "Modèles",
+        "title": "Google lance Nano Banana 3 dans Gemini",
+        "text": [
+          "Google a publié le 8 décembre Nano Banana 3, son nouveau modèle de création et de retouche d'images. Il arrive dans l'application Gemini, dans la recherche Google, dans Flow et dans Google Pics (Google).",
+          "Nouveautés : une galerie de modèles prêts à l'emploi, des styles personnalisés créés à partir de quelques images de référence, la retouche d'un seul objet sans toucher au reste, et les fonds transparents. Gemini génère jusqu'à quatre images à la fois, dix avec les abonnements AI Pro et Ultra (Google)."
+        ],
+        "why": "C'est un outil directement utile pour des affiches, invitations ou visuels de réseaux sociaux, sans logiciel de dessin. Chaque image porte un filigrane invisible SynthID et des métadonnées C2PA qui permettent de vérifier qu'elle a été générée par IA (Google).",
+        "sources": ["Google (web)"],
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      },
+      {
+        "eyebrow": "Sécurité",
+        "title": "Anthropic interdit de casser le chiffrement avec Claude",
+        "text": [
+          "Anthropic restreint l'usage de ses modèles pour faire progresser les méthodes permettant de « casser » le chiffrement utilisé dans les systèmes réels. Les protections sont actives sur Claude Opus 5.5, Fable 5.2 et Mythos 5.2 ; corriger un code ou remplacer un chiffrement dépassé reste possible (CNBC, Simon Willison).",
+          "Anthropic et OpenAI avaient indiqué samedi que leurs modèles avaient trouvé des faiblesses dans certains chiffrements qui protègent internet, sans menace immédiate selon elles. La NSA et l'agence américaine de cybersécurité ont ensuite appelé à passer sans attendre au chiffrement post-quantique (CNBC)."
+        ],
+        "why": "L'IA devient assez forte en mathématiques pour toucher aux fondations de la sécurité en ligne. La Maison-Blanche réunit ce mercredi des patrons de banques et d'infrastructures critiques, dont Jamie Dimon et David Solomon, sur ce sujet (CNBC). La NSA affirme aussi que des acteurs étrangers « ciblent activement » les laboratoires d'IA américains (myFT).",
+        "sources": ["CNBC (web)", "Simon Willison (web)", "myFT Daily Digest"],
+        "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+      },
+      {
+        "eyebrow": "Industrie",
+        "title": "La publicité, nouveau moteur de l'IA",
+        "text": [
+          "WPP Media relève sa prévision de croissance du marché publicitaire mondial en 2026 de 8,9 % à 11 %. La publicité dans les recherches par IA, où l'assistant rédige la réponse, passerait de 9,8 Md$ en 2026 à 22,9 Md$ en 2027, puis plus de 120 Md$ en 2030 (The Neuron).",
+          "Chez Meta, le prix moyen d'une publicité a augmenté de 20 % deux trimestres de suite, l'IA choisissant mieux à qui la montrer (The Next Big Sh*t)."
+        ],
+        "why": "Les chiffres annoncés restent à manier avec prudence : la directrice financière d'OpenAI a évoqué 3 Md$ de revenus publicitaires annuels en multipliant ceux du Cyber Monday par 365. La publicité d'OpenAI, lancée en février, avait dépassé 2 Md$ annualisés un mois plus tôt (The Next Big Sh*t).",
+        "sources": ["The Neuron (web)", "The Next Big Sh*t"],
+        "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+      }
+    ],
+    "models": [
+      {"name": "Nano Banana 3", "maker": "Google", "date": "8 déc.", "access": "Création et retouche d'images dans l'appli Gemini, la recherche Google, Flow et Google Pics.", "price": "Gratuit dans Gemini ; plus d'images avec AI Pro et Ultra"},
+      {"name": "GLM-5.4", "maker": "Z.ai", "date": "fin nov.", "access": "Modèle de code et d'agents, entrée image, contexte d'un million de jetons ; via l'abonnement de Z.ai et Mistral Cloud. Poids ouverts promis, sans date.", "price": "Abonnement ou API"},
+      {"name": "Cohere Transcribe 2", "maker": "Cohere", "date": "7 déc.", "access": "Reconnaissance vocale téléchargeable, 14 langues, version Nano pour appareils du quotidien.", "price": "Gratuit (Apache 2.0)"},
+      {"name": "Qwen4-35B-A3B", "maker": "Alibaba", "date": "4 déc.", "access": "Modèle ouvert texte et image sur Hugging Face, utilisable sur une machine personnelle bien équipée.", "price": "Gratuit (Apache 2.0)"}
+    ],
+    "claudeTitle": "Outils",
+    "claude": [
+      {"k": "Navigateur", "t": "Transcrire en direct, sans rien installer", "d": "Earshot, une application web de Robert Wittams, fait tourner Cohere Transcribe 2 Nano réduit à environ 290 Mo directement dans le navigateur. Simon Willison l'a utilisée pour une transcription en temps réel dans Safari sur iPhone ; l'audio n'est pas envoyé à un service de transcription (Simon Willison). Adresse : huggingface.co/spaces/rjwittams/earshot."},
+      {"k": "Claude Code", "t": "Version 2.1.340 : l'usage de l'ordinateur en arrière-plan", "d": "Sur macOS 15 ou plus récent, Claude peut piloter les applications autorisées en arrière-plan, sans prendre la main sur le Mac. La version corrige aussi des textes collés perdus et des blocages quand git ne répond pas ; le mode d'acceptation des modifications demande désormais avant chaque déplacement de fichier (changelog Claude Code).", "cmd": "claude update", "cmdLabel": "Terminal"}
+    ],
+    "repos": [
+      {"name": "RinDig/icm-architect", "stars": "10,2 k", "week": "+1 709 en un jour", "lang": "Python", "what": "Compétence pour Claude Code, Codex, Gemini CLI et d'autres agents qui transforme un processus ou un projet en espace de travail organisé en dossiers numérotés et fichiers texte, ou réorganise un dossier existant.", "why": "Pour qu'un agent sans mémoire retrouve l'état d'un projet en lisant les fichiers, et pour garder un dossier de travail lisible sur la durée. Chaque restructuration est proposée avant d'être appliquée. Licence MIT.", "cmd": "git clone https://github.com/RinDig/icm-architect ~/.claude/skills/icm-architect"},
+      {"name": "andrewyng/openworker", "stars": "22,3 k", "week": "+247 en un jour", "lang": "Python", "what": "Application de bureau d'Andrew Ng pour confier à un agent des recherches, des rédactions ou des tâches sur ses outils, avec un kit pour bâtir ses propres applications d'agents.", "why": "Fonctionne avec la clé d'un fournisseur ou un modèle local via Ollama ; on choisit les intégrations autorisées et les actions qui demandent une validation. En bêta ouverte, pour Mac et Windows. Licence MIT.", "cmd": "npm install @openworkerai/harness-sdk"},
+      {"name": "jackwener/OpenCLI", "stars": "32,9 k", "week": "+575 en un jour", "lang": "JavaScript", "what": "Outil en ligne de commande qui transforme des sites web en commandes et laisse un agent naviguer, remplir et extraire des pages dans son propre Chrome, avec plus de 170 adaptateurs de sites.", "why": "Pour automatiser des tâches répétitives sur le web sans exporter ses cookies. Il agit dans le navigateur où l'on est connecté : à réserver aux sites et actions qu'on maîtrise. Le projet affiche un sponsor commercial (NiuProxy). Licence Apache 2.0.", "cmd": "npm install -g @jackwener/opencli"}
+    ],
+    "briefs": [
+      ["Justice", "Le New York Times poursuit la division IA de SpaceX, qu'il accuse d'avoir entraîné Grok sur des millions de ses articles sans autorisation (Aktionnaire, myFT)."],
+      ["Appareils", "Meta vend le Muse Charm, un boîtier d'IA à 299 $ pour gérer ses mails, prendre des notes et acheter en ligne ; Meta parle d'une demande supérieure aux attentes, sans chiffres (The Next Big Sh*t)."],
+      ["Cinéma", "Des acteurs vendent leur visage et leur voix sous licence ; Val Kilmer, mort en 2025, doit réapparaître à l'écran en 2027 grâce à l'IA (The Next Big Sh*t)."],
+      ["Emploi", "Selon une nouvelle étude, l'IA menace davantage les emplois des femmes, car les métiers majoritairement féminins sont plus exposés (myFT)."],
+      ["Robots", "Kawasaki teste pendant cinq jours à Kobe son assistant Home LEO dans une résidence pour personnes âgées, avant une commercialisation prévue en 2028 (The Neuron)."]
+    ],
+    "sources": [
+      ["Google", "web, 8 déc.", "Nano Banana 3"],
+      ["CNBC", "web, 8 et 9 déc.", "Restrictions d'Anthropic sur la cryptanalyse, réunion à la Maison-Blanche"],
+      ["Simon Willison", "web, 8 déc.", "Politique d'usage d'Anthropic, Earshot"],
+      ["The Neuron", "web, 8 déc.", "Prévisions publicitaires de WPP Media, Kawasaki"],
+      ["Mistral, presse spécialisée", "web, déc.", "GLM-5.4 sur Mistral Cloud, statut des poids"],
+      ["Changelog Claude Code", "web, 9 déc.", "Version 2.1.340"],
+      ["GitHub", "web, 9 déc.", "Dépôts en vogue"],
+      ["The Next Big Sh*t", "newsletter, mar. 8", "Publicité, OpenAI, Muse Charm, acteurs"],
+      ["myFT Daily Digest", "newsletter, mer. 9", "NSA, New York Times contre SpaceX, IA et emploi des femmes"]
+    ]
+  }
+}
