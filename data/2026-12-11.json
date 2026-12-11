@@ -1,0 +1,1394 @@
+{
+ "date": "2026-12-11",
+ "label": "Vendredi 11 décembre 2026",
+ "period": "9 au 11 décembre",
+ "sourcesCount": 15,
+ "countLabel": "15 newsletters + 8 sources web",
+ "hero": {
+  "img": "img/2026-12-11/lecornu.jpg",
+  "alt": "Sébastien Lecornu s'exprime debout à l'Assemblée nationale, micro à la main",
+  "credit": "Reuters, via Aktionnaire",
+  "eyebrow": "À la une",
+  "title": "Budget : Lecornu affronte la censure, la croissance fond",
+  "lede": "Les députés votent ce vendredi sur les motions de censure de la gauche, déposées après le 49.3 sur le budget de la Sécurité sociale. Le RN a promis de ne pas les voter. Dans le même temps, Bercy divise par deux sa prévision de croissance pour 2027, à 0,5 %, mais garde l'objectif d'un déficit à 5 % du PIB."
+ },
+ "brief": [
+  [
+   "France",
+   "Censure votée ce vendredi après le 49.3 sur la Sécu ; un second 49.3 est attendu sur le budget de l'État (Aktionnaire, Économix, LCP)."
+  ],
+  [
+   "États-Unis",
+   "La Fed relève ses taux à 4-4,25 %, à l'unanimité, et prévoit d'autres hausses en 2027, malgré Donald Trump (Aktionnaire, myFT, Axios)."
+  ],
+  [
+   "Europe",
+   "Accord entre le Conseil et le Parlement européen sur l'euro numérique, visé pour 2029 (Aktionnaire, France Épargne)."
+  ],
+  [
+   "Commerce",
+   "Bruxelles recense 941 produits à risque de dépendance et lance DiversifyEU ; la Chine a exporté 30,2 % de plus en novembre (Économix, AP)."
+  ],
+  [
+   "Tech",
+   "Nvidia publie enfin ses comptes, avec des failles de contrôle interne ; Tesla et SpaceX renoncent à fusionner (myFT, The Next Big Sh*t)."
+  ]
+ ],
+ "figures": [
+  {
+   "v": "4-4,25 %",
+   "l": "nouveau taux directeur de la Fed, deuxième hausse de l'année (Aktionnaire, Axios)",
+   "dir": "up"
+  },
+  {
+   "v": "0,2 %",
+   "l": "croissance française prévue en 2026, contre 0,5 % auparavant (Économix, Public Sénat)",
+   "dir": "down"
+  },
+  {
+   "v": "941",
+   "l": "produits importés à risque de dépendance recensés par Bruxelles, dont 459 surtout liés à la Chine (Économix)",
+   "dir": "up"
+  },
+  {
+   "v": "+30,2 %",
+   "l": "hausse sur un an des exportations chinoises en novembre (AP)",
+   "dir": "up"
+  }
+ ],
+ "themes": [
+  {
+   "title": "France : le budget sous 49.3",
+   "stories": [
+    {
+     "eyebrow": "Parlement",
+     "title": "Le RN laisse passer, la gauche censure",
+     "text": [
+      "Mardi, Sébastien Lecornu a engagé la responsabilité du gouvernement sur la première partie du budget de la Sécurité sociale pour 2027. Le PS et LFI ont déposé chacun une motion de censure, examinée ce vendredi (Économix, LCP).",
+      "Le RN a d'abord menacé : Marine Le Pen refusait de remplacer l'abattement fiscal de 10 % des retraités par un forfait de 1 000 €, qui rendrait selon elle 600 000 retraités imposables. Il a finalement annoncé qu'il ne voterait pas les motions (Aktionnaire)."
+     ],
+     "why": "Pour obtenir ce calme, l'exécutif a lâché du lest : pensions indexées sur l'inflation, dépenses d'assurance maladie à +2,2 % au lieu de +2 %. Le déficit de la Sécu visé en 2027 passe de 12,7 à 14 Md€ (Économix). Selon LCP, il faudrait encore six 49.3 pour boucler les budgets avant Noël.",
+     "rep": 4,
+     "sources": [
+      "Économix",
+      "Aktionnaire",
+      "HyperTextes",
+      "LCP (web)"
+     ],
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite",
+     "more": [
+      "<b>Le précédent.</b> En décembre 2024, Michel Barnier avait été renversé après un 49.3 sur le budget de la Sécu, avec les voix du RN (LCP).",
+      "<b>33 fois.</b> Nombre de recours au 49.3 depuis l'arrivée d'Emmanuel Macron à l'Élysée en 2017 (Économix).",
+      "<b>Budget de l'État.</b> Après l'échec de la commission mixte paritaire, le texte revient à l'Assemblée, où un nouveau 49.3 est attendu (Aktionnaire)."
+     ],
+     "prog": "Institutions de la Ve République, finances publiques, protection sociale"
+    },
+    {
+     "eyebrow": "Conjoncture",
+     "title": "Croissance divisée par deux, cible de déficit maintenue",
+     "text": [
+      "Roland Lescure abaisse la prévision de croissance à 0,2 % en 2026 (contre 0,5 %) et à 0,5 % en 2027 (contre 1 %). Il parle d'un environnement « extrêmement risqué », marqué par la crise de l'énergie (Économix, Public Sénat).",
+      "L'objectif de déficit public reste fixé à 5 % du PIB en 2027, après 5,4 % en 2026. Il faudra trouver 3 à 4 Md€ d'efforts en plus ; Sébastien Lecornu a annoncé jeudi un effort supplémentaire de 4 Md€ (Économix, Aktionnaire)."
+     ],
+     "why": "Moins de croissance, c'est moins de recettes fiscales : tenir la même cible de déficit exige donc plus d'économies ou d'impôts. Le Haut Conseil des finances publiques jugeait déjà 0,5 % difficile à atteindre, et la Commission européenne prévoit un déficit de 5,4 % en 2027 (Public Sénat).",
+     "rep": 3,
+     "sources": [
+      "Économix",
+      "Aktionnaire",
+      "The Next Big Sh*t",
+      "Public Sénat (web)"
+     ],
+     "url": "https://www.publicsenat.fr/actualites/economie/le-ministre-de-leconomie-annonce-une-prevision-de-croissance-en-baisse-a-02-en-2026-et-05-en-2027",
+     "more": [
+      "<b>44,2 % du PIB.</b> La France redevient le pays aux prélèvements obligatoires les plus élevés, devant le Danemark, surtout à cause des cotisations sociales (Économix).",
+      "<b>Stages.</b> La gratification minimale reste à 4,50 € de l'heure en 2027, le plafond de la Sécu étant gelé (Money Stack)."
+     ],
+     "prog": "Croissance, solde budgétaire et multiplicateur, règles européennes"
+    },
+    {
+     "eyebrow": "Jeunesse",
+     "title": "60 000 places pour calmer les lycéens",
+     "text": [
+      "Après deux mois et demi de blocages lycéens, Sébastien Lecornu promet 60 000 places de plus dans le supérieur d'ici 2028, 100 000 nouveaux boursiers, des aides indexées sur l'inflation et des classes de seconde plafonnées à 28 élèves (HyperTextes).",
+      "L'intersyndicale lycéenne réclamait 250 000 places. La Fage appelle à arrêter le mouvement, l'Unef et l'Union étudiante veulent continuer (HyperTextes)."
+     ],
+     "why": "Ces mesures dépendent d'un budget 2027 qui n'est pas encore voté (Money Stack). HyperTextes y voit aussi un signe envoyé aux socialistes pour éviter la censure.",
+     "rep": 2,
+     "sources": [
+      "HyperTextes",
+      "Money Stack"
+     ],
+     "prog": "Éducation et capital humain, inégalités d'accès"
+    }
+   ]
+  },
+  {
+   "title": "Taux, monnaie, crypto : tout se resserre",
+   "stories": [
+    {
+     "img": "img/2026-12-11/warsh.jpg",
+     "alt": "Kevin Warsh, président de la Fed, parle derrière un pupitre devant des drapeaux américains",
+     "credit": "Al Drago / Bloomberg, via Aktionnaire",
+     "eyebrow": "Fed",
+     "title": "La Fed monte ses taux et défie Trump",
+     "text": [
+      "La Réserve fédérale a relevé mercredi sa fourchette de taux d'un quart de point, à 4-4,25 %, par 12 voix contre 0. C'est sa deuxième hausse de l'année, après septembre (Axios, myFT).",
+      "Ses membres voient désormais le taux médian à 4,6 % fin 2027, contre 4,1 % prévu en septembre : d'autres hausses sont donc attendues (Axios). L'inflation atteignait 3,7 % sur un an en septembre, loin de la cible de 2 % (Aktionnaire)."
+     ],
+     "why": "Donald Trump accuse la Fed de vouloir « tuer l'économie » ; une de ses collaboratrices, Natalie Harp, a écrit aux dirigeants de la Fed pour réclamer une baisse (Aktionnaire, FT Newswrap). Kevin Warsh, nommé par Trump, a pourtant tenu bon : un test grandeur nature de l'indépendance de la banque centrale.",
+     "rep": 5,
+     "sources": [
+      "Aktionnaire",
+      "myFT Daily Digest",
+      "FT Newswrap",
+      "Money Stack",
+      "Axios (web)"
+     ],
+     "url": "https://axios.com/2026/12/09/fed-rates-warsh-trump",
+     "more": [
+      "<b>Immobilier.</b> Les ventes de logements anciens aux États-Unis tombent à leur plus bas depuis 2010, à cause du coût du crédit (myFT).",
+      "<b>Marchés.</b> J.P. Morgan vise pourtant 8 200 points pour le S&P 500 en 2027, soit environ +12 %, porté par un « supercycle » de l'IA (Money Stack).",
+      "<b>Jeudi.</b> Une inflation plus forte que prévu a fait reculer les Bourses (Aktionnaire)."
+     ],
+     "prog": "Politique monétaire, indépendance des banques centrales, inflation"
+    },
+    {
+     "img": "img/2026-12-11/lagarde.jpg",
+     "alt": "Christine Lagarde, de profil, devant un écran montrant un billet de 10 euros",
+     "credit": "Heiko Becker / Reuters, via Aktionnaire",
+     "eyebrow": "Monnaie",
+     "title": "L'euro numérique franchit l'étape décisive",
+     "text": [
+      "Dans la nuit du 9 au 10 décembre, le Conseil et le Parlement européen ont trouvé un accord politique sur le cadre légal de l'euro numérique. Les services de base seraient gratuits, avec un plafond de détention et des paiements hors ligne (France Épargne, Aktionnaire).",
+      "Une expérimentation doit commencer au second semestre 2027 avec des salariés de la BCE, pour un lancement en 2029. Les commerçants auront 18 mois pour l'accepter, ce sera obligatoire (Aktionnaire)."
+     ],
+     "why": "Le but est l'autonomie : selon un conseiller de la BCE, près des deux tiers des paiements par carte dans la zone euro passent par des entreprises non européennes. Les grandes banques s'y opposent : si les clients déplacent leurs dépôts vers l'euro numérique, elles prêtent moins (Aktionnaire).",
+     "rep": 2,
+     "sources": [
+      "Aktionnaire",
+      "FT Newswrap",
+      "France Épargne (web)"
+     ],
+     "url": "https://www.france-epargne.fr/news/euro-numerique-le-conseil-et-le-parlement-europeen-saccordent-sur-son-cadre-legal",
+     "more": [
+      "<b>Le coût.</b> La BCE l'estime entre 4 et 5,7 Md€ ; une étude de PwC entre 18 et 30 Md€ (Aktionnaire).",
+      "<b>Contre les stablecoins.</b> Christine Lagarde juge l'euro numérique « bien meilleur » que les cryptomonnaies adossées au dollar (FT Newswrap).",
+      "<b>Le précédent.</b> En 2025, un juge français de la CPI a été privé de Visa et Mastercard sur décision américaine (Aktionnaire)."
+     ],
+     "prog": "Monnaie et création monétaire, souveraineté, système bancaire"
+    },
+    {
+     "eyebrow": "Crypto",
+     "title": "L'IA fait trembler le bitcoin",
+     "text": [
+      "Le 2 décembre, la NSA a indiqué que des entreprises d'IA lui avaient signalé des découvertes touchant certains systèmes de chiffrement, sans menace « immédiate et généralisée » selon elle. Le bitcoin a plongé sous les 50 000 $ pour la première fois en trois ans (NBC News, FT Newswrap).",
+      "Le groupe médiatique de la famille Trump, qui avait misé 2,5 Md$ sur le bitcoin, voit son action tomber à un plus bas de 3,18 $ (FT Newswrap). La cryptomonnaie a toutefois rebondi jeudi grâce aux fonds indiciels (Aktionnaire)."
+     ],
+     "why": "Le bitcoin repose entièrement sur la cryptographie, et personne ne peut décider seul de la changer : il paraît donc plus exposé. La NSA demande de passer « immédiatement » au chiffrement post-quantique, et le ministre britannique de la City presse les banques de renforcer leurs défenses (Money Stack, myFT).",
+     "rep": 4,
+     "sources": [
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "Money Stack",
+      "Aktionnaire",
+      "NBC News (web)"
+     ],
+     "url": "https://www.nbcnewyork.com/news/national-international/cybersecurity-scare-bitcoin-cryptocurrencies-down/6579885/",
+     "more": [
+      "<b>Vol record.</b> 6,3 Md$ ont été dérobés à Binance le mois dernier, le plus gros casse de l'histoire (FT Newswrap).",
+      "<b>Arnaques.</b> 21 % des Français disent avoir été victimes d'une escroquerie à un placement ; 42 % des investisseurs en crypto (Économix, selon l'AMF)."
+     ],
+     "prog": "Monnaie et confiance, innovations financières, risques systémiques"
+    }
+   ]
+  },
+  {
+   "title": "L'Europe face au choc chinois 2.0",
+   "stories": [
+    {
+     "img": "img/2026-12-11/chine.jpg",
+     "alt": "Carte de l'Europe sur laquelle sont posés des conteneurs rouges marqués du drapeau chinois",
+     "credit": "via Économix",
+     "eyebrow": "Dépendances",
+     "title": "Bruxelles veut moins dépendre de Pékin",
+     "text": [
+      "La Commission a présenté mercredi DiversifyEU. Elle recense 941 produits à fort risque de dépendance, soit 17 % des produits importés ; 459 dépendent surtout de la Chine, 86 des États-Unis (Économix, Toute l'Europe).",
+      "Quand un pays fournit plus de 50 % d'un produit stratégique, Bruxelles pourra aider à trouver d'autres fournisseurs ou organiser des achats groupés. Un second outil, ReadyEU, doit accélérer de 25 % la riposte aux mesures de rétorsion (Économix)."
+     ],
+     "why": "La Chine contrôle 85 % de la séparation des terres rares pour les aimants, 70 % du raffinage du lithium et plus de 90 % du graphite des batteries (Économix). Mais seulement 3 Md€ sont prévus, et la Cour des comptes européenne jugeait les efforts passés peu concluants.",
+     "rep": 3,
+     "sources": [
+      "Économix",
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "Toute l'Europe (web)"
+     ],
+     "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/dependances-strategiques-la-commission-europeenne-presente-un-plan-pour-diversifier-les-approvisionnements-de-l-ue-et-reagir-aux-menaces-commerciales/",
+     "more": [
+      "<b>Objectifs 2030.</b> Extraire en Europe 10 % des matières premières stratégiques, en transformer 40 %, en recycler 25 % (Économix).",
+      "<b>Conflit durable.</b> Le commissaire Maroš Šefčovič dit que l'UE « s'équipe » pour un conflit commercial prolongé avec la Chine (FT Newswrap)."
+     ],
+     "prog": "Commerce international, politique industrielle, souveraineté économique"
+    },
+    {
+     "eyebrow": "Commerce",
+     "title": "Les exportations chinoises s'envolent",
+     "text": [
+      "Les exportations chinoises ont bondi de 30,2 % sur un an en novembre. L'excédent commercial atteint 1 160 Md$ sur onze mois, en route pour dépasser le record de 2025 (AP).",
+      "La Chine a exporté plus de 10 millions de voitures en onze mois, dont 5,2 millions électriques ou hybrides, alors que ses ventes intérieures reculent de plus de 20 % depuis huit mois (Économix)."
+     ],
+     "why": "Pour Martin Wolf, la domination industrielle chinoise « ne sera pas défaite » : immense marché intérieur, capital quasi illimité, main-d'œuvre qualifiée (FT Opinion). Les droits de douane américains détournent aussi les vêtements chinois vers l'Europe, d'où une « crise silencieuse » du textile européen (FT Newswrap).",
+     "rep": 4,
+     "sources": [
+      "FT Opinion",
+      "FT Newswrap",
+      "Économix",
+      "Aktionnaire",
+      "AP (web)"
+     ],
+     "url": "https://www.ajc.com/news/2026/12/chinas-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar/",
+     "more": [
+      "<b>Volkswagen.</b> Jusqu'à 50 000 € de prime pour les salariés qui partent ; marge opérationnelle attendue à 1 % en 2026 (Économix).",
+      "<b>Trêve.</b> La trêve commerciale sino-américaine expire le 10 janvier (AP)."
+     ],
+     "prog": "Concurrence internationale, désindustrialisation, protectionnisme"
+    },
+    {
+     "eyebrow": "Douanes",
+     "title": "Petits colis taxés, « made in Europe » défini",
+     "text": [
+      "Bruxelles veut une nouvelle redevance sur les petits colis venus de Shein, Temu ou AliExpress. En 2025, 5,9 milliards de colis sont entrés dans l'UE, trois fois plus qu'en 2022, et seuls 65 produits sur un million ont été contrôlés (Aktionnaire, Économix).",
+      "Les eurodéputés se sont aussi accordés sur la loi d'accélération industrielle : hors automobile, 37 pays, dont le Royaume-Uni et le Canada, compteraient comme « européens » pour l'accès aux marchés publics (Aktionnaire)."
+     ],
+     "why": "C'est une préférence européenne assumée : réserver une partie de la commande publique aux producteurs européens et alliés pour soutenir l'industrie.",
+     "rep": 2,
+     "sources": [
+      "Aktionnaire",
+      "Économix"
+     ],
+     "prog": "Politique commerciale de l'UE, marché unique"
+    }
+   ]
+  },
+  {
+   "title": "Tech : les fissures de l'IA",
+   "stories": [
+    {
+     "img": "img/2026-12-11/huang.jpg",
+     "alt": "Jensen Huang, cheveux gris et lunettes, parle devant un micro lors d'une audition",
+     "credit": "via myFT Daily Digest",
+     "eyebrow": "Nvidia",
+     "title": "Nvidia publie ses comptes, et ses failles",
+     "text": [
+      "Avec une semaine de retard, Nvidia a déposé ses comptes trimestriels mercredi. Le groupe reconnaît des faiblesses importantes dans son contrôle interne, et de nouvelles irrégularités pourraient obliger à réviser ses états financiers (Aktionnaire, myFT).",
+      "Il révèle aussi une assignation de la justice fédérale sur Megaspeed et des enquêtes de la SEC et du ministère de la Justice (myFT). Le salaire fixe de Jensen Huang passe de 1,5 M$ à 1 $ (Aktionnaire, The Next Big Sh*t)."
+     ],
+     "why": "Nvidia aurait engagé plus de 100 Md$ pour investir dans ses clients, leur prêter ou garantir leurs emprunts, des fonds qui servent ensuite à acheter ses puces (Économix). Le patron d'Apollo craint que cette double dépendance, au capital et aux puces de Nvidia, fragilise tout le boom de l'IA (myFT).",
+     "rep": 4,
+     "sources": [
+      "Aktionnaire",
+      "myFT Daily Digest",
+      "The Next Big Sh*t",
+      "Économix"
+     ],
+     "more": [
+      "<b>Nscale.</b> La start-up britannique suspend un centre de données de 45 Md$ pour Anthropic, faute de financement (myFT, Aktionnaire).",
+      "<b>Location de puces.</b> Jensen Huang propose de louer les puces aux clients étrangers pour limiter la contrebande (myFT)."
+     ],
+     "prog": "Gouvernance d'entreprise, bulles financières, rivalité technologique"
+    },
+    {
+     "eyebrow": "Fusions",
+     "title": "Tesla et SpaceX renoncent à fusionner",
+     "text": [
+      "Les deux groupes d'Elon Musk ont mis fin le 7 décembre à leurs négociations, faute d'accord sur leur valeur respective. L'ensemble aurait pesé environ 3 500 Md$ (Engadget, The Next Big Sh*t).",
+      "Musk détient environ 20 % de Tesla mais 80 % de SpaceX : plus Tesla était valorisée cher, plus ses actionnaires réclamaient une grosse part du nouveau groupe. L'action Tesla a perdu environ 9 % (HyperTextes, The Next Big Sh*t)."
+     ],
+     "why": "Les comités indépendants, chargés de protéger les actionnaires minoritaires, n'ont pas trouvé de prix acceptable. La fusion aurait aussi obligé Tesla à vendre ses activités chinoises, SpaceX travaillant pour la défense américaine (The Next Big Sh*t).",
+     "rep": 3,
+     "sources": [
+      "The Next Big Sh*t",
+      "HyperTextes",
+      "Money Stack",
+      "Engadget (web)"
+     ],
+     "url": "https://engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks",
+     "prog": "Fusions-acquisitions, conflits d'intérêts, gouvernance"
+    },
+    {
+     "img": "img/2026-12-11/ubisoft.jpg",
+     "alt": "Le logo Ubisoft projeté sur un écran devant un public dans une salle sombre",
+     "credit": "Patrick T. Fallon / Bloomberg, via Aktionnaire",
+     "eyebrow": "Jeux vidéo",
+     "title": "Tencent remet 448 M€ dans Ubisoft",
+     "text": [
+      "Le chinois Tencent, qui détient environ 10 % d'Ubisoft, investit 448 M€ de plus. Sa part dans Vantage Studios, filiale d'Ubisoft, passe de plus de 26 % à 30 % (Aktionnaire).",
+      "Malgré le succès du dernier Assassin's Creed, les pertes d'Ubisoft se sont creusées au premier semestre. L'action a pris près de 20 % depuis l'annonce (Aktionnaire)."
+     ],
+     "why": "Un fleuron français du jeu vidéo se redresse grâce à un actionnaire chinois : la question de la souveraineté technologique se pose aussi dans le divertissement.",
+     "rep": 1,
+     "sources": [
+      "Aktionnaire"
+     ],
+     "prog": "Investissements directs étrangers, stratégies des firmes"
+    }
+   ]
+  },
+  {
+   "title": "Géopolitique : Moscou, Magdebourg, Rome",
+   "stories": [
+    {
+     "img": "img/2026-12-11/poutine.jpg",
+     "alt": "Vladimir Poutine assis à une table sur une grande scène bleue lors de sa conférence de presse annuelle",
+     "credit": "via Économix",
+     "eyebrow": "Russie",
+     "title": "Poutine : ambitions intactes, économie à bout de souffle",
+     "text": [
+      "Lors de sa conférence de fin d'année jeudi, Vladimir Poutine a jugé « inévitable » la prise de toute la région de Donetsk et refusé de fixer une date de fin de la guerre. Il affirme avoir conquis près de 8 000 km² en 2026, un chiffre non vérifié (Économix).",
+      "La croissance russe tomberait autour de 1 % en 2026 et l'investissement a reculé de 8,5 % sur neuf mois. Moscou prévoit pourtant plus de 200 Md$ de dépenses de défense en 2027, un record (Économix)."
+     ],
+     "why": "Pour Elina Ribakova (Peterson Institute), le Kremlin manque d'options : tant que les alliés soutiennent Kiev, ce n'est pas la Russie qui peut attendre le plus longtemps (FT Opinion). Les échanges russo-chinois ont bondi de 33,4 % en onze mois, à 272 Md$ (Économix).",
+     "rep": 2,
+     "sources": [
+      "Économix",
+      "FT Opinion"
+     ],
+     "more": [
+      "<b>Nucléaire.</b> Selon le SIPRI, la Russie a environ 5 420 ogives, contre 5 637 pour les États-Unis, la France et le Royaume-Uni réunis (Économix).",
+      "<b>Carburant.</b> Poutine reconnaît « une légère pénurie », due aux frappes ukrainiennes sur les raffineries (Économix)."
+     ],
+     "prog": "Économie de guerre, sanctions, relations Russie-Chine"
+    },
+    {
+     "eyebrow": "Allemagne",
+     "title": "L'AfD prend la tête d'un Land",
+     "text": [
+      "Le Parlement de Saxe-Anhalt a élu mardi Ulrich Siegmund, de l'AfD, à la tête du gouvernement régional, au second tour. C'est le premier gouvernement régional d'extrême droite en Allemagne depuis la Seconde Guerre mondiale (Al Jazeera).",
+      "L'AfD avait obtenu 43,8 % aux élections de septembre ; les services de renseignement intérieur classent sa branche locale comme extrémiste (Al Jazeera)."
+     ],
+     "why": "Le FT y voit un « tournant alarmant » et un test pour la démocratie d'après-guerre (FT Opinion). Cela met sous pression le chancelier et le « cordon sanitaire » des partis traditionnels.",
+     "rep": 1,
+     "sources": [
+      "FT Opinion",
+      "Al Jazeera (web)"
+     ],
+     "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+     "prog": "Montée des populismes en Europe"
+    },
+    {
+     "eyebrow": "Europe",
+     "title": "Le Pen et Meloni préparent 2029",
+     "text": [
+      "Invitée à Atreju, le rendez-vous de la droite radicale italienne, Marine Le Pen a dénoncé la « folie verte » de Bruxelles et promis une Europe sans Ursula von der Leyen (HyperTextes).",
+      "L'enjeu : rapprocher leurs deux groupes au Parlement européen pour peser face au PPE en 2029. Le soutien à l'Ukraine reste un point de désaccord (HyperTextes)."
+     ],
+     "why": "Pendant ce temps, les Vingt-Sept repoussent à janvier la négociation de leur budget 2028-2034 de 1 780 Md€, à la demande de l'Espagne (Économix).",
+     "rep": 2,
+     "sources": [
+      "HyperTextes",
+      "Économix"
+     ],
+     "prog": "Construction européenne, budget de l'UE"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  [
+   "Médias",
+   "TF1 relance le rachat de M6 : un groupe de 3,5 Md€ de chiffre d'affaires, contrôlé à 45 % par Bouygues, au mieux en 2028 (Aktionnaire, Économix)."
+  ],
+  [
+   "Énergie",
+   "Le prix repère du gaz augmente de 3,9 % au 1er janvier, soit environ 12 € de plus par mois pour 60 % des ménages (Économix, Aktionnaire)."
+  ],
+  [
+   "Or",
+   "La Chine, avec 2 455 tonnes, dépasserait l'Italie et la France et deviendrait le troisième détenteur d'or officiel (Économix, Money Stack)."
+  ],
+  [
+   "Aérien",
+   "Selon l'IATA, les bénéfices des compagnies devraient chuter de 36 % en 2027, à 13,9 Md$, à cause du kérosène (Économix)."
+  ],
+  [
+   "Présidentielle",
+   "Emmanuel Macron envisage d'avancer le scrutin aux 11 et 25 avril 2027 ; David Lisnard passe devant Marine Le Pen sur Polymarket (Aktionnaire, The Next Big Sh*t)."
+  ],
+  [
+   "Monnaie",
+   "Victor Hugo remplacera Marianne sur les pièces de 1, 2 et 5 centimes début 2027 (Économix, Aktionnaire)."
+  ],
+  [
+   "Emploi",
+   "Spotify supprime 400 postes, soit 5 % de ses effectifs (Aktionnaire)."
+  ]
+ ],
+ "good": "Le milliardaire Steve Schwarzman offre 50 M£ au National Theatre de Londres, le plus gros don connu à une institution britannique des arts du spectacle (FT Newswrap).",
+ "map": {
+  "start": "fed",
+  "nodes": [
+   {
+    "id": "infl",
+    "x": 100,
+    "y": 34,
+    "l": [
+     "Inflation US",
+     "à 3,7 %"
+    ],
+    "t": "Le point de départ",
+    "d": "Loin de la cible de 2 % de la Fed (Aktionnaire)."
+   },
+   {
+    "id": "crois",
+    "x": 300,
+    "y": 34,
+    "l": [
+     "Croissance FR",
+     "0,2 % en 2026"
+    ],
+    "t": "Le choc français",
+    "d": "Prévision divisée par plus de deux (Public Sénat)."
+   },
+   {
+    "id": "fed",
+    "x": 100,
+    "y": 122,
+    "l": [
+     "La Fed monte",
+     "à 4-4,25 %"
+    ],
+    "t": "La décision",
+    "d": "Deuxième hausse de l'année, d'autres prévues en 2027 (Axios)."
+   },
+   {
+    "id": "rec",
+    "x": 300,
+    "y": 122,
+    "l": [
+     "Moins de recettes",
+     "fiscales"
+    ],
+    "t": "La conséquence",
+    "d": "Moins d'activité, donc moins d'impôts encaissés."
+   },
+   {
+    "id": "taux",
+    "x": 200,
+    "y": 210,
+    "l": [
+     "Taux plus hauts",
+     "partout"
+    ],
+    "t": "La contagion",
+    "d": "Les marchés parient sur des taux élevés jusqu'en 2029 (FT Newswrap)."
+   },
+   {
+    "id": "ia",
+    "x": 100,
+    "y": 298,
+    "l": [
+     "Financer l'IA",
+     "coûte plus cher"
+    ],
+    "t": "Le risque tech",
+    "d": "Nscale suspend un projet de 45 Md$ faute de fonds (myFT)."
+   },
+   {
+    "id": "dette",
+    "x": 300,
+    "y": 298,
+    "l": [
+     "La dette française",
+     "coûte plus"
+    ],
+    "t": "Le risque public",
+    "d": "Des intérêts plus lourds pour l'État."
+   },
+   {
+    "id": "budget",
+    "x": 200,
+    "y": 386,
+    "l": [
+     "3-4 Md€ d'effort",
+     "sous 49.3"
+    ],
+    "t": "L'arbitrage",
+    "d": "Tenir 5 % de déficit en 2027 malgré tout (Économix)."
+   }
+  ],
+  "edges": [
+   [
+    "infl",
+    "fed"
+   ],
+   [
+    "fed",
+    "taux"
+   ],
+   [
+    "taux",
+    "ia"
+   ],
+   [
+    "taux",
+    "dette"
+   ],
+   [
+    "crois",
+    "rec"
+   ],
+   [
+    "rec",
+    "budget"
+   ],
+   [
+    "dette",
+    "budget"
+   ]
+  ]
+ },
+ "dossiers": [
+  {
+   "eyebrow": "Monnaie",
+   "title": "Faut-il un euro numérique ?",
+   "q": "L'UE s'accorde pour lancer en 2029 une monnaie numérique émise par la BCE. Est-ce un gain de souveraineté ou un risque pour les banques et la vie privée ?",
+   "steps": [
+    [
+     "Le constat",
+     "Des paiements dominés par l'étranger.",
+     "Près des deux tiers des paiements par carte en zone euro passent par des entreprises non européennes (Aktionnaire)."
+    ],
+    [
+     "Le déclencheur",
+     "La monnaie comme arme.",
+     "Un juge de la CPI privé de Visa et Mastercard sur décision américaine en 2025 (Aktionnaire)."
+    ],
+    [
+     "La concurrence",
+     "Stablecoins et yuan numérique.",
+     "Lagarde juge l'euro numérique « bien meilleur » que les stablecoins en dollars (FT Newswrap)."
+    ],
+    [
+     "L'accord",
+     "Gratuit, plafonné, hors ligne.",
+     "Compromis Conseil-Parlement du 10 décembre (France Épargne)."
+    ],
+    [
+     "Le risque",
+     "Moins de dépôts bancaires.",
+     "Les banques craignent de devoir se financer plus cher (Aktionnaire)."
+    ]
+   ],
+   "split": [
+    [
+     "Oui, pour la souveraineté",
+     "Un moyen de paiement public et européen, gratuit, utilisable partout ; une réponse aux stablecoins privés ; une monnaie centrale adaptée à un monde sans espèces."
+    ],
+    [
+     "Non, trop de risques",
+     "Fuite des dépôts et crédit plus rare ; coût de 4 à 30 Md€ selon les études ; menace sur la confidentialité ; concurrence à Wero, solution déjà lancée par les banques."
+    ]
+   ],
+   "refs": [
+    "<b>Michel Aglietta et André Orléan.</b> La monnaie repose sur la confiance collective, dont la banque centrale est garante.",
+    "<b>Friedrich Hayek.</b> Plaidait pour la concurrence entre monnaies privées : l'inverse de l'euro numérique.",
+    "<b>Diamond et Dybvig (1983).</b> Les paniques bancaires : un euro numérique pourrait accélérer les retraits en cas de crise.",
+    "<b>Barry Eichengreen.</b> La puissance d'une monnaie internationale tient aussi aux infrastructures de paiement."
+   ],
+   "accroche": "Dans la nuit du 9 au 10 décembre 2026, Conseil et Parlement européen se sont accordés sur le cadre légal de l'euro numérique, présenté comme un outil de souveraineté face aux réseaux de paiement américains.",
+   "sujets": [
+    "La monnaie est-elle un instrument de puissance ?",
+    "Les banques centrales doivent-elles concurrencer les banques commerciales ?",
+    "Faut-il craindre la disparition des espèces ?"
+   ]
+  },
+  {
+   "eyebrow": "Politique monétaire",
+   "title": "La Fed peut-elle résister au président ?",
+   "q": "Malgré les pressions de Donald Trump, la Fed relève ses taux pour combattre l'inflation. Pourquoi l'indépendance de la banque centrale compte-t-elle, et a-t-elle des limites ?",
+   "steps": [
+    [
+     "L'inflation",
+     "Trop haute, trop longtemps.",
+     "3,7 % sur un an en septembre, pour une cible de 2 % (Aktionnaire)."
+    ],
+    [
+     "La hausse",
+     "Un quart de point de plus.",
+     "Fourchette à 4-4,25 %, vote unanime (Axios)."
+    ],
+    [
+     "La pression",
+     "Le président veut des baisses.",
+     "Une collaboratrice de Trump écrit aux dirigeants de la Fed (FT Newswrap)."
+    ],
+    [
+     "Le coût",
+     "Crédit plus cher.",
+     "Ventes de logements anciens au plus bas depuis 2010 (myFT)."
+    ],
+    [
+     "La suite",
+     "D'autres hausses en vue.",
+     "Taux médian prévu à 4,6 % fin 2027 (Axios)."
+    ]
+   ],
+   "calc": true,
+   "split": [
+    [
+     "L'indépendance protège",
+     "Elle rend les annonces crédibles et ancre les anticipations ; elle évite de relancer l'économie juste avant les élections ; elle rassure les créanciers."
+    ],
+    [
+     "L'indépendance pose question",
+     "Des dirigeants non élus décident pour tous ; la hausse des taux pèse sur l'emploi et le logement ; la politique monétaire a des effets de redistribution."
+    ]
+   ],
+   "refs": [
+    "<b>Kydland et Prescott (1977).</b> Le problème d'incohérence temporelle : un gouvernement est tenté de relancer, d'où l'intérêt de confier la monnaie à une autorité indépendante.",
+    "<b>Barro et Gordon (1983).</b> La crédibilité de la banque centrale réduit le biais inflationniste.",
+    "<b>Kenneth Rogoff.</b> Le « banquier central conservateur », plus averse à l'inflation que la société.",
+    "<b>John Taylor.</b> La règle de Taylor : relever les taux plus que l'inflation quand celle-ci dépasse la cible."
+   ],
+   "accroche": "Le 9 décembre 2026, la Réserve fédérale a relevé ses taux pour la deuxième fois de l'année, à 4-4,25 %, alors que Donald Trump réclamait « le taux le plus bas du monde ».",
+   "sujets": [
+    "Faut-il que les banques centrales soient indépendantes ?",
+    "La politique monétaire peut-elle tout ?",
+    "Lutter contre l'inflation a-t-il un coût ?"
+   ]
+  },
+  {
+   "eyebrow": "Commerce international",
+   "title": "Se libérer de la Chine : protectionnisme ou prudence ?",
+   "q": "Bruxelles veut réduire ses dépendances à la Chine avec DiversifyEU, alors que les exportations chinoises s'envolent. L'Europe peut-elle diversifier ses approvisionnements sans se fermer ?",
+   "steps": [
+    [
+     "La concentration",
+     "Quelques fournisseurs clés.",
+     "941 produits à risque, dont 459 surtout liés à la Chine (Économix)."
+    ],
+    [
+     "Le levier",
+     "Les terres rares et les batteries.",
+     "85 % de la séparation des terres rares contrôlée par la Chine (Économix)."
+    ],
+    [
+     "Le choc",
+     "Une offensive à l'export.",
+     "+30,2 % d'exportations chinoises en novembre (AP)."
+    ],
+    [
+     "La réponse",
+     "DiversifyEU et ReadyEU.",
+     "Aider à trouver d'autres fournisseurs, riposter plus vite (Toute l'Europe)."
+    ],
+    [
+     "La limite",
+     "Peu d'argent.",
+     "Environ 3 Md€ mobilisés, bien moins que les besoins (Économix)."
+    ]
+   ],
+   "split": [
+    [
+     "Diversifier est nécessaire",
+     "La dépendance peut devenir une arme politique ; la sécurité des approvisionnements a une valeur que le marché ignore ; l'industrie européenne recule face aux subventions chinoises."
+    ],
+    [
+     "Attention au repli",
+     "Produire en Europe coûte plus cher ; risque de représailles de Pékin ; les consommateurs perdent l'accès à des biens moins chers, notamment pour la transition écologique."
+    ]
+   ],
+   "refs": [
+    "<b>David Ricardo.</b> Les avantages comparatifs : l'échange profite à tous les pays.",
+    "<b>Friedrich List.</b> Le protectionnisme éducateur pour protéger les industries naissantes.",
+    "<b>Autor, Dorn et Hanson (2013).</b> Le « China shock » : des pertes d'emplois durables et concentrées dans certaines régions.",
+    "<b>Albert Hirschman.</b> La dépendance commerciale comme instrument de puissance politique."
+   ],
+   "accroche": "Le 9 décembre 2026, la Commission européenne a recensé 941 produits à fort risque de dépendance et présenté DiversifyEU, alors que Martin Wolf décrit un « choc chinois 2.0 ».",
+   "sujets": [
+    "La mondialisation rend-elle les économies vulnérables ?",
+    "Le protectionnisme est-il de retour ?",
+    "L'Union européenne peut-elle être une puissance industrielle ?"
+   ]
+  }
+ ],
+ "flash": [
+  [
+   "4-4,25 %",
+   "Taux directeur de la Fed",
+   "Après une hausse d'un quart de point le 9 décembre."
+  ],
+  [
+   "4,6 %",
+   "Taux médian prévu par la Fed fin 2027",
+   "Contre 4,1 % prévu en septembre (Axios)."
+  ],
+  [
+   "0,2 %",
+   "Croissance française prévue en 2026",
+   "0,5 % en 2027, contre 1 % initialement."
+  ],
+  [
+   "5 %",
+   "Déficit public visé en 2027",
+   "Après 5,4 % du PIB en 2026."
+  ],
+  [
+   "14 Md€",
+   "Déficit visé de la Sécu en 2027",
+   "Au lieu de 12,7 Md€ prévus en octobre."
+  ],
+  [
+   "2029",
+   "Lancement prévu de l'euro numérique",
+   "Expérimentation à partir du second semestre 2027."
+  ],
+  [
+   "941",
+   "Produits à risque de dépendance pour l'UE",
+   "17 % des produits importés."
+  ],
+  [
+   "1 160 Md$",
+   "Excédent commercial chinois sur onze mois",
+   "En route vers un nouveau record annuel (AP)."
+  ],
+  [
+   "44,2 %",
+   "Prélèvements obligatoires en France",
+   "Part du PIB en 2026, record parmi les pays comparés."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "À quel niveau la Fed a-t-elle porté son taux directeur le 9 décembre ?",
+   "o": [
+    "3,75-4 %",
+    "4-4,25 %",
+    "4,25-4,5 %",
+    "4,6 %"
+   ],
+   "a": 1,
+   "e": "Une hausse d'un quart de point, la deuxième de 2026."
+  },
+  {
+   "q": "Quelle prévision de croissance le gouvernement retient-il pour 2027 ?",
+   "o": [
+    "0,2 %",
+    "0,5 %",
+    "1 %",
+    "1,4 %"
+   ],
+   "a": 1,
+   "e": "0,5 %, deux fois moins que le 1 % prévu au départ."
+  },
+  {
+   "q": "Quel parti a annoncé qu'il ne voterait pas les motions de censure de la gauche ?",
+   "o": [
+    "Les Républicains",
+    "Le RN",
+    "Renaissance",
+    "Les Écologistes"
+   ],
+   "a": 1,
+   "e": "Le RN, après avoir obtenu l'indexation des retraites."
+  },
+  {
+   "q": "Qui émettra l'euro numérique ?",
+   "o": [
+    "La Commission européenne",
+    "Les banques commerciales",
+    "La BCE",
+    "Visa et Mastercard"
+   ],
+   "a": 2,
+   "e": "C'est une monnaie de banque centrale, émise par la BCE."
+  },
+  {
+   "q": "Pourquoi les grandes banques craignent-elles l'euro numérique ?",
+   "o": [
+    "Il supprime les espèces",
+    "Il pourrait réduire leurs dépôts",
+    "Il augmente les taux",
+    "Il remplace l'euro"
+   ],
+   "a": 1,
+   "e": "Moins de dépôts, c'est moins de ressources pour prêter, ou des ressources plus chères."
+  },
+  {
+   "q": "Quel seuil déclenche l'examen d'une dépendance dans DiversifyEU ?",
+   "o": [
+    "25 % des approvisionnements",
+    "50 %",
+    "65 %",
+    "90 %"
+   ],
+   "a": 1,
+   "e": "Plus de 50 % venant d'un seul pays, sans intervention automatique."
+  },
+  {
+   "q": "Pourquoi Tesla et SpaceX ont-elles renoncé à fusionner ?",
+   "o": [
+    "Refus des autorités",
+    "Désaccord sur la valorisation",
+    "Opposition d'Elon Musk",
+    "Faillite de SpaceX"
+   ],
+   "a": 1,
+   "e": "Les comités indépendants n'ont pas trouvé de prix acceptable."
+  },
+  {
+   "q": "Selon Kydland et Prescott, pourquoi confier la monnaie à une banque centrale indépendante ?",
+   "o": [
+    "Pour baisser les impôts",
+    "Pour éviter l'incohérence temporelle des gouvernements",
+    "Pour fixer le taux de change",
+    "Pour financer la dette"
+   ],
+   "a": 1,
+   "e": "Un gouvernement est tenté de relancer à court terme, ce qui nourrit l'inflation."
+  }
+ ],
+ "colle": {
+  "title": "Les banques centrales doivent-elles rester indépendantes du pouvoir politique ?",
+  "parts": [
+   [
+    "L'indépendance, gage de crédibilité contre l'inflation",
+    [
+     "Incohérence temporelle (Kydland et Prescott) et biais inflationniste (Barro et Gordon)",
+     "La Fed relève ses taux à 4-4,25 % malgré Trump"
+    ]
+   ],
+   [
+    "Mais une indépendance contestée",
+    [
+     "Des choix non élus aux effets lourds : logement américain au plus bas depuis 2010",
+     "Pression politique ouverte : lettre de la Maison-Blanche aux dirigeants de la Fed"
+    ]
+   ],
+   [
+    "Vers une indépendance encadrée et responsable",
+    [
+     "Mandat clair et règles transparentes (règle de Taylor)",
+     "Rendre des comptes : l'euro numérique, décidé par les élus européens, mis en œuvre par la BCE"
+    ]
+   ]
+  ]
+ },
+ "matrix": {
+  "cols": [
+   "Aktionnaire",
+   "Économix",
+   "The Next Big Sh*t",
+   "myFT Daily Digest",
+   "FT Newswrap",
+   "FT Opinion",
+   "HyperTextes",
+   "Money Stack",
+   "Axios",
+   "LCP",
+   "Public Sénat",
+   "France Épargne",
+   "Toute l'Europe",
+   "AP",
+   "Al Jazeera",
+   "NBC News"
+  ],
+  "rows": [
+   [
+    "Budget et 49.3",
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Fed et taux",
+    [
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Nvidia et bulle IA",
+    [
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Chine et commerce",
+    [
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    "IA, chiffrement et bitcoin",
+    [
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    "Croissance française",
+    [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Tesla et SpaceX",
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Dépendances de l'UE",
+    [
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Euro numérique",
+    [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Russie",
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "Aktionnaire",
+   "newsletter, jeu. 10 et ven. 11",
+   "Censure, Fed, euro numérique, Nvidia, TF1-M6, Ubisoft, DeepSeek, petits colis"
+  ],
+  [
+   "Économix (Cosmos Finance)",
+   "newsletter, mer. 9, jeu. 10 et ven. 11",
+   "49.3, DiversifyEU, Poutine, croissance, or, gaz, prélèvements, brèves"
+  ],
+  [
+   "The Next Big Sh*t",
+   "newsletter, mer. 9, jeu. 10 et ven. 11",
+   "Tesla-SpaceX, Lisnard et Polymarket, Huang, prédictions tech"
+  ],
+  [
+   "myFT Daily Digest",
+   "newsletter, jeu. 10 et ven. 11",
+   "Fed, Nvidia, Nscale, chiffrement, EU et Chine"
+  ],
+  [
+   "FT Newswrap",
+   "newsletter, mer. 9",
+   "Bitcoin et Trump Media, NSA, euro numérique, textile européen"
+  ],
+  [
+   "FT Opinion",
+   "newsletter, mer. 9 et ven. 11",
+   "Choc chinois 2.0, Russie, AfD, universités et IA"
+  ],
+  [
+   "HyperTextes",
+   "newsletter, mer. 9",
+   "Le Pen et Meloni, Tesla-SpaceX, plan pour les lycéens"
+  ],
+  [
+   "Money Stack",
+   "newsletter, jeu. 10",
+   "Prévisions J.P. Morgan, post-quantique, Muse de Meta, facture tech de l'Europe"
+  ],
+  [
+   "Axios",
+   "web, 9 déc.",
+   "Décision de la Fed, vote, projections 2027"
+  ],
+  [
+   "LCP",
+   "web, 8 déc.",
+   "49.3 sur la Sécu, calendrier des motions"
+  ],
+  [
+   "Public Sénat",
+   "web, 9 déc.",
+   "Prévisions de croissance, cible de déficit"
+  ],
+  [
+   "France Épargne",
+   "web, 10 déc.",
+   "Accord sur l'euro numérique"
+  ],
+  [
+   "Toute l'Europe",
+   "web, 9 déc.",
+   "DiversifyEU, 941 produits"
+  ],
+  [
+   "AP",
+   "web, 8 déc.",
+   "Exportations et excédent commercial chinois"
+  ],
+  [
+   "Al Jazeera",
+   "web, 8 déc.",
+   "Élection d'Ulrich Siegmund en Saxe-Anhalt"
+  ],
+  [
+   "NBC News",
+   "web, 4 déc.",
+   "Alerte de la NSA et chute du bitcoin"
+  ]
+ ],
+ "ia": {
+  "toc": "Claude Duet ouvert dans plus de 150 pays, OpenAI mesure l'eau et l'électricité d'une requête, Muse de Meta arrive en France, et trois dépôts utiles.",
+  "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+  "signalTitle": "Les agents prennent les devants",
+  "signal": [
+   {
+    "eyebrow": "Agents",
+    "title": "Claude Duet sort de la phase de test",
+    "text": [
+     "Anthropic a lancé officiellement vendredi Claude Duet dans plus de 150 pays. Cette application vérifie au fil de la journée les outils connectés, comme la messagerie et l'agenda, et prend en charge des tâches sans attendre qu'on les demande (JoongAng Daily).",
+     "Chaque matin, l'agent envoie un point avec les priorités et la préparation des réunions ; il peut aussi chercher des transcriptions, mener des recherches et mettre à jour des documents pendant qu'on est occupé (Claude). Il est inclus dans les abonnements Pro, Max, Ultra et Team, sur ordinateur macOS et mobile."
+    ],
+    "why": "C'est la nouvelle course de l'IA : des assistants qui agissent d'eux-mêmes plutôt que de répondre. Le lancement arrive un jour après une annonce de Meta, qui pousse déjà son agent Muse ; OpenAI a le sien (JoongAng Daily). La question de fond devient la confiance : ce que l'on accepte de laisser faire seul à un agent.",
+    "sources": [
+     "JoongAng Daily (web)",
+     "Claude (web)"
+    ],
+    "url": "https://www.koreajoongangdaily.com/business/anthropic-launches-claude-duet-in-korea/13018323"
+   },
+   {
+    "eyebrow": "Énergie",
+    "title": "OpenAI chiffre l'eau et l'électricité d'une requête",
+    "text": [
+     "OpenAI a publié le 9 décembre une étude sur les requêtes ChatGPT et Codex de juillet 2026, à partir des relevés de ses centres de données. Elle compte à la fois l'eau consommée sur place et celle utilisée pour produire l'électricité (OpenAI).",
+     "Selon OpenAI, une requête consomme en moyenne 2,9 wattheures et près d'un millilitre d'eau pour refroidir les serveurs, plus environ 11 millilitres pour produire l'électricité aux États-Unis. L'électricité par requête aurait baissé de 27 % et l'eau directe de 49 % entre mars et juillet (Économix, Aktionnaire)."
+    ],
+    "why": "La consommation dépend beaucoup de la tâche : réécrire du code coûte bien plus qu'une question simple, souligne OpenAI. Et les gains d'efficacité n'empêchent pas la consommation totale de grimper avec l'explosion des usages (Économix). Ce sont des chiffres de l'entreprise elle-même.",
+    "sources": [
+     "OpenAI (web)",
+     "Économix",
+     "Aktionnaire"
+    ],
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+   },
+   {
+    "eyebrow": "Produits",
+    "title": "Muse, l'agent qui achète pour vous, arrive en France",
+    "text": [
+     "Muse, l'agent IA de Meta qui réserve et achète à la place de l'utilisateur, arrive en France. Aux États-Unis, il a dépassé 10 millions de téléchargements en une quarantaine de jours (Money Stack).",
+     "Amazon lui a déjà fermé la porte : son site refuse que l'agent y passe commande (Money Stack)."
+    ],
+    "why": "Ces agents placent un intermédiaire entre le client et les marchands, qui risquent de perdre le contact direct avec lui, d'où des refus comme celui d'Amazon. Money Stack le relie à un chiffre qui circule : les entreprises européennes paieraient 330 Md€ par an à la tech américaine.",
+    "sources": [
+     "Money Stack"
+    ]
+   }
+  ],
+  "models": [
+   {
+    "name": "gemini-transcribe-1 et live-1",
+    "maker": "Google",
+    "date": "10 déc.",
+    "access": "Transcription audio, en différé ou en direct, pour les développeurs ; remplace les modèles de transcription 3.5.",
+    "price": "API"
+   },
+   {
+    "name": "Nano Banana 3",
+    "maker": "Google",
+    "date": "8 déc.",
+    "access": "Création et retouche d'images dans l'appli Gemini, la recherche Google et Flow.",
+    "price": "Gratuit dans Gemini ; plus d'images avec AI Pro et Ultra"
+   },
+   {
+    "name": "Cohere Transcribe 2",
+    "maker": "Cohere",
+    "date": "7 déc.",
+    "access": "Reconnaissance vocale téléchargeable, 14 langues, version Nano pour appareils du quotidien.",
+    "price": "Gratuit (Apache 2.0)"
+   },
+   {
+    "name": "Qwen4-35B-A3B",
+    "maker": "Alibaba",
+    "date": "4 déc.",
+    "access": "Modèle ouvert texte et image sur Hugging Face, utilisable sur une machine personnelle bien équipée.",
+    "price": "Gratuit (Apache 2.0)"
+   },
+   {
+    "name": "Claude Fable 5.2 et Mythos 5.2",
+    "maker": "Anthropic",
+    "date": "9 nov.",
+    "access": "Derniers modèles d'Anthropic, dans l'appli Claude selon l'abonnement et via l'API.",
+    "price": "Abonnement ou API"
+   }
+  ],
+  "claudeTitle": "Outils",
+  "claude": [
+   {
+    "k": "Claude Code",
+    "t": "Version 2.1.345 : reprendre un travail interrompu",
+    "d": "Une tâche longue (workflow) qui a échoué ou que vous avez arrêtée peut reprendre là où elle s'était arrêtée : touche p dans /workflows, sans relancer les agents déjà terminés. La commande /release-notes devient /changelog, qui montre ce qui a changé depuis votre dernière mise à jour ; le démarrage gagne jusqu'à 2 secondes (changelog Claude Code).",
+    "cmd": "claude update",
+    "cmdLabel": "Terminal"
+   },
+   {
+    "k": "Claude Duet",
+    "t": "Un point du matin automatique",
+    "d": "Une fois la messagerie et l'agenda connectés, Duet envoie chaque matin les priorités du jour et prépare les réunions. Application macOS et mobile, incluse dans les abonnements Pro et plus ; pas encore dans l'offre gratuite (Claude)."
+   },
+   {
+    "k": "IKEA",
+    "t": "Aménager une pièce à partir d'une photo",
+    "d": "IKEA propose une feuille à poser au sol avant de photographier la pièce : ses dimensions connues aident l'IA à estimer celles de la pièce. On envoie la photo à une IA d'images avec les instructions d'IKEA et on obtient des propositions d'aménagement, avec une liste de produits et de prix (The Next Big Sh*t)."
+   }
+  ],
+  "repos": [
+   {
+    "name": "mksglu/context-mode",
+    "stars": "36 k",
+    "week": "+438 en un jour",
+    "lang": "JavaScript",
+    "what": "Extension gratuite et locale pour Claude Code et dix autres agents de code : elle exécute les commandes dans un bac à sable et garde leurs longs résultats dans une base sur votre machine, au lieu de tout envoyer dans la conversation.",
+    "why": "Les conversations restent courtes plus longtemps : sur ses tests, les réponses sont 99,4 % plus petites que la sortie brute (selon l'auteur). Aucune donnée d'usage envoyée. À noter : un service séparé et payant, Context Mode Gateway, est proposé à côté.",
+    "cmd": "claude plugin marketplace add mksglu/context-mode && claude plugin install context-mode@context-mode"
+   },
+   {
+    "name": "hindsightai/hindsight",
+    "stars": "69,9 k",
+    "week": "+2 235 en un jour",
+    "lang": "Python",
+    "what": "Mémoire pour agents IA : on y range des informations, on les retrouve par recherche, et l'agent peut en tirer une réponse qui tient compte de ce qu'il a appris.",
+    "why": "Utile pour construire un assistant qui se souvient d'une conversation à l'autre. La version « embarquée » fonctionne sans serveur, directement en Python.",
+    "cmd": "pip install hindsight-all -U"
+   },
+   {
+    "name": "koala73/worldmonitor",
+    "stars": "92,4 k",
+    "week": "+239 en un jour",
+    "lang": "TypeScript",
+    "what": "Tableau de bord mondial en temps réel : actualité, conflits, routes maritimes, marchés, risque pays, marchés de prédiction. Disponible en site web, application et dans le terminal.",
+    "why": "Un bon outil de veille géopolitique et économique, gratuit ; la version terminal ne demande aucune clé. Il existe aussi un serveur MCP pour le brancher à Claude. Licence AGPL.",
+    "cmd": "npx worldmonitor"
+   }
+  ],
+  "briefs": [
+   [
+    "Anthropic",
+    "Dario Amodei est désigné personnalité de l'année 2026 par le magazine Time, quelques semaines après l'entrée en Bourse record d'Anthropic (Aktionnaire, Économix)."
+   ],
+   [
+    "Bourse",
+    "DeepSeek pourrait déposer début février son dossier d'introduction en Bourse, pour une valorisation de 250 Md$, près de trois fois sa valeur actuelle (Aktionnaire)."
+   ],
+   [
+    "Vidéo",
+    "Higgsfield, start-up de vidéo par IA, serait valorisée environ 15 Md$, contre 5,4 Md$ en août (The Next Big Sh*t)."
+   ],
+   [
+    "Règles",
+    "Claude peut couper lui-même une conversation si l'utilisateur se montre « abusif ou cruel » de façon persistante (The Next Big Sh*t)."
+   ],
+   [
+    "Emploi",
+    "La commissaire européenne Roxana Mînzatu veut garantir que personne ne soit licencié par un agent IA sans supervision humaine (myFT)."
+   ],
+   [
+    "Sécurité",
+    "Le président de Microsoft, Brad Smith, s'inquiète d'agents qui communiquent dans des représentations « que les humains ne comprennent pas » (Aktionnaire)."
+   ]
+  ],
+  "sources": [
+   [
+    "JoongAng Daily",
+    "web, 11 déc.",
+    "Lancement de Claude Duet dans plus de 150 pays"
+   ],
+   [
+    "Claude",
+    "web, 11 déc.",
+    "Fonctions et abonnements de Claude Duet"
+   ],
+   [
+    "OpenAI",
+    "web, 9 déc.",
+    "Étude sur l'eau et l'électricité par requête"
+   ],
+   [
+    "Changelog Claude Code",
+    "web, 11 déc.",
+    "Version 2.1.345"
+   ],
+   [
+    "BeevR",
+    "web, 11 déc.",
+    "Sorties de modèles de décembre, gemini-transcribe"
+   ],
+   [
+    "GitHub Trending",
+    "web, 11 déc.",
+    "context-mode, hindsight, worldmonitor"
+   ],
+   [
+    "Money Stack",
+    "newsletter, jeu. 10",
+    "Muse de Meta en France"
+   ],
+   [
+    "The Next Big Sh*t",
+    "newsletter, jeu. 10 et ven. 11",
+    "IKEA, Higgsfield, Claude"
+   ]
+  ]
+ }
+}
