@@ -1,0 +1,1255 @@
+{
+ "date": "2026-12-12",
+ "label": "Samedi 12 décembre 2026",
+ "period": "11 au 12 décembre",
+ "sourcesCount": 4,
+ "countLabel": "4 newsletters + 7 sources web",
+ "hero": {
+  "img": "img/2026-12-12/eisenkot.jpg",
+  "alt": "Gadi Eisenkot, en costume sombre et kippa, embrasse le mur des Lamentations à Jérusalem",
+  "credit": "The Western Wall Heritage Foundation / AP, via FT Newswrap",
+  "eyebrow": "À la une",
+  "title": "Israël tourne la page Netanyahou",
+  "lede": "Gadi Eisenkot, ancien chef d'état-major, a remporté jeudi le vote de confiance à la Knesset, par 58 voix contre 50, et devient le 15e Premier ministre d'Israël. Son gouvernement est minoritaire : il dépendra du parti arabe Raam. Benjamin Netanyahou passe dans l'opposition. Le même jour, la Fed a de nouveau relevé ses taux, et l'inflation américaine reste bloquée à 3,7 %."
+ },
+ "brief": [
+  [
+   "Israël",
+   "Gadi Eisenkot devient Premier ministre après un vote de 58 voix contre 50 ; Netanyahou est renvoyé dans l'opposition (FT Newswrap, Ynet)."
+  ],
+  [
+   "États-Unis",
+   "L'inflation reste à 3,7 % en novembre, ce qui conforte les paris sur une nouvelle hausse des taux de la Fed en janvier (FT Newswrap, Al Jazeera)."
+  ],
+  [
+   "France",
+   "Les deux motions de censure de la gauche sont rejetées (125 et 172 voix, 288 nécessaires) ; Lecornu engage aussitôt un nouveau 49.3 (LCP)."
+  ],
+  [
+   "Tech",
+   "Pour rassurer Washington, Nvidia propose de louer ses puces au lieu de les vendre ; Nscale suspend le chantier de son centre de données pour Anthropic (FT Newswrap, myFT)."
+  ],
+  [
+   "Commerce",
+   "Trump annonce la prolongation de la trêve commerciale avec la Chine, qui expirait le 10 janvier (FT Newswrap, Al Jazeera)."
+  ]
+ ],
+ "figures": [
+  {
+   "v": "3,7 %",
+   "l": "inflation sur un an aux États-Unis en novembre, inchangée (FT Newswrap, Al Jazeera)",
+   "dir": "up"
+  },
+  {
+   "v": "58-50",
+   "l": "vote de confiance de la Knesset en faveur du gouvernement Eisenkot (Ynet)",
+   "dir": "up"
+  },
+  {
+   "v": "3 302",
+   "l": "milliardaires dans le monde selon UBS, soit 383 de plus en un an (HyperTextes, Al Jazeera)",
+   "dir": "up"
+  },
+  {
+   "v": "−0,2 %",
+   "l": "recul du PIB français au troisième trimestre 2026 (Insee)",
+   "dir": "down"
+  }
+ ],
+ "themes": [
+  {
+   "title": "Israël et Ukraine : la carte bouge",
+   "stories": [
+    {
+     "eyebrow": "Israël",
+     "title": "Eisenkot l'emporte d'un souffle",
+     "text": [
+      "Jeudi soir, la Knesset a approuvé le gouvernement de Gadi Eisenkot par 58 voix contre 50. Il devient le 15e Premier ministre du pays et prête serment avec les ministres du 38e gouvernement (Ynet, Times of Israel).",
+      "La majorité est fragile : la coalition de cinq partis n'atteint pas les 61 sièges sur 120. Huit des voix favorables viennent du parti arabe Raam, et trois membres du camp anti-Netanyahou, dont l'ancien Premier ministre Naftali Bennett, ont voté contre (Times of Israel)."
+     ],
+     "why": "Pour être investi, il suffisait d'avoir plus de voix pour que contre, pas la majorité absolue. Eisenkot promet de « réparer » Israël et une commission d'enquête sur le 7 octobre ; les responsables américains se disent optimistes (FT Newswrap). Mais chaque vote du quotidien dépendra de Raam.",
+     "rep": 2,
+     "sources": [
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "Ynet (web)",
+      "Times of Israel (web)"
+     ],
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+     "more": [
+      "<b>Gouvernement minoritaire.</b> Une situation rare en Israël, où les coalitions doivent d'ordinaire réunir 61 députés sur 120 (Times of Israel).",
+      "<b>Le parti Raam.</b> Parti arabe islamiste conservateur, déjà soutien du gouvernement Bennett-Lapid en 2021 : son rôle de pivot est un tournant de la vie politique israélienne."
+     ],
+     "prog": "Régimes politiques, coalitions et stabilité gouvernementale, conflits au Moyen-Orient"
+    },
+    {
+     "eyebrow": "Ukraine",
+     "title": "Une « trêve des fêtes » sans garantie",
+     "text": [
+      "Donald Trump affirme que Vladimir Poutine a accepté une « trêve des fêtes » en Ukraine, au moment même où le président russe affiche des ambitions militaires plus dures (FT Newswrap).",
+      "Selon le FT, l'Ukraine aurait besoin de jusqu'à 900 Md$ sur dix ans pour financer sa sécurité après un éventuel cessez-le-feu, si elle n'entre pas dans l'Otan (FT Newswrap)."
+     ],
+     "why": "Le paradoxe européen reste entier : depuis 2022, l'UE a versé 231,5 Md€ de soutien à Kiev, mais acheté 213 Md€ d'énergies fossiles russes entre janvier 2022 et décembre 2025. Ces achats ont toutefois fondu de près de 90 %, vers 17 Md€ en 2025, tandis que les livraisons vers la Hongrie et la Slovaquie augmentent (HyperTextes, d'après la Commission).",
+     "rep": 2,
+     "sources": [
+      "FT Newswrap",
+      "HyperTextes"
+     ],
+     "prog": "Énergie et dépendances, sanctions économiques, sécurité européenne"
+    }
+   ]
+  },
+  {
+   "title": "Taux : pas de rallye de Noël",
+   "stories": [
+    {
+     "img": "img/2026-12-12/wallstreet-noel.jpg",
+     "alt": "Un Père Noël gonflable sur le parquet de la Bourse de New York, à côté d'un courtier",
+     "credit": "via FT Opinion",
+     "eyebrow": "États-Unis",
+     "title": "L'inflation tient, la Fed serre encore",
+     "text": [
+      "L'inflation américaine est restée à 3,7 % sur un an en novembre. Sur un mois, les prix ont même baissé de 0,1 %, grâce à l'essence, mais l'inflation sous-jacente (hors énergie et alimentation) monte à 2,9 % (Al Jazeera, FT Newswrap).",
+      "Mercredi, la Fed avait relevé ses taux d'un quart de point, à 4-4,25 %, à l'unanimité. Ses dirigeants prévoient au moins deux autres hausses en 2027 ; Donald Trump l'accuse de vouloir « tuer » l'économie (Fortune)."
+     ],
+     "why": "Le FT résume l'humeur des marchés : malgré les craintes autour de l'IA, ce qui pèse vraiment sur la Bourse en cette fin d'année, c'est la Fed. Le « rallye de Noël », cette hausse habituelle des actions en décembre, se fait attendre (FT Opinion, myFT).",
+     "rep": 3,
+     "sources": [
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "FT Opinion",
+      "Al Jazeera (web)",
+      "Fortune (web)"
+     ],
+     "url": "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/",
+     "more": [
+      "<b>Kevin Warsh.</b> Le président de la Fed, nommé par Trump, a voté la hausse mais n'a pas publié sa propre prévision de taux (Fortune).",
+      "<b>Pas de chiffre d'octobre.</b> Faute de collecte des prix pendant le shutdown de l'automne 2025, il n'existe pas de taux annuel officiel pour octobre 2026 (Al Jazeera)."
+     ],
+     "prog": "Politique monétaire, règle de Taylor, indépendance des banques centrales"
+    },
+    {
+     "img": "img/2026-12-12/bourse-tokyo.jpg",
+     "alt": "Un passant devant un tableau d'affichage des cours de la Bourse de Tokyo",
+     "credit": "via myFT Daily Digest",
+     "eyebrow": "Change",
+     "title": "Le yen défie Scott Bessent",
+     "text": [
+      "Le yen a perdu l'essentiel de ce qu'il avait regagné depuis que le Trésor américain a cherché à le soutenir. Les investisseurs prennent au mot Scott Bessent, qui leur avait lancé : « pariez contre moi si vous voulez » (FT Newswrap).",
+      "En cause, des taux d'emprunt américains qui restent obstinément élevés : l'écart avec le Japon attire les capitaux vers le dollar (FT Newswrap)."
+     ],
+     "why": "C'est la logique du « carry trade » : on emprunte dans une monnaie à taux bas pour placer dans une monnaie à taux haut. Tant que la Fed monte, le yen a du mal à remonter, quoi qu'en dise Washington.",
+     "rep": 1,
+     "sources": [
+      "FT Newswrap"
+     ],
+     "prog": "Taux de change, parité des taux d'intérêt, coordination internationale"
+    },
+    {
+     "img": "img/2026-12-12/emergents.jpg",
+     "alt": "Illustration : un robot humanoïde devant un bâtiment de TSMC et des billets de banque",
+     "credit": "via FT Opinion",
+     "eyebrow": "Marchés",
+     "title": "Les émergents, c'est trois puces",
+     "text": [
+      "Selon une enquête du FT, trois valeurs de semi-conducteurs expliquent à elles seules toute la performance de l'indice de référence des marchés émergents cette année (FT Opinion, FT Newswrap).",
+      "Autrement dit, investir « dans les émergents » revient surtout aujourd'hui à parier sur l'IA en Asie."
+     ],
+     "why": "La diversification promise par ces indices est en partie une illusion : le risque est concentré sur un seul secteur, celui-là même dont on se demande s'il forme une bulle.",
+     "rep": 2,
+     "sources": [
+      "FT Opinion",
+      "FT Newswrap"
+     ],
+     "prog": "Marchés financiers, diversification du risque, mondialisation financière"
+    }
+   ]
+  },
+  {
+   "title": "IA : l'argent et la sécurité",
+   "stories": [
+    {
+     "eyebrow": "Nvidia",
+     "title": "Louer les puces plutôt que les vendre",
+     "text": [
+      "Jensen Huang propose un changement « important » de modèle : louer aux clients étrangers les puces que Nvidia leur vend aujourd'hui. L'entreprise garderait ainsi la trace de leur utilisation (FT Newswrap).",
+      "Le patron est sous pression : le Congrès cherche à savoir s'il a transmis des informations sensibles à Alice Huang, alors dirigeante du client Megaspeed, avec qui il a eu une liaison et qui est soupçonnée d'espionnage pour la Chine. Nvidia a reçu une citation à comparaître d'un grand jury (FT Newswrap)."
+     ],
+     "why": "« Un fournisseur de cloud ne peut pas revendre des systèmes qu'il ne possède pas », plaide Huang. Le patron d'Apollo, Marc Rowan, s'inquiète de la dépendance de la Silicon Valley à Nvidia, à la fois pour les puces et pour le financement.",
+     "rep": 3,
+     "sources": [
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "FT Opinion"
+     ],
+     "more": [
+      "<b>« Banque centrale » de l'IA.</b> L'expression du FT pour décrire le rôle de Nvidia, qui finance aussi une partie de ses clients.",
+      "<b>FT Opinion.</b> Robert Armstrong : Jensen Huang n'était pas « too big to fail », le marché de l'IA non plus."
+     ],
+     "prog": "Stratégies des firmes multinationales, sécurité économique, contrôle des exportations"
+    },
+    {
+     "eyebrow": "Infrastructures",
+     "title": "Nscale suspend un chantier de 45 Md$",
+     "text": [
+      "La start-up britannique Nscale ralentit puis arrête progressivement le chantier de son campus de Virginie-Occidentale, qui doit fournir de la puissance de calcul à Anthropic dans le cadre d'un contrat de 45 Md$ (FT Newswrap, The Next Web).",
+      "Il lui manquerait environ 30 Md$ de financement ; elle espère le boucler au premier trimestre 2027. Le contrat permet à Anthropic de se retirer en cas de retard (The Next Web)."
+     ],
+     "why": "Le boom de l'IA repose sur la dette. Au Texas, la majorité des centres de données en projet n'ont pas encore de client, selon le gestionnaire du réseau (myFT). Avec des taux qui montent, ces paris deviennent plus chers à financer.",
+     "rep": 2,
+     "sources": [
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "The Next Web (web)"
+     ],
+     "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends",
+     "prog": "Investissement et financement, cycles et bulles spéculatives"
+    },
+    {
+     "img": "img/2026-12-12/mammouth.jpg",
+     "alt": "Illustration : un homme minuscule face à un mammouth géant dans une plaine brumeuse",
+     "credit": "via FT Opinion",
+     "eyebrow": "Sécurité",
+     "title": "Une IA trop forte en chiffrement",
+     "text": [
+      "Le laboratoire chinois MiniMax restreint l'accès aux capacités de cryptanalyse de son modèle M4 et repousse la publication de ses poids. Elles sont réservées à des chercheurs qualifiés (myFT, SCMP).",
+      "En novembre, un modèle interne de MiniMax avait cassé plusieurs algorithmes soumis au NIST, l'agence américaine des normes, dont deux schémas post-quantiques (SCMP)."
+     ],
+     "why": "Google, OpenAI et Anthropic avaient déjà suspendu leurs recherches en cryptographie à la demande de la NSA. Le chiffrement protège les paiements, les messageries et les États. Dans le FT, Yuval Noah Harari se demande si l'on peut se fier aux tests de sécurité menés sur les agents IA (FT Opinion).",
+     "rep": 2,
+     "sources": [
+      "myFT Daily Digest",
+      "FT Opinion",
+      "SCMP (web)"
+     ],
+     "url": "https://scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+     "prog": "Biens publics, régulation de l'innovation, puissance technologique"
+    }
+   ]
+  },
+  {
+   "title": "France : sursis et stagflation",
+   "stories": [
+    {
+     "img": "img/2026-12-12/panot.jpg",
+     "alt": "La députée Mathilde Panot à la tribune de l'Assemblée nationale",
+     "credit": "LCP",
+     "eyebrow": "Parlement",
+     "title": "Censures rejetées, nouveau 49.3",
+     "text": [
+      "Vendredi, l'Assemblée a rejeté les deux motions de censure déposées après le 49.3 sur le budget de la Sécurité sociale : 125 voix pour celle des insoumis, écologistes et communistes, 172 pour celle des socialistes. Il en fallait 288 (LCP).",
+      "Sébastien Lecornu a aussitôt engagé un nouveau 49.3, sur la deuxième partie du texte (LCP)."
+     ],
+     "why": "Le RN n'a pas voté la censure, satisfait de l'abandon de la désindexation partielle des pensions. « Nous ne sauvons pas votre gouvernement, nous protégeons le pays d'une crise de la dette », a lancé Sébastien Chenu. Le Premier ministre maintient en revanche la baisse du plafond d'un avantage fiscal des retraités (LCP).",
+     "rep": 0,
+     "sources": [
+      "LCP (web)"
+     ],
+     "url": "https://lcp.fr/actualites/budget-de-la-securite-sociale-une-premiere-motion-de-censure-de-gauche-rejetee-par-l",
+     "prog": "Institutions de la Ve République, finances sociales"
+    },
+    {
+     "eyebrow": "Conjoncture",
+     "title": "La France en « stagflation » ?",
+     "text": [
+      "HyperTextes explique le mot qui revient partout : la stagflation, une activité qui recule pendant que les prix montent. Le PIB français a baissé de 0,2 % au troisième trimestre, après un deuxième trimestre stable (Insee, HyperTextes).",
+      "L'inflation reflue pourtant : 2,9 % sur un an en novembre, contre 3,4 % en octobre, grâce à la baisse de l'énergie. Mais les prix de l'énergie restent 19,2 % plus chers qu'un an plus tôt, à cause du conflit au Moyen-Orient (Insee)."
+     ],
+     "why": "Le dilemme rappelle les chocs pétroliers des années 1970 : baisser les taux soutiendrait l'activité, les monter freinerait les prix. HyperTextes juge que la BCE a choisi les prix. À noter : avec un seul trimestre de baisse, on ne parle pas encore de récession technique, qui en suppose deux.",
+     "rep": 1,
+     "sources": [
+      "HyperTextes",
+      "Insee (web)"
+     ],
+     "url": "https://insee.fr/fr/statistiques/9161375",
+     "more": [
+      "<b>Courbe de Phillips.</b> La stagflation des années 1970 a remis en cause l'arbitrage simple entre inflation et chômage (Friedman, Phelps)."
+     ],
+     "prog": "Inflation, chocs d'offre, politique monétaire de la BCE"
+    },
+    {
+     "eyebrow": "Présidentielle",
+     "title": "Un débat sur l'IA sans angle mort",
+     "text": [
+      "Le 4 décembre sur BFMTV, cinq candidats (Attal, Glucksmann, Le Pen, Philippe, Retailleau) ont débattu près de deux heures de l'IA, au sommet Adopt AI (HyperTextes).",
+      "Selon HalluWorld, cité par HyperTextes, chacun a surtout recyclé son programme : souveraineté, Europe, fiscalité. Désinformation, climat et effets sur l'apprentissage sont presque absents, devant un public de patrons de la tech."
+     ],
+     "why": "Sur l'école, la seule question posée a été de savoir comment y faire entrer l'IA : filière dédiée pour Marine Le Pen, « prof IA » pour Gabriel Attal, formation dès le lycée pour Édouard Philippe (HyperTextes).",
+     "rep": 1,
+     "sources": [
+      "HyperTextes"
+     ],
+     "prog": "Innovation et croissance, choix publics, démocratie"
+    }
+   ]
+  },
+  {
+   "title": "Commerce et inégalités",
+   "stories": [
+    {
+     "img": "img/2026-12-12/trump.jpg",
+     "alt": "Donald Trump répond à la presse devant la Maison-Blanche, entouré de micros",
+     "credit": "AFP, via Al Jazeera",
+     "eyebrow": "États-Unis-Chine",
+     "title": "La trêve commerciale prolongée",
+     "text": [
+      "Donald Trump a annoncé que les États-Unis et la Chine prolongeraient leur trêve commerciale, qui expire le 10 janvier, avant une rencontre avec Xi Jinping (FT Newswrap, Al Jazeera).",
+      "Elle porte sur les droits de douane, les minerais critiques et les puces d'IA. Aucune nouvelle échéance n'a été publiée (Al Jazeera)."
+     ],
+     "why": "Dans le FT, le représentant au Commerce Jamieson Greer défend les droits de douane « ciblés » de Trump. Au même moment, le Royaume-Uni s'apprête à relever ses droits sur les voitures électriques chinoises, et la Chine vise le dernier bastion naval européen : les paquebots de croisière (FT Newswrap, myFT).",
+     "rep": 2,
+     "sources": [
+      "FT Newswrap",
+      "myFT Daily Digest",
+      "Al Jazeera (web)"
+     ],
+     "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+     "prog": "Protectionnisme, guerre commerciale, dépendances stratégiques"
+    },
+    {
+     "eyebrow": "Fiscalité",
+     "title": "Le Brésil veut taxer les géants de la tech",
+     "text": [
+      "Le Brésil soutient une taxe sur les grandes entreprises du numérique ; plus d'une douzaine, dont Meta et Google, seraient concernées, ce qui ravive les tensions avec Washington (myFT).",
+      "La mesure, intégrée à un paquet budgétaire, doit rapporter 18 milliards de réais (3,17 Md$). Les États-Unis la jugent discriminatoire (Al Jazeera)."
+     ],
+     "why": "C'est le débat mondial sur la taxation des profits réalisés là où l'entreprise n'a pas son siège, que l'OCDE n'a pas encore tranché pour le numérique.",
+     "rep": 1,
+     "sources": [
+      "myFT Daily Digest",
+      "Al Jazeera (web)"
+     ],
+     "url": "https://aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies",
+     "prog": "Fiscalité internationale, firmes multinationales"
+    },
+    {
+     "eyebrow": "Richesse",
+     "title": "Un nouveau milliardaire par jour",
+     "text": [
+      "Selon UBS, le monde compte 3 302 milliardaires, 383 de plus qu'il y a un an. Leur fortune atteint le record de 19 700 Md$, contre 15 800 Md$ un an plus tôt (HyperTextes, Al Jazeera).",
+      "En bas de l'échelle, 811 millions de personnes vivent avec moins de 3 dollars par jour, une proportion presque inchangée depuis le Covid, selon la Banque mondiale (HyperTextes)."
+     ],
+     "why": "La hausse la plus rapide depuis cinq ans tient au boom de l'IA et des marchés. Les États-Unis rassemblent environ un tiers des milliardaires et 44 % de leur fortune (Al Jazeera).",
+     "rep": 1,
+     "sources": [
+      "HyperTextes",
+      "Al Jazeera (web)"
+     ],
+     "url": "https://www.aljazeera.com/news/2026/12/4/as-the-number-of-billionaires-rises-how-are-they-spending-their-wealth",
+     "prog": "Inégalités de patrimoine, Piketty, pauvreté"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  [
+   "Budget US",
+   "Le Sénat évite un shutdown en adoptant une loi de financement de court terme (myFT)."
+  ],
+  [
+   "Royaume-Uni",
+   "Croissance nulle en octobre après plusieurs mois de résistance ; le chancelier John Healey n'exclut pas des hausses d'impôts (FT Newswrap)."
+  ],
+  [
+   "Matières premières",
+   "Le prix du riz atteint son plus haut niveau depuis près de deux ans, sous l'effet d'une météo extrême et de coûts de production élevés (FT Newswrap)."
+  ],
+  [
+   "Luxe",
+   "Le boom du luxe en Chine est terminé : les marques occidentales revoient leur stratégie (FT Newswrap)."
+  ],
+  [
+   "Banques",
+   "Les régulateurs américains assouplissent des règles imposées aux banques de Wall Street après la crise de 2008 (FT Newswrap)."
+  ],
+  [
+   "Presse",
+   "Selon RSF, 35 journalistes ont été tués en 2026, le plus bas niveau en vingt ans ; la France compte 83 violences contre des journalistes en manifestation (HyperTextes)."
+  ],
+  [
+   "Japon",
+   "Le gouvernement Takaichi confie la promotion d'un budget de défense record de 50 Md€ à un youtubeur complotiste (HyperTextes)."
+  ]
+ ],
+ "good": "Des chercheurs de l'université d'Édimbourg montrent que les signes avant-coureurs des maladies cardiovasculaires peuvent apparaître des décennies avant un infarctus ou un AVC, ce qui permettrait d'agir plus tôt (FT Newswrap).",
+ "map": {
+  "start": "infl",
+  "nodes": [
+   {
+    "id": "infl",
+    "x": 100,
+    "y": 34,
+    "l": [
+     "Inflation US",
+     "bloquée à 3,7 %"
+    ],
+    "t": "Le point de départ",
+    "d": "Sous-jacente en hausse, à 2,9 % (Al Jazeera)."
+   },
+   {
+    "id": "trump",
+    "x": 300,
+    "y": 34,
+    "l": [
+     "Trump exige",
+     "une forte baisse"
+    ],
+    "t": "La pression politique",
+    "d": "Il accuse la Fed de vouloir « tuer » l'économie (Fortune)."
+   },
+   {
+    "id": "fed",
+    "x": 200,
+    "y": 122,
+    "l": [
+     "La Fed monte",
+     "à 4-4,25 %"
+    ],
+    "t": "La décision",
+    "d": "Unanime, avec d'autres hausses prévues en 2027 (Fortune)."
+   },
+   {
+    "id": "yen",
+    "x": 100,
+    "y": 210,
+    "l": [
+     "Le dollar attire,",
+     "le yen recule"
+    ],
+    "t": "Le change",
+    "d": "Les investisseurs parient contre Bessent (FT Newswrap)."
+   },
+   {
+    "id": "noel",
+    "x": 300,
+    "y": 210,
+    "l": [
+     "Pas de rallye",
+     "de Noël"
+    ],
+    "t": "Les marchés",
+    "d": "La Fed pèse plus que l'IA, selon le FT (FT Opinion)."
+   },
+   {
+    "id": "credit",
+    "x": 200,
+    "y": 298,
+    "l": [
+     "Financer l'IA",
+     "coûte plus cher"
+    ],
+    "t": "La contagion",
+    "d": "Nscale cherche 30 Md$ pour son chantier (The Next Web)."
+   },
+   {
+    "id": "nvidia",
+    "x": 100,
+    "y": 386,
+    "l": [
+     "Nvidia sous",
+     "enquête"
+    ],
+    "t": "Le choc de confiance",
+    "d": "Affaire Megaspeed, location des puces (FT Newswrap)."
+   },
+   {
+    "id": "bulle",
+    "x": 300,
+    "y": 386,
+    "l": [
+     "Doutes sur",
+     "la bulle IA"
+    ],
+    "t": "Le risque",
+    "d": "Au Texas, des centres de données sans clients (myFT)."
+   }
+  ],
+  "edges": [
+   [
+    "infl",
+    "fed"
+   ],
+   [
+    "trump",
+    "fed"
+   ],
+   [
+    "fed",
+    "yen"
+   ],
+   [
+    "fed",
+    "noel"
+   ],
+   [
+    "noel",
+    "credit"
+   ],
+   [
+    "credit",
+    "bulle"
+   ],
+   [
+    "nvidia",
+    "bulle"
+   ]
+  ]
+ },
+ "dossiers": [
+  {
+   "eyebrow": "Politique monétaire",
+   "title": "Monter les taux en pleine stagnation ?",
+   "q": "La Fed relève ses taux malgré Trump, la BCE privilégie la lutte contre l'inflation alors que la France recule. Faut-il sacrifier la croissance pour tenir les prix ?",
+   "steps": [
+    [
+     "Le choc",
+     "L'énergie fait flamber les prix.",
+     "En France, l'énergie coûte 19,2 % de plus qu'il y a un an (Insee)."
+    ],
+    [
+     "La persistance",
+     "L'inflation s'installe.",
+     "3,7 % aux États-Unis en novembre, sous-jacente en hausse à 2,9 % (Al Jazeera)."
+    ],
+    [
+     "La réponse",
+     "Les banques centrales serrent.",
+     "Fed à 4-4,25 %, au moins deux hausses de plus prévues en 2027 (Fortune)."
+    ],
+    [
+     "Le coût",
+     "Moins d'activité.",
+     "PIB français −0,2 % au troisième trimestre (Insee)."
+    ],
+    [
+     "La tension",
+     "Le pouvoir proteste.",
+     "Trump réclame une baisse « géante » des taux (Fortune)."
+    ]
+   ],
+   "calc": true,
+   "split": [
+    [
+     "Oui, la crédibilité d'abord",
+     "Une inflation qui s'installe dans les anticipations coûte plus cher à éliminer plus tard ; l'expérience Volcker (1979-1982) montre qu'une banque centrale crédible finit par casser la spirale prix-salaires."
+    ],
+    [
+     "Non, le remède aggrave le mal",
+     "Face à un choc d'offre (énergie), monter les taux ne fait pas baisser le prix du pétrole mais freine l'emploi et l'investissement ; le risque de récession et de crise financière (dette, IA) augmente."
+    ]
+   ],
+   "refs": [
+    "<b>Milton Friedman et Edmund Phelps.</b> Pas d'arbitrage durable entre inflation et chômage : la courbe de Phillips de long terme est verticale.",
+    "<b>Kydland et Prescott (1977).</b> L'incohérence temporelle justifie des banques centrales indépendantes et crédibles.",
+    "<b>John B. Taylor.</b> La règle de Taylor relie le taux directeur à l'écart d'inflation et à l'écart de production.",
+    "<b>Olivier Blanchard.</b> Face aux chocs d'offre, la politique monétaire doit distinguer effets de premier tour et effets de second tour."
+   ],
+   "accroche": "Le 9 décembre 2026, la Réserve fédérale a relevé ses taux pour la deuxième fois de l'année, à 4-4,25 %, alors que Donald Trump réclamait une baisse « géante » et que l'inflation américaine restait bloquée à 3,7 %.",
+   "sujets": [
+    "Faut-il craindre le retour de la stagflation ?",
+    "La lutte contre l'inflation doit-elle primer sur la croissance ?",
+    "Les banques centrales sont-elles impuissantes face aux chocs d'offre ?"
+   ]
+  },
+  {
+   "eyebrow": "Inégalités",
+   "title": "Les milliardaires, symptôme ou moteur ?",
+   "q": "Un nouveau milliardaire par jour, 19 700 Md$ de fortune cumulée, et 811 millions de personnes sous les 3 dollars par jour. La concentration de la richesse est-elle le prix de l'innovation ?",
+   "steps": [
+    [
+     "Le constat",
+     "Un record historique.",
+     "3 302 milliardaires selon UBS, 383 de plus en un an (HyperTextes)."
+    ],
+    [
+     "Le moteur",
+     "L'IA et la Bourse.",
+     "La plus forte hausse en cinq ans, portée par le boom de l'IA (Al Jazeera)."
+    ],
+    [
+     "La concentration",
+     "Les États-Unis dominent.",
+     "Un tiers des milliardaires, 44 % de leur fortune (Al Jazeera)."
+    ],
+    [
+     "Le contraste",
+     "La pauvreté stagne.",
+     "811 millions de personnes sous 3 dollars par jour (HyperTextes, d'après la Banque mondiale)."
+    ],
+    [
+     "La riposte fiscale",
+     "Taxer les géants.",
+     "Le Brésil veut une taxe sur les Big Tech, contestée par Washington (myFT)."
+    ]
+   ],
+   "split": [
+    [
+     "Moteur de l'innovation",
+     "Plus des deux tiers des milliardaires sont des « self-made » ; la perspective de gains élevés finance le risque et l'innovation (Schumpeter) ; la croissance mondiale a réduit la pauvreté sur le long terme."
+    ],
+    [
+     "Danger pour la démocratie",
+     "Le rendement du capital dépasse la croissance (Piketty) ; la richesse se transforme en pouvoir politique et médiatique ; les rentes de monopole numériques captent la valeur sans la partager."
+    ]
+   ],
+   "refs": [
+    "<b>Thomas Piketty.</b> Quand r > g, le patrimoine se concentre et l'héritage reprend le dessus.",
+    "<b>Joseph Schumpeter.</b> L'entrepreneur innovateur et les profits temporaires de monopole, moteurs de la destruction créatrice.",
+    "<b>Simon Kuznets.</b> La courbe en U inversé : les inégalités montent puis baissent avec le développement, une thèse aujourd'hui discutée.",
+    "<b>Gabriel Zucman.</b> Plaide pour un impôt minimal mondial sur les très grandes fortunes."
+   ],
+   "accroche": "Selon le rapport annuel d'UBS publié en décembre 2026, le monde compte désormais 3 302 milliardaires, détenant une fortune record de 19 700 milliards de dollars.",
+   "sujets": [
+    "Les inégalités de patrimoine sont-elles un frein à la croissance ?",
+    "Faut-il taxer davantage les très grandes fortunes ?",
+    "L'innovation est-elle source d'inégalités ?"
+   ]
+  }
+ ],
+ "flash": [
+  [
+   "3,7 %",
+   "Inflation américaine en novembre",
+   "Sur un an ; −0,1 % sur un mois grâce à l'essence."
+  ],
+  [
+   "2,9 %",
+   "Inflation sous-jacente américaine",
+   "Hors énergie et alimentation, contre 2,6 % en septembre."
+  ],
+  [
+   "58-50",
+   "Vote de confiance du gouvernement Eisenkot",
+   "Une majorité relative, sans les 61 sièges."
+  ],
+  [
+   "288",
+   "Voix nécessaires pour censurer le gouvernement",
+   "La motion PS n'en a obtenu que 172."
+  ],
+  [
+   "−0,2 %",
+   "PIB français au troisième trimestre 2026",
+   "Après un deuxième trimestre stable (Insee)."
+  ],
+  [
+   "2,9 %",
+   "Inflation française en novembre",
+   "Contre 3,4 % en octobre (Insee)."
+  ],
+  [
+   "19 700 Md$",
+   "Fortune cumulée des milliardaires",
+   "Contre 15 800 Md$ un an plus tôt (UBS)."
+  ],
+  [
+   "45 Md$",
+   "Contrat entre Nscale et Anthropic",
+   "Chantier suspendu faute de financement."
+  ],
+  [
+   "900 Md$",
+   "Besoin de sécurité de l'Ukraine sur dix ans",
+   "Sans adhésion à l'Otan, selon le FT."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Par combien de voix la Knesset a-t-elle approuvé le gouvernement Eisenkot ?",
+   "o": [
+    "61 contre 59",
+    "58 contre 50",
+    "64 contre 56",
+    "70 contre 40"
+   ],
+   "a": 1,
+   "e": "58 contre 50 : une majorité relative suffisait."
+  },
+  {
+   "q": "Quel parti apporte un soutien décisif au gouvernement Eisenkot ?",
+   "o": [
+    "Le Likoud",
+    "Raam",
+    "Shas",
+    "Yesh Atid"
+   ],
+   "a": 1,
+   "e": "Le parti arabe Raam a apporté huit voix."
+  },
+  {
+   "q": "Quel était le taux d'inflation américain sur un an en novembre ?",
+   "o": [
+    "2,7 %",
+    "2,9 %",
+    "3,7 %",
+    "4,25 %"
+   ],
+   "a": 2,
+   "e": "3,7 %, inchangé ; 2,9 % est l'inflation sous-jacente."
+  },
+  {
+   "q": "Combien de voix fallait-il pour adopter une motion de censure vendredi ?",
+   "o": [
+    "172",
+    "250",
+    "288",
+    "289"
+   ],
+   "a": 2,
+   "e": "288, la majorité absolue des sièges pourvus."
+  },
+  {
+   "q": "Que propose Jensen Huang pour éviter la revente de puces vers la Chine ?",
+   "o": [
+    "Arrêter d'exporter",
+    "Louer les puces au lieu de les vendre",
+    "Produire en Chine",
+    "Fusionner avec Megaspeed"
+   ],
+   "a": 1,
+   "e": "Nvidia resterait propriétaire et suivrait l'usage de ses puces."
+  },
+  {
+   "q": "Qu'est-ce que la stagflation ?",
+   "o": [
+    "Une baisse des prix et de l'activité",
+    "Une hausse de l'activité et des prix",
+    "Une activité qui stagne avec des prix qui montent",
+    "Une hausse du chômage sans inflation"
+   ],
+   "a": 2,
+   "e": "Contraction de « stagnation » et « inflation »."
+  },
+  {
+   "q": "Combien de milliardaires compte le monde selon UBS ?",
+   "o": [
+    "2 781",
+    "3 000",
+    "3 302",
+    "4 120"
+   ],
+   "a": 2,
+   "e": "3 302, soit 383 de plus en un an."
+  },
+  {
+   "q": "Pourquoi MiniMax restreint-il son modèle M4 ?",
+   "o": [
+    "Il coûte trop cher",
+    "Il est trop fort pour casser des chiffrements",
+    "Pékin l'a interdit",
+    "Il produit de fausses images"
+   ],
+   "a": 1,
+   "e": "Ses capacités de cryptanalyse sont réservées à des chercheurs qualifiés."
+  }
+ ],
+ "colle": {
+  "title": "Les banques centrales peuvent-elles lutter contre l'inflation sans provoquer de récession ?",
+  "parts": [
+   [
+    "Monter les taux reste l'arme la plus efficace contre l'inflation",
+    [
+     "Canal du crédit et des anticipations (Friedman, Kydland et Prescott)",
+     "La Fed à 4-4,25 % face à une inflation de 3,7 %"
+    ]
+   ],
+   [
+    "Mais face à un choc d'offre, le coût en activité est élevé",
+    [
+     "Énergie +19,2 % en France, PIB −0,2 % au troisième trimestre",
+     "Bulle de l'IA et dette : le risque financier (Nscale, Nvidia)"
+    ]
+   ],
+   [
+    "Un atterrissage en douceur suppose crédibilité et coordination",
+    [
+     "Indépendance et communication claire face aux pressions (Trump)",
+     "Partage des rôles avec la politique budgétaire et ciblage des aides"
+    ]
+   ]
+  ]
+ },
+ "matrix": {
+  "cols": [
+   "FT Newswrap",
+   "myFT Daily Digest",
+   "FT Opinion",
+   "HyperTextes",
+   "LCP",
+   "Ynet",
+   "Times of Israel",
+   "Fortune",
+   "Al Jazeera",
+   "Insee",
+   "The Next Web",
+   "SCMP"
+  ],
+  "rows": [
+   [
+    "Fed et inflation US",
+    [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Nvidia et bulle IA",
+    [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    "Israël : Eisenkot",
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Commerce US-Chine",
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "IA et chiffrement",
+    [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    "Ukraine et Russie",
+    [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Marchés émergents",
+    [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Milliardaires",
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "France : stagflation",
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    "Censure et 49.3",
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "FT Newswrap",
+   "newsletter, ven. 11",
+   "Nvidia, Eisenkot, Ukraine, inflation US, yen, Nscale, commerce, riz"
+  ],
+  [
+   "myFT Daily Digest",
+   "newsletter, sam. 12",
+   "Shutdown évité, rallye de Noël, Brésil, MiniMax, data centers au Texas"
+  ],
+  [
+   "FT Opinion",
+   "newsletter, sam. 12",
+   "Harari et la sécurité de l'IA, marchés émergents, Fed, Armstrong sur Nvidia"
+  ],
+  [
+   "HyperTextes",
+   "newsletter, ven. 11",
+   "UE et Russie, milliardaires, RSF, stagflation, débat IA, Japon"
+  ],
+  [
+   "LCP",
+   "web, 11 déc.",
+   "Rejet des motions de censure, nouveau 49.3"
+  ],
+  [
+   "Ynet",
+   "web, 10 déc.",
+   "Vote 58-50, Eisenkot 15e Premier ministre"
+  ],
+  [
+   "Times of Israel",
+   "web, 11 déc.",
+   "Prestation de serment, rôle de Raam, gouvernement minoritaire"
+  ],
+  [
+   "Fortune",
+   "web, 9 déc.",
+   "Hausse unanime de la Fed, projections 2027, réaction de Trump"
+  ],
+  [
+   "Al Jazeera",
+   "web, 4, 8 et 10 déc.",
+   "Inflation de novembre, trêve US-Chine, taxe brésilienne, rapport UBS"
+  ],
+  [
+   "Insee",
+   "web, 27 nov.",
+   "Inflation de novembre, énergie, PIB du troisième trimestre"
+  ],
+  [
+   "The Next Web",
+   "web, 10 déc.",
+   "Pause du chantier Nscale, besoin de financement"
+  ],
+  [
+   "SCMP",
+   "web, 10 déc.",
+   "Restrictions de MiniMax sur M4, attaques de chiffrements"
+  ]
+ ],
+ "ia": {
+  "toc": "MiniMax bride son modèle trop doué en chiffrement, Nscale gèle un chantier pour Anthropic, Meta lance Muse Charm, et trois dépôts utiles.",
+  "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+  "signalTitle": "Quand l'IA devient trop puissante, ou trop chère",
+  "signal": [
+   {
+    "eyebrow": "Sécurité",
+    "title": "MiniMax met sous clé les talents de M4 en cryptanalyse",
+    "text": [
+     "Le laboratoire chinois MiniMax limite l'accès aux capacités de cryptanalyse de son modèle M4 à des chercheurs et institutions qualifiés, et repousse la publication de ses poids. Son nouveau responsable de la sécurité, Atum Li, explique qu'au-delà d'un certain seuil, ces capacités doivent être restreintes (SCMP).",
+     "En cause, une étude publiée par MiniMax le 20 novembre : son modèle interne aurait trouvé des collisions dans deux fonctions de hachage soumises au NIST et retrouvé les clés secrètes de deux schémas post-quantiques, LOCKER et ROLLO-I (Forklog)."
+    ],
+    "why": "C'est un tournant pour l'open source chinois, jusqu'ici très ouvert. Google, OpenAI et Anthropic avaient déjà suspendu leurs recherches en cryptographie assistée par IA à la demande de la NSA, et DeepSeek envisagerait la même prudence. MiniMax dit toujours vouloir publier les poids une fois ses évaluations terminées.",
+    "sources": [
+     "SCMP (web)",
+     "Forklog (web)",
+     "myFT Daily Digest"
+    ],
+    "url": "https://scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+   },
+   {
+    "eyebrow": "Industrie",
+    "title": "Le chantier de Nscale pour Anthropic à l'arrêt",
+    "text": [
+     "Nscale a entamé le 9 décembre un arrêt progressif des travaux de son campus Monarch, en Virginie-Occidentale. Ce site est au cœur d'un contrat de 45 Md$ signé en août avec Anthropic (The Next Web).",
+     "La start-up britannique doit encore trouver environ 30 Md$ pour les bâtiments et les processeurs graphiques. Elle vise le premier trimestre 2027, discute avec Nvidia d'une garantie de crédit, et a déjà repoussé son introduction en Bourse (The Next Web, ITV)."
+    ],
+    "why": "Le contrat permet à Anthropic de se retirer si les délais ne sont pas tenus. Rien n'indique pour l'instant que les plans d'Anthropic soient perturbés, mais l'épisode montre la fragilité des « neoclouds », ces loueurs de puissance de calcul financés par la dette, au moment où les taux montent.",
+    "sources": [
+     "The Next Web (web)",
+     "ITV (web)",
+     "FT Newswrap"
+    ],
+    "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
+   },
+   {
+    "eyebrow": "Objets",
+    "title": "Muse Charm, l'agent de Meta dans la poche",
+    "text": [
+     "Meta vend depuis le début du mois aux États-Unis Muse Charm, un petit boîtier à écran de 2 pouces dédié à son agent Muse. Il coûte 299 $ avec un an de 5G chez Verizon, se pilote à la voix ou en pointant sa caméra vers un objet (Wolph, Meta).",
+     "L'agent peut prendre un rendez-vous, remplir un panier ou surveiller le prix d'un billet. L'appareil ne passe ni appels ni SMS, et le prix de l'abonnement après la première année n'est pas connu (GadgetReview)."
+    ],
+    "why": "Les tests relèvent des réponses plus lentes quand le réseau est faible (Bloomberg, cité par GadgetReview). Meta affirme que les ventes du premier jour ont dépassé ses prévisions, sans chiffre. Une question demeure : quel intérêt quand le même agent tourne déjà sur le téléphone ?",
+    "sources": [
+     "Wolph",
+     "Meta (web)",
+     "GadgetReview (web)"
+    ],
+    "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+   }
+  ],
+  "models": [
+   {
+    "name": "Midjourney V9",
+    "maker": "Midjourney",
+    "date": "9 déc.",
+    "access": "Nouveau modèle par défaut : aperçu de l'image pendant qu'on tape, prompts quatre fois plus longs, mode « Thinking », agrandissement en 4K.",
+    "price": "Abonnement Midjourney"
+   },
+   {
+    "name": "FLUX 3.1 Video",
+    "maker": "Black Forest Labs",
+    "date": "11 déc.",
+    "access": "Vidéos avec son jusqu'à 20 secondes à partir d'images, de clips et d'enregistrements de référence ; versions Quality et Fast.",
+    "price": "Payant (API et plateformes)"
+   },
+   {
+    "name": "QVAC TranscribePsy2",
+    "maker": "Tether",
+    "date": "11 déc.",
+    "access": "Transcription vocale hors ligne sur téléphone et ordinateur : 25 langues européennes pour 411 Mo, version 8 langues dès 180 Mo.",
+    "price": "Téléchargeable"
+   },
+   {
+    "name": "Gemini Transcribe 1 et Live 1",
+    "maker": "Google",
+    "date": "10 déc.",
+    "access": "Transcription d'enregistrements jusqu'à huit heures ou en direct, jusqu'à 1 000 termes personnalisés.",
+    "price": "API"
+   },
+   {
+    "name": "Nano Banana 3",
+    "maker": "Google",
+    "date": "8 déc.",
+    "access": "Images séparables en calques modifiables, export SVG à texte éditable via l'API ; dans l'appli Gemini, Docs et Slides.",
+    "price": "Gratuit dans Gemini ; API payante"
+   },
+   {
+    "name": "MiniMax M4",
+    "maker": "MiniMax",
+    "date": "Décembre",
+    "access": "Capacités de cryptanalyse réservées aux chercheurs qualifiés ; publication des poids repoussée.",
+    "price": "Accès sur demande"
+   }
+  ],
+  "claudeTitle": "Outils",
+  "claude": [
+   {
+    "k": "Claude Code",
+    "t": "Version 2.1.346 : moins de bugs dans les longues sessions",
+    "d": "Corrige les conversations longues qui échouaient avec « Prompt is too long » après une modification d'un gros CLAUDE.md, les résumés coupés, et Claude qui annulait parfois vos propres modifications d'un fichier. Sur macOS, les commandes en bac à sable peuvent désormais cloner un dépôt Git dans le projet si l'option sandbox.allowNewRepositories est activée (changelog Claude Code).",
+    "cmd": "claude update",
+    "cmdLabel": "Terminal"
+   },
+   {
+    "k": "Claude",
+    "t": "QuickBooks se branche sur Claude",
+    "d": "Intuit a lancé le 8 décembre ses extensions QuickBooks et Accountant Suite : classer les transactions, rapprocher un relevé, créer et relancer des factures en conversation, chaque modification devant être validée. Disponible sur tous les forfaits, même gratuit, mais aux États-Unis seulement. Selon Intuit, plus de 85 000 entreprises l'ont utilisé en bêta (Claude, Wolph)."
+   },
+   {
+    "k": "Gemini",
+    "t": "Des « plugins » thématiques",
+    "d": "Google regroupe applis connectées et compétences en plugins : productivité (réunions, mails, actions à faire), voyage et réservation, entreprise. On les appelle avec @ dans la conversation ; réservé aux plus de 18 ans pour les comptes personnels (The Neuron)."
+   },
+   {
+    "k": "Adobe",
+    "t": "Photoshop dans Claude et Copilot",
+    "d": "Adobe rend des outils de Photoshop utilisables directement depuis Claude et Copilot, pour retoucher sans quitter l'assistant (The Neuron)."
+   }
+  ],
+  "repos": [
+   {
+    "name": "cloudflare/security-audit-skill",
+    "stars": "85,6 k",
+    "week": "+462 en un jour",
+    "lang": "JavaScript",
+    "what": "Une compétence (skill) pour Claude Code, Codex ou OpenCode qui transforme l'agent en auditeur de sécurité : audit complet d'un projet, revue de chaque modification, rapport avec chemin d'attaque, impact et correctif.",
+    "why": "C'est le point de départ du système de recherche de failles de Cloudflare. Chaque défaut est revérifié par un second agent. Comptez 20 à 40 minutes pour un petit projet ; pour un projet moyen, 1 à 2,5 heures et 17 à 51 $ de modèle (selon le README). Les résultats sont des pistes à confirmer.",
+    "cmd": "git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill"
+   },
+   {
+    "name": "MervinPraison/PraisonAI",
+    "stars": "10,1 k",
+    "week": "+24 en un jour",
+    "lang": "Python",
+    "what": "Cadre open source pour créer des agents IA privés, qui peuvent tourner entièrement hors ligne avec un modèle local (via Ollama), avec mémoire, flux de travail et bots Telegram ou Discord.",
+    "why": "Utile pour automatiser des tâches sans envoyer ses données à un service externe : un agent local répond sans clé d'API. Des modules séparés existent pour le terminal, les bots et MCP.",
+    "cmd": "pip install praisonaiagents"
+   },
+   {
+    "name": "langbot-app/LangBot",
+    "stars": "23,4 k",
+    "week": "+1 556 en un jour",
+    "lang": "Python",
+    "what": "Plateforme pour installer des agents IA dans ses messageries (Discord, Slack, Telegram, LINE, Matrix…), avec flux de travail, base de connaissances et extensions.",
+    "why": "Permet de construire un vrai bot utile pour un groupe ou une association, branché sur ChatGPT, Claude ou un modèle local, et hébergé chez soi. Interface web sur le port 5300 après installation.",
+    "cmd": "git clone https://github.com/langbot-app/LangBot && cd LangBot/docker && docker compose --profile all up -d"
+   }
+  ],
+  "briefs": [
+   [
+    "Recherche",
+    "Exa, moteur de recherche conçu pour les agents IA, lève 500 M$ pour une valorisation de 7 Md$ (The Neuron)."
+   ],
+   [
+    "Vérification",
+    "Google étend SynthID Detector aux certificats d'origine C2PA ; une absence de marque ne prouve pas qu'un fichier est humain (The Neuron)."
+   ],
+   [
+    "Entreprise",
+    "Claude lance une page Explore pour retrouver et adapter les outils partagés par ses collègues, en bêta sur les forfaits Team et Enterprise (The Neuron)."
+   ],
+   [
+    "Gemini",
+    "Les abonnés Ultra peuvent utiliser Gemini dans des agents de code tiers comme OpenCode, en test jusqu'au 9 janvier 2027 (The Neuron)."
+   ],
+   [
+    "Lunettes",
+    "Xiaomi lance en Chine ses AI Glasses Pro à 2 799 yuans, avec suivi du regard et paiement par l'iris (The Neuron)."
+   ],
+   [
+    "Bourse",
+    "Les valeurs de cybersécurité s'envolent, les investisseurs craignant que l'IA ne décuple les cyberattaques (myFT)."
+   ]
+  ],
+  "sources": [
+   [
+    "SCMP",
+    "web, 10 déc.",
+    "Restrictions de MiniMax sur M4"
+   ],
+   [
+    "Forklog",
+    "web, 10 déc.",
+    "Détails de l'étude de MiniMax sur les chiffrements du NIST"
+   ],
+   [
+    "The Next Web",
+    "web, 10 déc.",
+    "Pause du campus Monarch de Nscale"
+   ],
+   [
+    "ITV",
+    "web, 10 déc.",
+    "Financement de Nscale"
+   ],
+   [
+    "Meta",
+    "web, déc.",
+    "Annonce de Muse Charm"
+   ],
+   [
+    "GadgetReview",
+    "web, déc.",
+    "Limites de Muse Charm"
+   ],
+   [
+    "Claude",
+    "web, 8 déc.",
+    "QuickBooks dans Claude"
+   ],
+   [
+    "Changelog Claude Code",
+    "web, 12 déc.",
+    "Version 2.1.346"
+   ],
+   [
+    "The Neuron",
+    "web, 10 et 11 déc.",
+    "Midjourney V9, FLUX 3.1 Video, plugins Gemini, Exa, Explore"
+   ],
+   [
+    "GitHub Trending",
+    "web, 12 déc.",
+    "security-audit-skill, PraisonAI, LangBot"
+   ],
+   [
+    "Wolph",
+    "newsletter, ven. 11",
+    "Muse Charm, Nano Banana 3, QuickBooks"
+   ]
+  ]
+ }
+}
