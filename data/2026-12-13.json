@@ -18,20 +18,20 @@
    "JD Vance déclare la fin du « globalisme » devant la Business Roundtable et avertit les patrons : délocaliser est devenu un handicap (myFT, CNN)."
   ],
   [
-   "Commerce",
-   "Le Canada et l'Inde concluent leur accord de libre-échange : droits supprimés ou réduits sur 95 % des échanges, objectif 70 Md$ canadiens en 2030 (myFT, BBC)."
-  ],
-  [
    "France",
    "Lundi, l'Assemblée examine quatre nouvelles motions de censure contre Lecornu ; le RN ne devrait pas les voter après avoir obtenu l'indexation des retraites (Les Echos, LCP)."
+  ],
+  [
+   "IA",
+   "Jaan Tallinn, premier grand investisseur d'Anthropic, accuse les laboratoires de privilégier le profit à la sécurité et réclame un moratoire (myFT, BBC)."
   ],
   [
    "Nucléaire",
    "EDF engage les six premiers EPR2, pour 72,8 Md€ de 2020 hors financement ; premier béton à Penly en mars 2029 (Les Echos, AFP)."
   ],
   [
-   "IA",
-   "Jaan Tallinn, premier grand investisseur d'Anthropic, accuse les laboratoires de privilégier le profit à la sécurité et réclame un moratoire (myFT, BBC)."
+   "Europe",
+   "Bruxelles adopte la plus grande refonte de son contrôle des fusions en vingt ans, pour favoriser des champions européens dès le 1er janvier 2027 (Les Echos, Euronews)."
   ]
  ],
  "figures": [
@@ -104,27 +104,11 @@
       "<b>Le détournement de commerce.</b> Quand un grand marché se ferme, les exportateurs réorientent leurs flux vers des partenaires tiers, souvent par des accords bilatéraux."
      ],
      "prog": "Accords commerciaux régionaux et bilatéraux, régionalisation des échanges"
-    },
-    {
-     "eyebrow": "Europe",
-     "title": "Bruxelles assouplit le contrôle des fusions",
-     "text": [
-      "La Commission européenne a adopté le 7 décembre de nouvelles lignes directrices sur les fusions, la plus grande refonte en vingt ans. Elles s'appliqueront dès le 1er janvier 2027 (Euronews).",
-      "Le but : laisser émerger des champions européens capables de rivaliser avec les géants américains et chinois. Les gains d'efficacité et le contexte géopolitique pèseront davantage dans l'examen des rapprochements (Euronews, Les Echos)."
-     ],
-     "why": "C'est une réponse directe aux rapports Letta et Draghi de 2024, et aux demandes de Paris et Berlin après le veto de 2019 contre la fusion Siemens-Alstom. Les télécoms devraient être le premier secteur concerné (Euronews). Le risque : moins de concurrence, donc des prix plus élevés pour les consommateurs.",
-     "rep": 1,
-     "sources": [
-      "Les Echos",
-      "Euronews (web)"
-     ],
-     "url": "https://www.euronews.com/2026/12/07/eu-loosens-merger-rules-to-help-companies-become-global-champions",
-     "prog": "Politique de la concurrence, politique industrielle européenne"
     }
    ]
   },
   {
-   "title": "France : budget, atome et mémoire",
+   "title": "France : budget et mémoire",
    "stories": [
     {
      "eyebrow": "Budget",
@@ -146,30 +130,6 @@
       "<b>L'indexation.</b> Revaloriser les pensions au rythme de l'inflation préserve le pouvoir d'achat des retraités, mais coûte cher : c'était une source d'économies prévue."
      ],
      "prog": "Finances publiques, soutenabilité de la dette, politique budgétaire"
-    },
-    {
-     "img": "img/2026-12-13/epr2.jpg",
-     "alt": "Illustration : une tour de refroidissement cochée devant la carte de France et les étoiles européennes",
-     "credit": "via Connaissance des énergies",
-     "eyebrow": "Nucléaire",
-     "title": "Le « chantier du siècle » est lancé",
-     "text": [
-      "Jeudi, le conseil d'administration d'EDF a pris la décision finale d'investissement pour six réacteurs EPR2, par paires à Penly, Gravelines et Bugey. Coût : 72,8 Md€ de 2020 hors financement, soit 100 Md€ courants selon l'AFP (85 Md€ selon la Banque des Territoires) (AFP).",
-      "L'État prête jusqu'à 60 % du coût, à 0 % pendant le chantier puis 3 %, dans la limite de 60 Md€. Il garantit un prix de l'électricité d'au plus 100 € par mégawattheure (en euros de 2024), sur 40 ans par réacteur (Banque des Territoires)."
-     ],
-     "why": "Le premier béton est prévu à Penly en mars 2029, et les six réacteurs entreront en service entre 2038 et 2043. Huit autres EPR2 sont à l'étude, avec une décision en 2030 (AFP). Deux conditions restent à lever : l'accord formel de Bruxelles sur les aides d'État, attendu début 2027, et le vote de la loi de finances.",
-     "rep": 1,
-     "sources": [
-      "Les Echos",
-      "AFP (web)",
-      "Banque des Territoires (web)"
-     ],
-     "url": "https://www.connaissancedesenergies.org/afp/nucleaire-edf-donne-son-feu-vert-financier-a-la-construction-des-six-premiers-reacteurs-epr2-261210",
-     "more": [
-      "<b>Le contrat pour différence.</b> Si le prix de marché passe sous le prix garanti, l'État verse la différence à EDF ; s'il passe au-dessus, EDF reverse l'excédent.",
-      "<b>Les dérapages.</b> EDF assume un premier dépassement jusqu'à 15 Md€, puis l'État prête 90 % des surcoûts suivants, dans la même limite (Banque des Territoires)."
-     ],
-     "prog": "Investissement public, transition énergétique, rôle de l'État producteur"
     },
     {
      "img": "img/2026-12-13/kolinka.jpg",
@@ -231,6 +191,51 @@
      ],
      "url": "https://www.implicator.ai/anthropic-backer-tallinn-extinction-training-freeze/",
      "prog": "Innovation et régulation, principe de précaution, externalités"
+    }
+   ]
+  },
+  {
+   "title": "Europe : le retour des grands projets",
+   "stories": [
+    {
+     "img": "img/2026-12-13/epr2.jpg",
+     "alt": "Illustration : une tour de refroidissement cochée devant la carte de France et les étoiles européennes",
+     "credit": "via Connaissance des énergies",
+     "eyebrow": "Nucléaire",
+     "title": "Le « chantier du siècle » est lancé",
+     "text": [
+      "Jeudi, le conseil d'administration d'EDF a pris la décision finale d'investissement pour six réacteurs EPR2, par paires à Penly, Gravelines et Bugey. Coût : 72,8 Md€ de 2020 hors financement, soit 100 Md€ courants selon l'AFP (85 Md€ selon la Banque des Territoires) (AFP).",
+      "L'État prête jusqu'à 60 % du coût, à 0 % pendant le chantier puis 3 %, dans la limite de 60 Md€. Il garantit un prix de l'électricité d'au plus 100 € par mégawattheure (en euros de 2024), sur 40 ans par réacteur (Banque des Territoires)."
+     ],
+     "why": "Le premier béton est prévu à Penly en mars 2029, et les six réacteurs entreront en service entre 2038 et 2043. Huit autres EPR2 sont à l'étude, avec une décision en 2030 (AFP). Deux conditions restent à lever : l'accord formel de Bruxelles sur les aides d'État, attendu début 2027, et le vote de la loi de finances.",
+     "rep": 1,
+     "sources": [
+      "Les Echos",
+      "AFP (web)",
+      "Banque des Territoires (web)"
+     ],
+     "url": "https://www.connaissancedesenergies.org/afp/nucleaire-edf-donne-son-feu-vert-financier-a-la-construction-des-six-premiers-reacteurs-epr2-261210",
+     "more": [
+      "<b>Le contrat pour différence.</b> Si le prix de marché passe sous le prix garanti, l'État verse la différence à EDF ; s'il passe au-dessus, EDF reverse l'excédent.",
+      "<b>Les dérapages.</b> EDF assume un premier dépassement jusqu'à 15 Md€, puis l'État prête 90 % des surcoûts suivants, dans la même limite (Banque des Territoires)."
+     ],
+     "prog": "Investissement public, transition énergétique, rôle de l'État producteur"
+    },
+    {
+     "eyebrow": "Europe",
+     "title": "Bruxelles assouplit le contrôle des fusions",
+     "text": [
+      "La Commission européenne a adopté le 7 décembre de nouvelles lignes directrices sur les fusions, la plus grande refonte en vingt ans. Elles s'appliqueront dès le 1er janvier 2027 (Euronews).",
+      "Le but : laisser émerger des champions européens capables de rivaliser avec les géants américains et chinois. Les gains d'efficacité et le contexte géopolitique pèseront davantage dans l'examen des rapprochements (Euronews, Les Echos)."
+     ],
+     "why": "C'est une réponse directe aux rapports Letta et Draghi de 2024, et aux demandes de Paris et Berlin après le veto de 2019 contre la fusion Siemens-Alstom. Les télécoms devraient être le premier secteur concerné (Euronews). Le risque : moins de concurrence, donc des prix plus élevés pour les consommateurs.",
+     "rep": 1,
+     "sources": [
+      "Les Echos",
+      "Euronews (web)"
+     ],
+     "url": "https://www.euronews.com/2026/12/07/eu-loosens-merger-rules-to-help-companies-become-global-champions",
+     "prog": "Politique de la concurrence, politique industrielle européenne"
     }
    ]
   }
