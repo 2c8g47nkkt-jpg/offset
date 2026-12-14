@@ -1,0 +1,487 @@
+{
+"date": "2026-12-14",
+"label": "Lundi 14 décembre 2026",
+"period": "13 au 14 décembre",
+"sourcesCount": 3,
+"countLabel": "3 newsletters + 10 sources web",
+"hero": {
+  "img": "img/2026-12-14/g20.jpg",
+  "alt": "Donald Trump assis au Bureau ovale, entouré de deux hommes, à côté d'un panneau « G20 Miami 2026 »",
+  "credit": "Francis Chung/Politico/Bloomberg, via Aktionnaire",
+  "eyebrow": "À la une",
+  "title": "Le G20 de Trump, sans grandes attentes",
+  "lede": "Donald Trump a ouvert dimanche soir, avec un jour d'avance, le sommet du G20 dans son complexe de golf de Doral, en Floride : 34 délégations sont attendues. Affaibli par la défaite de son camp aux élections de mi-mandat, il dînera mardi avec Xi Jinping. L'enjeu : prolonger la trêve commerciale entre les deux pays, qui expire en janvier."
+},
+"brief": [
+  ["G20", "Trump accueille le sommet à Doral ; Xi Jinping est arrivé dimanche, Vladimir Poutine a décliné, Volodymyr Zelensky n'est pas invité (Aktionnaire, CBS Miami)."],
+  ["France", "Le gouvernement porte l'effort budgétaire de 2027 à 58 Md€ pour tenir un déficit de 5 % du PIB ; 80 % reposerait désormais sur les impôts et taxes (Aktionnaire, AFP)."],
+  ["BCE", "Les marchés attendent jeudi une hausse des taux à 2,75 %, l'un des derniers rendez-vous de Christine Lagarde ; les nouveaux billets en euros sont dévoilés ce soir (Aktionnaire)."],
+  ["IA", "Les prix des ordinateurs montent de 10,5 % sur un an aux États-Unis, un record : les fabricants réservent leurs puces mémoire aux serveurs d'IA (myFT, PYMNTS)."],
+  ["Sanctions", "Une société de paiement soutenue par le Kremlin a fait transiter plus de 10 Md$ en stablecoin Tether pour contourner les sanctions (myFT, Crypto Briefing)."]
+],
+"figures": [
+  {"v": "58 Md€", "l": "effort budgétaire de l'État prévu pour 2027, contre 54 Md€ dans la version précédente (AFP)", "dir": "up"},
+  {"v": "+10,5 %", "l": "hausse des prix des ordinateurs aux États-Unis sur un an, à novembre : du jamais-vu (PYMNTS, d'après le FT)", "dir": "up"},
+  {"v": "288 M€", "l": "coût estimé de la présidentielle de 2027, +20 % par rapport à 2022 (Économix, Sénat)", "dir": "up"},
+  {"v": "−6,8 %", "l": "TotalEnergies sur la semaine, avec la chute du pétrole après l'arrivée d'Eisenkot en Israël (Aktionnaire)", "dir": "down"}
+],
+"themes": [
+  {
+    "title": "G20 : Trump reçoit, la Chine négocie",
+    "stories": [
+      {
+        "img": "img/2026-12-14/doral.jpg",
+        "alt": "Un véhicule de la police de Doral passe devant l'entrée du complexe de golf Trump National Doral",
+        "credit": "via myFT Daily Digest",
+        "eyebrow": "Sommet",
+        "title": "« Écouter Trump, sourire, partir »",
+        "text": [
+          "Donald Trump a lancé dimanche soir les réunions du G20, un jour avant le début officiel, au Trump National Doral, près de Miami. 34 délégations sont concernées. Il dit vouloir se concentrer « sur la paix plutôt que sur la guerre », et la Maison-Blanche affirme être proche d'un accord commercial (CBS Miami).",
+          "Xi Jinping est là, Vladimir Poutine a décliné l'invitation et Volodymyr Zelensky n'a pas été invité (Aktionnaire). Trump a aussi évoqué une action militaire contre le régime cubain (CBS Miami)."
+        ],
+        "why": "Le FT résume l'état d'esprit des invités : « écouter Trump, sourire, partir ». Le président tient sa cour alors que sa position est au plus bas, chez lui comme à l'étranger (myFT). Le G20 réunit les grandes économies, mais il n'adopte que des déclarations : son poids dépend de la volonté de coopérer de ses membres.",
+        "rep": 2,
+        "sources": ["myFT Daily Digest", "Aktionnaire", "CBS Miami (web)"],
+        "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/",
+        "more": [
+          "<b>Le G20.</b> Créé en 1999, élevé au rang de sommet de chefs d'État en 2008, en pleine crise financière.",
+          "<b>Le lieu.</b> Le sommet se tient dans une propriété du président, une première qui alimente les critiques sur le mélange des intérêts."
+        ],
+        "prog": "Gouvernance économique mondiale, multilatéralisme et ses limites"
+      },
+      {
+        "eyebrow": "États-Unis–Chine",
+        "title": "Trump et Xi : une trêve à prolonger",
+        "text": [
+          "Xi Jinping a atterri dimanche à Miami. Il dînera mardi soir avec Donald Trump, leur quatrième rencontre de l'année (The Hill). L'enjeu principal : prolonger la trêve sur les droits de douane, qui expire en janvier (Aktionnaire).",
+          "Le dialogue sur l'IA est bloqué : les règles de Washington sur l'accès aux puces et le scandale Nvidia compliquent les discussions (myFT). Devant le Congrès, Jensen Huang a proposé de louer les puces Nvidia aux clients étrangers plutôt que de les vendre, pour suivre leur usage (Aktionnaire)."
+        ],
+        "why": "Les responsables américains minimisent les chances d'une percée (The Hill). Une trêve n'efface pas les droits de douane : elle suspend l'escalade. Pour les entreprises, c'est l'incertitude qui coûte, car elle repousse les décisions d'investissement.",
+        "rep": 2,
+        "sources": ["myFT Daily Digest", "Aktionnaire", "The Hill (web)"],
+        "url": "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/",
+        "more": [
+          "<b>La guerre des puces.</b> Les États-Unis limitent l'exportation de puces avancées vers la Chine pour garder leur avance dans l'IA ; Pékin cherche à contourner ces règles.",
+          "<b>Louer plutôt que vendre.</b> La location permettrait à Nvidia de garder la main sur ses puces, mais elle changerait son modèle économique et ses revenus (Aktionnaire)."
+        ],
+        "prog": "Rivalité sino-américaine, protectionnisme et politique commerciale stratégique"
+      }
+    ]
+  },
+  {
+    "title": "France : qui paie la facture ?",
+    "stories": [
+      {
+        "img": "img/2026-12-14/budget.jpg",
+        "alt": "Sébastien Lecornu, pensif, assis dans l'hémicycle de l'Assemblée nationale",
+        "credit": "Denis Allard/Libération, via Aktionnaire",
+        "eyebrow": "Budget 2027",
+        "title": "58 milliards d'effort, surtout par l'impôt",
+        "text": [
+          "Le gouvernement porte l'effort budgétaire de 2027 de 54 à 58 Md€ pour ramener le déficit à 5 % du PIB. En cause : une croissance revue à 0,5 % en 2027 contre 1 % prévu (AFP). L'État supprimerait 4 800 postes au lieu de 2 000 (Aktionnaire).",
+          "Selon Aktionnaire, 80 % du redressement reposerait désormais sur les prélèvements, contre 40 % dans la première version. La contribution exceptionnelle des grandes entreprises rapporterait 6,25 Md€, et la CSG d'environ 800 000 chômeurs passerait de 6,2 % à 9,2 %."
+        ],
+        "why": "Les collectivités locales s'estiment perdantes : l'État leur demande 5,5 Md€, une facture évaluée à 8 Md€ par le président du Comité des finances locales (Aktionnaire). Le RN ayant obtenu un compromis sur la fiscalité des retraités, le gouvernement espère une adoption définitive vendredi.",
+        "rep": 1,
+        "sources": ["Aktionnaire", "AFP (web)"],
+        "url": "https://www.boursorama.com/actualite-economique/actualites/budget-2027-sebastien-lecornu-annonce-4-milliards-d-economies-supplementaires-mais-facilite-les-donations-et-le-ptz-31e255145dcd419aad59de5c0c3641dc",
+        "more": [
+          "<b>Impôts ou dépenses ?</b> Les travaux empiriques (Alesina) suggèrent que les ajustements par la dépense pèsent moins sur la croissance que ceux par l'impôt ; le débat reste vif.",
+          "<b>Autres mesures.</b> Le plafond des dons familiaux exonérés passe à 70 000 €, et le prêt à taux zéro s'ouvre aux moins de 35 ans dans l'ancien (AFP)."
+        ],
+        "prog": "Politique budgétaire, prélèvements obligatoires, soutenabilité de la dette publique"
+      },
+      {
+        "img": "img/2026-12-14/presidentielle.jpg",
+        "alt": "Graphique circulaire du coût de la présidentielle 2027 : propagande électorale 188 M€, remboursements 66,87 M€, tenue du scrutin 30,19 M€",
+        "credit": "Économix (Cosmos Finance), d'après l'Assemblée nationale, le Sénat et le ministère de l'Intérieur",
+        "eyebrow": "Démocratie",
+        "title": "La présidentielle coûtera 288 millions",
+        "text": [
+          "Selon le ministère de l'Intérieur, la présidentielle de 2027 coûterait environ 288 M€, soit +20 % par rapport à 2022 et +40 % par rapport à 2017. Le projet de budget inscrit 286,9 M€ pour 2027, plus 1,4 M€ en 2028 (Économix, Sénat).",
+          "Le premier poste est l'impression et l'envoi des documents électoraux : près de 188 M€. Deux raisons : 15 candidats attendus contre 12 en 2022, et des tarifs de La Poste en hausse de 32 % à 179 % depuis 2025 (Économix)."
+        ],
+        "why": "Le gouvernement prévoit 82 M€ d'économies : professions de foi réduites à deux pages, bulletins plus envoyés à domicile. 184 M€ sont aussi provisionnés pour d'éventuelles législatives anticipées. Le Sénat rappelle une « tendance à la surévaluation » de ces budgets (Économix).",
+        "rep": 1,
+        "sources": ["Cosmos Finance", "Sénat (web)"],
+        "url": "https://www.senat.fr/rap/a26-162-1/a26-162-1-syn.pdf",
+        "more": [
+          "<b>Le remboursement des campagnes.</b> Un candidat qui dépasse 5 % des suffrages peut être remboursé jusqu'à environ 8 M€ : c'est un financement public de la vie politique.",
+          "<b>Le vote par Internet.</b> 75 % des Français de l'étranger l'ont utilisé aux législatives de 2024, mais il est interdit pour la présidentielle (Économix)."
+        ]
+      },
+      {
+        "img": "img/2026-12-14/bercy.jpg",
+        "alt": "Le bâtiment du ministère de l'Économie à Bercy, au crépuscule",
+        "credit": "AFP, via Orange Actu",
+        "eyebrow": "Cybersécurité",
+        "title": "Trois ministères piratés, dont Bercy",
+        "text": [
+          "Trois ministères ont reconnu samedi des cyberattaques. À Bercy, les pirates ont exploité dans la nuit du 9 au 10 décembre une faille critique liée à un logiciel Microsoft ; plusieurs services de la direction générale du Trésor ont été mis hors ligne (AFP).",
+          "« À ce stade, on n'a pas identifié de vols de données », indique le cabinet de Roland Lescure. Aux ministères de la Santé et du Travail, une plateforme d'hébergement a été touchée ; l'ANSSI appuie une cellule de crise (AFP)."
+        ],
+        "why": "Ce n'est pas un incident isolé : en août, deux intrusions dans les systèmes du fisc avaient permis de voler des données de près de 700 000 particuliers et professionnels (AFP). La sécurité informatique de l'État devient un enjeu de souveraineté.",
+        "rep": 1,
+        "sources": ["Cosmos Finance", "AFP (web)"],
+        "url": "https://actu.orange.fr/economie/trois-ministeres-victimes-de-cyberattaques-dont-bercy-a-nouveau-CNT000002ugNpq.html"
+      }
+    ]
+  },
+  {
+    "title": "Monnaie : la BCE en première ligne",
+    "stories": [
+      {
+        "img": "img/2026-12-14/lagarde.jpg",
+        "alt": "Christine Lagarde passe devant le logo de la Banque centrale européenne lors d'une conférence",
+        "credit": "Matias Basualdo/Zuma Press/MaxPPP, via Aktionnaire",
+        "eyebrow": "Taux",
+        "title": "La BCE devrait encore monter ses taux",
+        "text": [
+          "Après un statu quo en octobre, la BCE devrait annoncer une hausse de ses taux d'intérêt cette semaine (Aktionnaire). Les analystes attendent une hausse d'un quart de point, à 2,75 %, jeudi 17 décembre (ActionForex).",
+          "Ce sera l'un des derniers rendez-vous de Christine Lagarde, qui quittera la BCE en février pour prendre la tête du Forum économique mondial. La BCE dévoile aussi aujourd'hui à 17 h 30 les nouveaux billets en euros (Aktionnaire)."
+        ],
+        "why": "Une hausse de taux renchérit le crédit pour freiner la demande et l'inflation. Mais elle alourdit aussi la charge de la dette publique : le taux français à 10 ans est à 4,56 %, avec un écart sous 130 points de base face à l'Allemagne (Économix).",
+        "rep": 1,
+        "sources": ["Aktionnaire", "Cosmos Finance", "ActionForex (web)"],
+        "url": "https://www.actionforex.com/contributors/fundamental-analysis/663735-ecb-preview-hiking-home-for-christmas/",
+        "more": [
+          "<b>Le spread.</b> L'écart de taux entre la France et l'Allemagne mesure la prime de risque exigée sur la dette française.",
+          "<b>La transmission.</b> Le taux directeur se répercute sur les taux des crédits, puis sur l'investissement, la consommation et le taux de change."
+        ],
+        "prog": "Politique monétaire, banque centrale et inflation"
+      },
+      {
+        "eyebrow": "Paiements",
+        "title": "L'euro numérique franchit une étape",
+        "text": [
+          "Le Conseil de l'UE et le Parlement européen ont trouvé le 10 décembre un accord politique sur le cadre légal de l'euro numérique (Presse-citron). Son lancement est attendu en 2029 (Économix).",
+          "Chacun pourrait détenir un portefeuille plafonné autour de 3 000 €, selon Christine Lagarde, pour payer les commerçants sans passer par Visa ou Mastercard. Cet argent serait une créance directe sur la BCE (Économix)."
+        ],
+        "why": "L'objectif est la souveraineté : en Europe, les paiements par carte dépendent largement de réseaux américains. Le plafond répond à une crainte des banques : que les épargnants retirent leurs dépôts vers la BCE. La confidentialité des paiements reste discutée (Économix).",
+        "rep": 1,
+        "sources": ["Cosmos Finance", "Presse-citron (web)"],
+        "url": "https://www.presse-citron.net/adieu-visa-et-mastercard-lue-valide-enfin-leuro-numerique/",
+        "more": [
+          "<b>Monnaie centrale ou commerciale.</b> Aujourd'hui, seuls les billets sont de la monnaie de banque centrale pour les particuliers ; les dépôts sont de la monnaie créée par les banques.",
+          "<b>La désintermédiation.</b> Si l'argent quitte les dépôts bancaires, les banques ont moins de ressources pour prêter : d'où le plafond."
+        ],
+        "prog": "Monnaie et création monétaire, système bancaire"
+      }
+    ]
+  },
+  {
+    "title": "IA et finance : les nouveaux circuits",
+    "stories": [
+      {
+        "img": "img/2026-12-14/ordinateurs.jpg",
+        "alt": "Des ordinateurs portables exposés sur une table dans un magasin d'électronique",
+        "credit": "via PYMNTS",
+        "eyebrow": "Prix",
+        "title": "L'IA fait flamber le prix des ordinateurs",
+        "text": [
+          "Selon une analyse du FT, les prix des ordinateurs ont augmenté de 10,5 % sur un an aux États-Unis à novembre, du jamais-vu. Ils montent de 13 % en Europe, de 10,8 % au Canada et de près de 8 % au Royaume-Uni : plus du double de l'inflation dans chaque zone (myFT, PYMNTS).",
+          "La cause : les fabricants consacrent leurs usines à la mémoire à haut débit des serveurs d'IA. Chaque plaque de silicium attribuée à cette mémoire est retirée à celle des portables et des téléphones, selon le cabinet IDC (PYMNTS)."
+        ],
+        "why": "Pour un économiste de JPMorgan, les puces mémoire pourraient ajouter 0,2 à 0,4 point à l'inflation sous-jacente américaine. L'IA n'est « pas le risque le plus important » pour l'inflation, mais elle y « contribue » (PYMNTS). C'est un argument de plus pour les banques centrales qui montent leurs taux.",
+        "rep": 1,
+        "sources": ["myFT Daily Digest", "PYMNTS (web)"],
+        "url": "https://www.pymnts.com/news/artificial-intelligence/2026/computer-prices-jump-10-5-percent-amid-rising-ai-demand/",
+        "more": [
+          "<b>Un choc d'offre.</b> La demande des data centers capte une ressource rare : le prix monte pour tous les autres usages.",
+          "<b>Effet d'éviction.</b> Ici, ce n'est pas l'État qui évince le privé, mais un secteur très rentable qui évince les autres acheteurs de puces."
+        ],
+        "prog": "Inflation : causes et mécanismes, chocs d'offre"
+      },
+      {
+        "img": "img/2026-12-14/puce.jpg",
+        "alt": "Une puce électronique éclairée en violet sur fond noir",
+        "credit": "via myFT Daily Digest",
+        "eyebrow": "Crédit",
+        "title": "200 milliards de dette gagés sur des puces",
+        "text": [
+          "Les prêts garantis par des puces d'IA ont dépassé 200 Md$, selon le FT : une nouvelle classe d'actifs qui devrait croître plus vite que la dette des data centers (myFT).",
+          "Le principe : une société créée pour l'occasion achète les puces, les loue à une entreprise d'IA, et rembourse les prêteurs avec les loyers. Le plus gros montage est celui d'Anthropic, de 63 Md$, lié à Broadcom (Startup Fortune, d'après le FT)."
+        ],
+        "why": "Le risque, selon le FT : que les puces perdent leur valeur plus vite que les prêts ne sont remboursés (myFT). Les puces d'IA vieillissent vite, car chaque génération rend la précédente moins utile. Si leur prix chute, la garantie ne couvre plus la dette.",
+        "rep": 1,
+        "sources": ["myFT Daily Digest", "Startup Fortune (web)"],
+        "url": "https://startupfortune.com/chip-backed-ai-debt-passes-200bn-as-lenders-bet-gpus-hold-their-value/",
+        "more": [
+          "<b>La titrisation.</b> Transformer un actif qui rapporte des revenus (ici des loyers) en titres vendus à des investisseurs.",
+          "<b>La dépréciation.</b> Perte de valeur d'un actif avec le temps ; elle est rapide pour le matériel informatique."
+        ],
+        "prog": "Financement de l'économie, innovations financières et risque de crédit"
+      },
+      {
+        "eyebrow": "Sanctions",
+        "title": "10 milliards en Tether pour la Russie",
+        "text": [
+          "Selon des documents consultés par le FT, la société de paiement A7, soutenue par le Kremlin, a fait transiter plus de 10 Md$ en USDT, le stablecoin de Tether, en six mois de 2025. Elle aidait des entreprises russes à payer leurs importations malgré les sanctions (myFT, Crypto Briefing).",
+          "Les clients apportaient des billets dans deux tours de Moscou et recevaient des jetons. A7 est en partie détenue par la banque Promsvyazbank ; Tether dit avoir gelé six des 169 portefeuilles liés à A7 (Crypto Briefing)."
+        ],
+        "why": "Un stablecoin est une cryptomonnaie adossée au dollar : il donne accès au dollar sans passer par une banque. C'est sa force pour les paiements, et sa faiblesse face aux sanctions, qui reposent sur le contrôle du système bancaire.",
+        "rep": 1,
+        "sources": ["myFT Daily Digest", "Crypto Briefing (web)"],
+        "url": "https://cryptobriefing.com/sanctioned-russian-firm-a7-usdt-ft/"
+      }
+    ]
+  }
+],
+"briefs": [
+  ["Pétrole", "Le brut américain est passé sous 80 $ vendredi, une première depuis août, après l'arrivée de Gadi Eisenkot à la tête d'Israël : les marchés misent sur une désescalade avec l'Iran (Yahoo Finance, Aktionnaire)."],
+  ["Vapotage", "L'UE veut taxer les produits de vapotage, épargnés jusqu'ici. La France ne les taxe pas encore : il faut s'attendre à au moins +20 centimes par millilitre (Aktionnaire)."],
+  ["Duralex", "L'État prête 4 M€ via Bpifrance à la verrerie, reprise en octobre par Cédric Meston, dans un plan de relance de 16 M€ dont 6 M€ publics (Aktionnaire, Économix)."],
+  ["Inde", "Les introductions en Bourse ont levé plus de 21 Md$, un record pour la troisième année ; 33 des 38 entreprises entrées en 2026 cotent au-dessus de leur prix initial (Aktionnaire)."],
+  ["Électricité", "La France a consommé 451 TWh en 2025, environ 6 % de moins qu'avant la crise énergétique, selon RTE : le nucléaire parie sur une demande future encore incertaine (Économix)."],
+  ["JPMorgan", "La banque envisage une pyramide de verre de 265 m à Londres, pour 3,6 Md€ et 12 000 salariés ; la décision finale n'est pas prise (Économix)."]
+],
+"good": "Selon une étude LinkedIn, 72 % des 18-29 ans en France aimeraient créer leur entreprise, et 41 % envisagent concrètement de se lancer dans les trois ans, plus qu'au Royaume-Uni (36 %). L'indépendance arrive en tête des motivations, devant l'argent (Économix).",
+"map": {
+  "start": "ia",
+  "nodes": [
+    {"id": "ia", "x": 100, "y": 34, "l": ["Boom de l'IA", "et data centers"], "t": "Le moteur", "d": "Les géants de la tech achètent des puces en masse pour leurs serveurs."},
+    {"id": "g20", "x": 300, "y": 34, "l": ["G20 de Doral", "Trump affaibli"], "t": "Le sommet", "d": "34 délégations, des attentes faibles (CBS Miami, myFT)."},
+    {"id": "mem", "x": 100, "y": 122, "l": ["Mémoire réservée", "aux serveurs d'IA"], "t": "Le goulot", "d": "Moins de puces pour les portables et les téléphones (IDC)."},
+    {"id": "xi", "x": 300, "y": 122, "l": ["Trump-Xi : trêve", "à prolonger"], "t": "Le commerce", "d": "La trêve sur les droits de douane expire en janvier (Aktionnaire)."},
+    {"id": "pc", "x": 100, "y": 210, "l": ["Ordinateurs :", "+10,5 % en un an"], "t": "Le prix", "d": "Un record aux États-Unis, +13 % en Europe (PYMNTS)."},
+    {"id": "dette", "x": 300, "y": 210, "l": ["200 Md$ de dette", "gagée sur des puces"], "t": "Le financement", "d": "Risque si les puces perdent vite leur valeur (myFT)."},
+    {"id": "infl", "x": 200, "y": 298, "l": ["Une inflation", "plus tenace"], "t": "La conséquence", "d": "0,2 à 0,4 point d'inflation sous-jacente en plus, selon JPMorgan."},
+    {"id": "bce", "x": 100, "y": 386, "l": ["BCE : hausse", "attendue à 2,75 %"], "t": "La réponse", "d": "Décision jeudi 17 décembre (ActionForex)."},
+    {"id": "budget", "x": 300, "y": 386, "l": ["France : effort", "de 58 Md€"], "t": "La contrainte", "d": "Des taux plus hauts alourdissent la charge de la dette."}
+  ],
+  "edges": [["ia", "mem"], ["mem", "pc"], ["ia", "dette"], ["g20", "xi"], ["xi", "infl"], ["pc", "infl"], ["infl", "bce"], ["bce", "budget"]]
+},
+"dossiers": [
+  {
+    "eyebrow": "Politique monétaire",
+    "title": "Pourquoi la BCE remonte-t-elle ses taux ?",
+    "q": "La croissance européenne est faible, et pourtant la BCE s'apprête à relever ses taux une nouvelle fois. Pourquoi freiner une économie qui ralentit déjà ?",
+    "steps": [
+      ["L'inflation résiste", "Les prix montent plus vite que l'objectif de 2 %.", "Une partie vient de chocs d'offre : énergie, et désormais puces mémoire captées par l'IA, qui font grimper les prix des ordinateurs de 13 % en Europe (PYMNTS)."],
+      ["Le risque d'ancrage", "Les anticipations comptent.", "Si ménages et entreprises s'attendent à une inflation durable, ils l'intègrent dans les salaires et les prix : elle s'auto-entretient."],
+      ["La hausse des taux", "Le crédit devient plus cher.", "Les analystes attendent une hausse d'un quart de point, à 2,75 %, le 17 décembre (ActionForex)."],
+      ["La transmission", "Moins de crédit, moins de demande.", "L'investissement et la consommation ralentissent, ce qui freine les prix, avec un délai de plusieurs trimestres."],
+      ["L'effet sur les États", "La dette coûte plus cher.", "Le taux français à 10 ans est à 4,56 % (Économix) : chaque hausse alourdit la charge d'intérêts, au moment où le budget 2027 cherche 58 Md€."]
+    ],
+    "calc": true,
+    "split": [
+      ["Oui, il faut monter", "Laisser l'inflation s'installer coûterait plus cher ensuite ; la crédibilité d'une banque centrale se joue sur sa constance. Les chocs à répétition risquent de désancrer les anticipations."],
+      ["Non, c'est risqué", "Face à un choc d'offre, la hausse des taux ne crée pas plus de puces ni de pétrole : elle ajoute un ralentissement de la demande à la hausse des coûts. Avec une croissance de 0,5 % prévue en France, le risque de récession grandit."]
+    ],
+    "refs": [
+      "<b>Milton Friedman.</b> « L'inflation est toujours et partout un phénomène monétaire » ; les politiques agissent avec des délais longs et variables.",
+      "<b>John Taylor (1993).</b> La règle de Taylor : le taux directeur doit monter plus que l'inflation pour la freiner.",
+      "<b>Knut Wicksell.</b> L'écart entre taux d'intérêt de marché et taux « naturel » explique la dynamique des prix.",
+      "<b>Kydland et Prescott (1977).</b> La crédibilité et l'indépendance de la banque centrale limitent le biais inflationniste."
+    ],
+    "accroche": "Le 17 décembre 2026, la BCE devrait relever ses taux une nouvelle fois, alors que la France révise sa croissance à 0,5 % pour 2027 : la stabilité des prix a-t-elle encore un prix acceptable ?",
+    "sujets": [
+      "La banque centrale doit-elle réagir aux chocs d'offre ?",
+      "Politique monétaire et politique budgétaire : alliées ou rivales ?",
+      "L'indépendance des banques centrales est-elle un bien ?"
+    ]
+  },
+  {
+    "eyebrow": "Finances publiques",
+    "title": "Budget 2027 : redresser par l'impôt ou par la dépense ?",
+    "q": "Le gouvernement porte l'effort à 58 Md€, mais 80 % passerait par les prélèvements, contre 40 % dans la première version. Est-ce le bon dosage ?",
+    "steps": [
+      ["Le point de départ", "Un déficit à réduire.", "Objectif : 5 % du PIB en 2027 (AFP)."],
+      ["La mauvaise surprise", "La croissance faiblit.", "Prévision ramenée à 0,5 % en 2027 contre 1 % : moins de recettes, plus d'effort (AFP)."],
+      ["Les concessions", "Les alliances se paient.", "Pour éviter la censure, le gouvernement a cédé au RN sur la fiscalité des retraités (Aktionnaire)."],
+      ["Le basculement vers l'impôt", "Plus rapide à voter.", "Contribution des grandes entreprises (6,25 Md€), CSG des chômeurs de 6,2 % à 9,2 %, comptes bancaires oubliés (3,3 Md€) (Aktionnaire)."],
+      ["Les perdants", "Les collectivités en première ligne.", "5,5 Md€ demandés, 8 Md€ selon le Comité des finances locales (Aktionnaire)."]
+    ],
+    "split": [
+      ["L'impôt, un choix réaliste", "Les hausses d'impôt rapportent vite et sont plus faciles à adopter qu'une réforme des dépenses ; cibler les grandes entreprises et les hauts revenus préserve la demande des ménages modestes."],
+      ["La dépense, plus efficace", "La France a déjà l'un des taux de prélèvements les plus élevés d'Europe ; selon Alesina, les consolidations par la dépense pèsent moins sur la croissance et durent davantage."]
+    ],
+    "refs": [
+      "<b>Alberto Alesina.</b> Les ajustements budgétaires fondés sur la baisse des dépenses sont moins récessifs que ceux fondés sur l'impôt.",
+      "<b>Richard Musgrave.</b> Les trois fonctions de l'État : allocation, redistribution, stabilisation.",
+      "<b>Arthur Laffer.</b> Au-delà d'un certain taux, « trop d'impôt tue l'impôt ».",
+      "<b>Olivier Blanchard.</b> La soutenabilité de la dette dépend de l'écart entre taux d'intérêt et croissance (r − g)."
+    ],
+    "accroche": "En décembre 2026, la France boucle un budget où 80 % de l'effort repose sur les prélèvements : l'impôt redevient l'outil par défaut du redressement des comptes publics.",
+    "sujets": [
+      "Faut-il réduire la dépense publique ?",
+      "La hausse des prélèvements obligatoires est-elle une solution à l'endettement public ?",
+      "Les collectivités locales doivent-elles participer à l'effort budgétaire ?"
+    ]
+  },
+  {
+    "eyebrow": "Finance et innovation",
+    "title": "L'IA vit-elle à crédit ?",
+    "q": "Plus de 200 Md$ de prêts sont garantis par des puces d'IA. Une innovation financière utile, ou les ingrédients d'une crise ?",
+    "steps": [
+      ["Le besoin", "Construire coûte très cher.", "Les data centers d'IA exigent des investissements énormes en puces."],
+      ["L'innovation", "La puce devient une garantie.", "Une société dédiée achète les puces, les loue, et rembourse les prêteurs avec les loyers (Startup Fortune)."],
+      ["L'ampleur", "Une nouvelle classe d'actifs.", "Plus de 200 Md$, et plus rapide que la dette des data centers (myFT)."],
+      ["Le risque", "La garantie se déprécie.", "Si les puces perdent leur valeur plus vite que la dette n'est remboursée, les prêteurs sont exposés (myFT)."],
+      ["Les effets réels", "L'IA capte des ressources.", "La mémoire réservée aux serveurs fait monter les prix des ordinateurs de 10,5 % aux États-Unis (PYMNTS)."]
+    ],
+    "split": [
+      ["Une innovation utile", "Le crédit finance l'investissement productif ; les garanties réelles réduisent le risque pour les prêteurs et permettent d'investir plus vite. C'est ainsi qu'ont été financés le rail ou l'électricité."],
+      ["Les signes d'une bulle", "La dette repose sur la valeur future d'un actif qui vieillit vite ; si la demande d'IA ralentit, loyers et garanties chutent ensemble, comme dans les crises de surinvestissement."]
+    ],
+    "refs": [
+      "<b>Hyman Minsky.</b> La stabilité engendre l'instabilité : on passe d'une finance prudente à une finance spéculative.",
+      "<b>Joseph Schumpeter.</b> Le crédit bancaire finance l'innovation et la « destruction créatrice ».",
+      "<b>Carlota Perez.</b> Chaque révolution technologique passe par une phase de bulle financière avant son déploiement.",
+      "<b>Irving Fisher (1933).</b> La déflation par la dette : la chute de la valeur des actifs aggrave le poids des dettes."
+    ],
+    "accroche": "Fin 2026, plus de 200 Md$ de prêts reposent sur la valeur de puces d'IA (FT) : la révolution technologique la plus rapide de l'époque se finance comme les chemins de fer du XIXe siècle, à crédit.",
+    "sujets": [
+      "Le crédit est-il un moteur de l'innovation ?",
+      "Les innovations financières rendent-elles le système plus fragile ?",
+      "Peut-on prévenir les bulles spéculatives ?"
+    ]
+  }
+],
+"flash": [
+  ["58 Md€", "Effort budgétaire 2027", "Contre 54 Md€ avant ; objectif de déficit de 5 % du PIB (AFP)."],
+  ["80 %", "Part des prélèvements", "Dans le redressement des comptes, contre 40 % dans la première version (Aktionnaire)."],
+  ["288 M€", "Présidentielle 2027", "+20 % par rapport à 2022 ; 188 M€ pour les documents électoraux (Économix)."],
+  ["2,75 %", "Taux BCE attendu", "Hausse d'un quart de point prévue jeudi 17 décembre (ActionForex)."],
+  ["+10,5 %", "Prix des ordinateurs", "États-Unis, sur un an à novembre ; +13 % en Europe (PYMNTS)."],
+  ["200 Md$", "Dette gagée sur des puces", "Nouvelle classe d'actifs liée à l'IA (myFT)."],
+  ["10 Md$", "Tether pour la Russie", "Transférés par A7 en six mois pour contourner les sanctions (Crypto Briefing)."],
+  ["34", "Délégations au G20", "Réunies au Trump National Doral, en Floride (CBS Miami)."],
+  ["4,56 %", "Taux français à 10 ans", "Écart avec l'Allemagne sous 130 points de base (Économix)."]
+],
+"quiz": [
+  {"q": "Où se tient le sommet du G20 de 2026 ?", "o": ["À Washington, à la Maison-Blanche", "Dans le complexe de golf de Donald Trump à Doral, en Floride", "À Johannesburg", "À New York, au siège de l'ONU"], "a": 1, "e": "Le sommet se tient au Trump National Doral, près de Miami ; Trump a ouvert les réunions dimanche soir (CBS Miami)."},
+  {"q": "Quel est l'enjeu principal du dîner Trump-Xi de mardi ?", "o": ["Un accord sur le climat", "La prolongation de la trêve sur les droits de douane, qui expire en janvier", "L'entrée de la Chine dans l'OTAN", "La fin des sanctions contre la Russie"], "a": 1, "e": "La trêve tarifaire entre les deux pays expire en janvier ; Nvidia et les puces compliquent aussi les discussions (Aktionnaire, myFT)."},
+  {"q": "Selon Aktionnaire, quelle part du redressement des comptes 2027 reposerait sur les impôts et taxes ?", "o": ["20 %", "40 %", "60 %", "80 %"], "a": 3, "e": "80 %, contre 40 % dans la première version du budget."},
+  {"q": "Quel est le premier poste de dépense de la présidentielle de 2027 ?", "o": ["La sécurité des bureaux de vote", "Le remboursement des campagnes", "L'impression et l'envoi des documents électoraux", "Le vote électronique"], "a": 2, "e": "Près de 188 M€ sur environ 288 M€, à cause de 15 candidats attendus et des tarifs de La Poste (Économix)."},
+  {"q": "Pourquoi les prix des ordinateurs montent-ils fortement ?", "o": ["Une hausse des droits de douane sur les écrans", "Les fabricants réservent leur production de mémoire aux serveurs d'IA", "Une pénurie d'électricité en Asie", "Une hausse de la TVA"], "a": 1, "e": "Chaque plaque de silicium consacrée à la mémoire à haut débit pour l'IA est retirée à la mémoire classique (IDC, via PYMNTS)."},
+  {"q": "Que serait l'euro numérique pour un particulier ?", "o": ["Une cryptomonnaie privée", "Un dépôt dans une banque commerciale", "Une créance directe sur la BCE, plafonnée autour de 3 000 €", "Une carte de crédit européenne"], "a": 2, "e": "Contrairement aux dépôts bancaires, ce serait de la monnaie de banque centrale ; le plafond protège les banques d'une fuite des dépôts (Économix)."},
+  {"q": "Quel est le principal risque des prêts garantis par des puces d'IA ?", "o": ["Les puces perdent leur valeur plus vite que la dette n'est remboursée", "Les taux d'intérêt sont fixés par la Chine", "Les puces sont trop lourdes à stocker", "Les loyers sont versés en cryptomonnaie"], "a": 0, "e": "La garantie se déprécie vite, car chaque génération de puces rend la précédente moins utile (myFT)."},
+  {"q": "Que mesure l'écart de taux entre la France et l'Allemagne ?", "o": ["La différence d'inflation", "La prime de risque exigée par les investisseurs sur la dette française", "Le déficit commercial", "Le taux de change"], "a": 1, "e": "Plus l'écart est élevé, plus les investisseurs jugent la dette française risquée. Il est passé sous 130 points de base (Économix)."}
+],
+"colle": {
+  "title": "Faut-il redresser les finances publiques par l'impôt ?",
+  "parts": [
+    ["L'impôt, outil rapide et parfois juste du redressement", ["Il rapporte vite et se vote plus facilement : 80 % de l'effort de 2027 (Aktionnaire)", "Il peut cibler les agents les plus capables de payer : contribution des grandes entreprises (6,25 Md€)"]],
+    ["Mais un redressement par l'impôt a des limites", ["Des prélèvements déjà très élevés : risque d'effets désincitatifs (Laffer) et de croissance plus faible (Alesina)", "Une répartition contestée : chômeurs, collectivités locales (5,5 à 8 Md€)"]],
+    ["La soutenabilité dépend surtout de la croissance et des taux", ["L'écart r − g (Blanchard) : avec une BCE qui monte ses taux et une croissance de 0,5 %, l'effort s'alourdit", "Un dosage nécessaire : réformes de la dépense, investissement productif, crédibilité de la trajectoire"]]
+  ]
+},
+"matrix": {
+  "cols": ["myFT", "Aktionnaire", "Cosmos", "CBS Miami", "The Hill", "AFP", "Sénat", "ActionForex", "Presse-citron", "PYMNTS", "Startup Fortune", "Crypto Briefing", "Yahoo Finance"],
+  "rows": [
+    ["G20 de Doral", [1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]],
+    ["Trump-Xi, puces et Nvidia", [1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]],
+    ["BCE et taux", [0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0]],
+    ["Budget 2027", [0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]],
+    ["Duralex", [0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]],
+    ["Prix des ordinateurs", [1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]],
+    ["Dette gagée sur des puces", [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]],
+    ["A7 et Tether", [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]],
+    ["Coût de la présidentielle", [0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]],
+    ["Cyberattaques des ministères", [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]],
+    ["Pétrole et Israël", [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]]
+  ]
+},
+"sources": [
+  ["myFT Daily Digest", "newsletter, lun. 14", "G20 de Miami, dialogue IA États-Unis–Chine, A7 et Tether, prix des ordinateurs, dette gagée sur des puces"],
+  ["Aktionnaire", "newsletter, lun. 14", "Budget 2027, G20, BCE, vapotage, Duralex, IPO en Inde, Nvidia"],
+  ["Cosmos Finance (Économix)", "newsletter, lun. 14", "Coût de la présidentielle, cyberattaques, euro numérique, électricité, JPMorgan"],
+  ["CBS Miami", "web, 13 déc.", "Ouverture du G20, délégations, déclarations de Trump"],
+  ["The Hill", "web, 13 déc.", "Dîner Trump-Xi, attentes limitées"],
+  ["AFP", "web, 11 et 12 déc.", "Budget à 58 Md€, croissance révisée ; cyberattaques des ministères (via Boursorama et Orange Actu)"],
+  ["Sénat", "web, déc.", "Coût prévisionnel de la présidentielle dans le projet de budget 2027"],
+  ["ActionForex", "web, déc.", "Hausse attendue des taux de la BCE à 2,75 %"],
+  ["Presse-citron", "web, déc.", "Accord politique sur l'euro numérique du 10 décembre"],
+  ["PYMNTS", "web, 13 déc.", "Prix des ordinateurs, détail par zone, estimation de JPMorgan"],
+  ["Startup Fortune", "web, 13 déc.", "Fonctionnement de la dette gagée sur des puces, montage d'Anthropic"],
+  ["Crypto Briefing", "web, 13 déc.", "Détails sur A7, Promsvyazbank, portefeuilles gelés"],
+  ["Yahoo Finance", "web, 11 déc.", "Chute du pétrole après l'arrivée d'Eisenkot"]
+],
+"ia": {
+  "toc": "OpenAI publie de nouvelles preuves mathématiques, Nvidia fait réécrire du code par des agents, une faille critique touche une bibliothèque Python très utilisée, et trois outils à installer.",
+  "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+  "signalTitle": "Des preuves, du code plus court et une faille à corriger",
+  "signal": [
+    {
+      "eyebrow": "Recherche",
+      "title": "OpenAI publie douze manuscrits de mathématiques",
+      "text": [
+        "OpenAI a publié le 12 décembre douze nouveaux manuscrits de recherche mathématique. Ils proposent des preuves pour plusieurs conjectures célèbres, dont une version étendue de l'hypothèse de Riemann, la conjecture abc et la conjecture de Schanuel (The Neuron).",
+        "Selon The Neuron, le mathématicien Michael Rubinstein (Université de Waterloo) a vérifié la preuve formelle de l'hypothèse étendue : ses 1 083 fichiers compilent sans erreur dans un vérificateur de preuves."
+      ],
+      "why": "Il s'agit de preuves proposées : la communauté mathématique doit encore les examiner, et une preuve formelle vérifiée par ordinateur ne dit pas à elle seule si l'énoncé formalisé correspond exactement au problème. Si elles tiennent, l'IA passerait du rôle d'assistant à celui d'auteur de résultats majeurs.",
+      "sources": ["The Neuron (web)"],
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
+    },
+    {
+      "eyebrow": "Code",
+      "title": "Nvidia fait réécrire des bibliothèques par des agents",
+      "text": [
+        "Nvidia a présenté Nanolize, une méthode expérimentale où des agents d'IA réécrivent entièrement des bibliothèques logicielles. Sur neuf dépôts open source, la taille du code baisse en moyenne de 45,3 % (mesurée en tokens) (The Neuron).",
+        "Sur une bibliothèque de vision, les agents de code consomment ensuite 36,5 % de tokens en moins pour travailler dessus. La méthode est décrite dans un article arXiv (2612.10354) (The Neuron)."
+      ],
+      "why": "Un code plus court coûte moins cher à lire et à modifier pour un agent, puisque les modèles facturent au token. C'est la même idée que l'extension ponytail présentée hier : moins de code, moins de dépenses et moins d'erreurs.",
+      "sources": ["The Neuron (web)"],
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
+    },
+    {
+      "eyebrow": "Sécurité",
+      "title": "orjson : des failles critiques sans correctif",
+      "text": [
+        "Trail of Bits et un chercheur d'OpenAI ont rendu publiques des failles critiques dans orjson, une bibliothèque Python de lecture et d'écriture du JSON. Elles touchent la version 3.13.0, toutes les 3.12 et 3.11, et au moins jusqu'à la 3.10.6 ; aucune version corrigée n'existe (Trail of Bits).",
+        "Les risques : exécution de code à distance en traitant des données non fiables, ou falsification des données lues. orjson est téléchargé environ 8 millions de fois par jour et utilisé par environ 20 000 paquets (Trail of Bits)."
+      ],
+      "why": "Revenir à une ancienne version ne protège pas. Trail of Bits conseille de passer au module json standard de Python ou à jiter, ou, à défaut, à son fork temporaire meteorjson, maintenu jusqu'au 31 mai 2027. Simon Willison a relayé l'alerte.",
+      "sources": ["Trail of Bits (web)", "Simon Willison (web)"],
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+    }
+  ],
+  "models": [
+    {"name": "GPT-6.3 Astra", "maker": "OpenAI", "date": "11 déc.", "access": "ChatGPT et Codex pour Plus, Pro, Business, Edu et Enterprise ; API (gpt-6.3-astra), avec un mode persistant jusqu'à 24 heures.", "price": "Abonnement ; API 8 $ / 40 $ par million de tokens (entrée / sortie)"},
+    {"name": "Gemini Transcribe 1 et Live 1", "maker": "Google", "date": "10 déc.", "access": "Transcription d'enregistrements ou en direct.", "price": "API"},
+    {"name": "Midjourney V9", "maker": "Midjourney", "date": "9 déc.", "access": "Nouveau modèle par défaut : prompts jusqu'à quatre fois plus longs, mode « Thinking », agrandissement à 4 096 pixels.", "price": "Abonnement Midjourney"},
+    {"name": "Molmo 3", "maker": "Ai2", "date": "3 déc.", "access": "Nouveau modèle d'Ai2, poids publiés le 3 décembre.", "price": "Gratuit (poids ouverts)"},
+    {"name": "Mistral Multimodal Embed", "maker": "Mistral AI", "date": "30 nov.", "access": "Modèle de 1,2 milliard de paramètres pour indexer et rechercher textes et images.", "price": "Gratuit (poids ouverts)"}
+  ],
+  "claudeTitle": "Outils",
+  "claude": [
+    {"k": "Claude Code", "t": "Versions 2.1.345 et 2.1.346", "d": "claude mcp get masque désormais les secrets ; les résultats d'outils de plus de 50 000 caractères sont enregistrés dans un fichier au lieu d'encombrer la conversation ; /release-notes devient /changelog ; la touche p relance un workflow arrêté dans /workflows (changelog).", "cmd": "claude update", "cmdLabel": "Terminal"},
+    {"k": "shot-scraper", "t": "Filmer ce que fait un agent sur un site", "d": "Simon Willison a ajouté à son outil la commande shot-scraper video : on décrit une suite d'actions sur une page dans un petit fichier YAML, et l'outil en fait une vidéo. Le format est pensé pour qu'un agent l'écrive lui-même après avoir lu l'aide (Simon Willison).", "cmd": "pip install shot-scraper && shot-scraper video --help", "cmdLabel": "Terminal"},
+    {"k": "Gemini", "t": "Gemini dans d'autres agents de code", "d": "Google teste jusqu'au 9 janvier 2027 l'utilisation de son abonnement AI Ultra dans des agents de code tiers (The Neuron)."}
+  ],
+  "repos": [
+    {"name": "AlexsJones/llmfit", "stars": "40,4 k", "week": "+202 aujourd'hui", "lang": "Rust", "what": "Un outil en ligne de commande qui détecte le processeur, la mémoire et la carte graphique de l'ordinateur, puis indique quels modèles d'IA peuvent y tourner en local.", "why": "Il gère les puces Apple et leur mémoire unifiée, compare des centaines de modèles et peut mesurer la vitesse réelle d'un modèle sur sa machine (README). Utile avant de télécharger un modèle de plusieurs gigaoctets. Licence MIT.", "cmd": "brew install llmfit"},
+    {"name": "stablyai/orca", "stars": "181,3 k", "week": "En tendance cette semaine", "lang": "TypeScript", "what": "Une application pour faire tourner plusieurs agents de code en parallèle (Claude Code, Codex et d'autres) avec ses propres abonnements.", "why": "Disponible sur ordinateur et mobile, elle permet de suivre et piloter plusieurs tâches à la fois, en local ou à distance (README). Licence MIT.", "cmd": "brew install --cask stablyai/orca/orca"},
+    {"name": "simonw/shot-scraper", "stars": "2,6 k", "week": "Mise à jour le 13 déc.", "lang": "Python", "what": "Un outil en ligne de commande pour faire des captures d'écran automatiques de pages web et, désormais, enregistrer des vidéos d'actions.", "why": "Pratique pour vérifier qu'un site s'affiche bien après une modification, ou pour garder une trace de ce qu'un agent a fait. Licence Apache 2.0.", "cmd": "pip install shot-scraper"}
+  ],
+  "labo": {
+    "meta": "10 minutes · utile si tu as des projets en Python",
+    "title": "Vérifier que tes projets n'utilisent pas orjson",
+    "goal": "S'assurer qu'aucun de tes projets ne dépend d'une bibliothèque touchée par des failles critiques non corrigées, et la remplacer si besoin.",
+    "steps": [
+      {"t": "Regarde si orjson est installé", "d": "Si la commande répond « not found », il n'est pas installé dans ce Python.", "cmd": "python3 -m pip show orjson"},
+      {"t": "Demande une vérification à Claude Code", "d": "Il cherche aussi les dépendances indirectes, que l'on ne voit pas en lisant le code.", "cmd": "Cherche dans mes projets de ~/Downloads et ~/Documents toute dépendance à orjson (requirements, pyproject, imports, dépendances indirectes). Pour chaque projet touché, remplace orjson par le module json standard de Python, vérifie que tout fonctionne encore et montre-moi un résumé des changements."},
+      {"t": "Si un projet utilise uv", "d": "Cette commande, conseillée par Trail of Bits, montre quel paquet installe orjson.", "cmd": "uv tree --frozen --invert --package orjson"}
+    ]
+  },
+  "briefs": [
+    ["Politique", "Le sénateur américain Tom Cotton propose de favoriser les modèles d'IA ouverts américains plutôt que chinois, avec l'appui du secrétaire au Commerce Howard Lutnick (The Neuron)."],
+    ["Cybersécurité", "Un mémorandum présidentiel du 11 décembre donne 30 jours aux agences fédérales américaines pour inventorier leurs systèmes et 90 jours pour les évaluer (The Neuron)."],
+    ["Quantique", "Google annonce son premier client commercial en informatique quantique : le MIT, avec une installation en 2027 et un laboratoire ouvert en 2028 (The Neuron)."],
+    ["Finance", "Les prêts garantis par des puces d'IA dépassent 200 Md$, selon le FT ; le plus gros montage est celui d'Anthropic, de 63 Md$ (Startup Fortune)."],
+    ["Matériel", "Les prix des ordinateurs grimpent de 10,5 % sur un an aux États-Unis, car les fabricants réservent leur mémoire aux serveurs d'IA (PYMNTS)."]
+  ],
+  "sources": [
+    ["The Neuron", "web, 14 et 11 déc.", "Manuscrits d'OpenAI, Nanolize, Cotton, mémorandum cyber, Google quantique, pilote Gemini"],
+    ["Trail of Bits", "web, 10 déc.", "Failles d'orjson, versions touchées, recommandations"],
+    ["Simon Willison", "web, 11 et 13 déc.", "Alerte orjson, commande shot-scraper video"],
+    ["Claude Code", "web, changelog", "Versions 2.1.345 et 2.1.346"],
+    ["OpenAI", "web, 11 déc.", "Disponibilité et tarifs de GPT-6.3 Astra"],
+    ["Mistral AI", "web, 30 nov.", "Mistral Multimodal Embed"],
+    ["GitHub", "web, 14 déc.", "llmfit, orca, shot-scraper"],
+    ["PYMNTS", "web, 13 déc.", "Prix des ordinateurs"],
+    ["Startup Fortune", "web, 13 déc.", "Dette gagée sur des puces"]
+  ]
+}
+}
