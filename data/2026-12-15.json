@@ -1,0 +1,1234 @@
+{
+ "date": "2026-12-15",
+ "label": "Mardi 15 décembre 2026",
+ "period": "14 au 15 décembre",
+ "sourcesCount": 3,
+ "countLabel": "3 newsletters + 11 sources web",
+ "hero": {
+  "img": "img/2026-12-15/g20.jpg",
+  "alt": "Vladimir Poutine apparaît sur un écran, à côté d'un panneau « G20 Miami 2026 »",
+  "credit": "via CBC News",
+  "eyebrow": "À la une",
+  "title": "Au G20, Poutine parle en vidéo et nie l'invasion",
+  "lede": "Pour la première fois depuis 2021, Vladimir Poutine s'est adressé au G20, par vidéo depuis Moscou. Il s'est dit prêt à travailler « avec l'Europe » à la paix en Ukraine, tout en affirmant que l'invasion de 2022 n'en était « pas une » et en contestant la légitimité du gouvernement de Kyiv. Plusieurs dirigeants, dont Emmanuel Macron et Friedrich Merz, l'ont condamné."
+ },
+ "brief": [
+  [
+   "G20",
+   "Vladimir Poutine a parlé au sommet de Miami par vidéo ; il nie avoir envahi l'Ukraine. Donald Trump annonce un troisième cessez-le-feu temporaire pour Noël (FT Newswrap, ABC)."
+  ],
+  [
+   "Chine",
+   "Xi Jinping prévient l'UE : réduire les risques ne doit pas vouloir dire « dé-siniser » son commerce. Sa part du PIB mondial serait tombée de 19 % en 2021 à environ 17 % (FT Newswrap, FT Opinion)."
+  ],
+  [
+   "Bourse",
+   "Nvidia et Micron devraient apporter près de la moitié de la hausse des bénéfices du S&P 500 en 2027 : « 2027 dépend des bénéfices, et les bénéfices des puces » (FT Newswrap, TIKR)."
+  ],
+  [
+   "Travail",
+   "La Commission européenne présente aujourd'hui son projet de « Quality Jobs Act » : un licenciement ne pourrait plus être décidé par un algorithme (NBS, Euronews)."
+  ],
+  [
+   "Serbie",
+   "L'explosion de l'usine d'armement de Baric a fait au moins 11 morts et plus de 1 700 blessés ; l'UE demande d'examiner la piste d'un « terrorisme » d'État (FT Newswrap, Al Jazeera)."
+  ]
+ ],
+ "figures": [
+  {
+   "v": "17 %",
+   "l": "part estimée de la Chine dans le PIB mondial en 2026, contre 19 % au pic de 2021 (FT Opinion)",
+   "dir": "down"
+  },
+  {
+   "v": "≈ 50 %",
+   "l": "part de Nvidia et Micron dans la hausse attendue des bénéfices du S&P 500 en 2027 (JPMorgan, via le FT)",
+   "dir": "up"
+  },
+  {
+   "v": "83 %",
+   "l": "part de l'IA dans les dollars investis dans les start-up en 2026, contre 29 % en 2020 (PitchBook, via NBS)",
+   "dir": "up"
+  },
+  {
+   "v": "59 %",
+   "l": "part des embauches issues d'une candidature en ligne en 2026, contre 72 % en 2023 (NBS)",
+   "dir": "down"
+  }
+ ],
+ "themes": [
+  {
+   "title": "G20 de Miami : la guerre s'invite",
+   "stories": [
+    {
+     "eyebrow": "Ukraine",
+     "title": "Poutine plaide sa cause, les dirigeants répliquent",
+     "text": [
+      "Vladimir Poutine s'est adressé au G20 pour la première fois depuis 2021, par vidéo. Il s'est dit prêt à travailler « avec l'Europe » à un accord de paix, mais a mis en doute la légitimité du gouvernement ukrainien (FT Newswrap).",
+      "Selon ABC, il a soutenu que l'invasion de 2022 n'était « pas, en fait, une invasion », a remercié Donald Trump pour sa contribution à la paix et dénoncé les sanctions européennes. Anthony Albanese lui a répondu qu'il pouvait arrêter la guerre « demain » en respectant le droit international."
+     ],
+     "why": "Emmanuel Macron, Friedrich Merz, Giorgia Meloni, Mark Carney et Andy Burnham ont aussi condamné Moscou (ABC). L'Ukraine, qui n'est pas membre du G20, n'était pas invitée. Trump a annoncé un troisième cessez-le-feu temporaire pour Noël, après deux trêves brèves la semaine passée (ABC).",
+     "rep": 1,
+     "sources": [
+      "FT Newswrap",
+      "ABC (web)",
+      "CBC (web)"
+     ],
+     "url": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870",
+     "more": [
+      "<b>Le G20 et la Russie.</b> La Russie reste membre du G20 : le forum fonctionne par consensus, ce qui rend toute condamnation commune difficile.",
+      "<b>Le sommet.</b> Trump a aussi invité les dirigeants de 15 pays non membres (ABC)."
+     ],
+     "prog": "Gouvernance mondiale, multilatéralisme et conflits"
+    },
+    {
+     "img": "img/2026-12-15/trump.jpg",
+     "alt": "Donald Trump répond aux journalistes devant la Maison-Blanche, les bras écartés",
+     "credit": "AFP, via Al Jazeera",
+     "eyebrow": "Chine",
+     "title": "Xi prévient l'Europe, Trump prolonge la trêve",
+     "text": [
+      "Xi Jinping a averti les dirigeants européens que « réduire les risques » face à la Chine ne devait pas vouloir dire « dé-siniser » leur commerce. Ce sont ses premiers mots depuis que Bruxelles a annoncé la semaine dernière de nouvelles mesures de diversification et de défense (FT Newswrap).",
+      "Côté américain, Donald Trump a promis le 10 décembre de prolonger la trêve commerciale avec la Chine, qui expire le 10 janvier, en ajoutant que Pékin achèterait plus de soja (Al Jazeera). Xi est à Miami jusqu'au 16 décembre."
+     ],
+     "why": "L'Europe est prise entre deux feux : elle veut dépendre moins de la Chine (terres rares, batteries), mais Pékin menace de répliquer. Le « de-risking » européen consiste à réduire les dépendances critiques sans couper les échanges, à la différence d'un découplage.",
+     "rep": 1,
+     "sources": [
+      "FT Newswrap",
+      "Al Jazeera (web)"
+     ],
+     "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+     "more": [
+      "<b>De-risking ou découplage.</b> Le premier vise des secteurs sensibles ; le second voudrait séparer les deux économies, au prix de coûts élevés.",
+      "<b>La trêve.</b> La dernière prolongation, en septembre, ne valait que deux mois (Al Jazeera)."
+     ],
+     "prog": "Rivalités commerciales, protectionnisme, relations UE-Chine"
+    }
+   ]
+  },
+  {
+   "title": "Chine et Iran : des puissances qui déçoivent",
+   "stories": [
+    {
+     "img": "img/2026-12-15/chine.jpg",
+     "alt": "Un investisseur se tient le visage devant un tableau de cotations rouge, à Pékin",
+     "credit": "Reuters, via The Star",
+     "eyebrow": "Économie",
+     "title": "La Chine déçoit même les pessimistes",
+     "text": [
+      "Pour Ruchir Sharma, la Chine a cette année déçu même ceux qui doutaient d'elle. Malgré sa puissance technologique et exportatrice, un fort ralentissement intérieur a fait reculer sa part du PIB mondial de 19 % en 2021 à environ 17 % en 2026. C'est aussi le grand marché boursier le moins performant de l'année (FT Opinion).",
+      "Selon Reuters, les actions chinoises étaient début novembre en marché baissier, avec près de 3 000 Md$ de valeur effacée. Depuis 2021, seule la Russie, sous sanctions, a fait pire parmi les grands marchés (The Star)."
+     ],
+     "why": "Sharma cite une population active qui diminue et un État qui s'endette pour tenir des objectifs de croissance irréalistes. La Chine n'est plus, écrit-il, un marché décevant au sein d'un miracle économique : l'économie elle-même déçoit, et les investisseurs étrangers s'en détournent (FT Opinion).",
+     "rep": 1,
+     "sources": [
+      "FT Opinion",
+      "The Star (web)"
+     ],
+     "url": "https://www.thestar.com.my/business/business-news/2026/11/06/investors-count-the-costas-market-unravels",
+     "more": [
+      "<b>Le point de Lewis.</b> Quand la main-d'œuvre venue des campagnes se tarit, la croissance par accumulation ralentit.",
+      "<b>Exclue du rallye de l'IA.</b> Les Bourses de Séoul, Taipei et Tokyo profitent de l'IA ; Pékin beaucoup moins (Asia Times)."
+     ],
+     "prog": "Croissance et développement, trajectoires des pays émergents"
+    },
+    {
+     "img": "img/2026-12-15/ormuz.jpg",
+     "alt": "Un enfant à vélo sur une plage regarde des navires au large, dans le golfe d'Oman",
+     "credit": "AP, via Al Jazeera",
+     "eyebrow": "Moyen-Orient",
+     "title": "L'Iran frappe plus loin, mais perd ses alliés",
+     "text": [
+      "L'Iran a étendu ses attaques contre les navires au-delà du détroit d'Ormuz, ce qui oblige les armateurs à revoir le système de navettes mis en place pour les cargaisons du Golfe (FT Newswrap). Entre le 4 et le 6 décembre, cinq navires ont été visés au large des Émirats, près du port de Fujaïrah (Al Jazeera).",
+      "Dans le même temps, Téhéran perd le contrôle de ses relais régionaux : de l'Irak au Liban, l'« axe de la résistance » vacille, et les Houthis n'obéissent plus aux ordres, selon Vali Nasr (FT Opinion)."
+     ],
+     "why": "L'OMI a recensé 155 incidents visant des navires dans la région depuis le début de la guerre entre les États-Unis et l'Iran (Al Jazeera). Les grands producteurs du Golfe ont pourtant retrouvé en novembre leur niveau de production d'avant-guerre (FT Newswrap).",
+     "rep": 2,
+     "sources": [
+      "FT Newswrap",
+      "FT Opinion",
+      "Al Jazeera (web)"
+     ],
+     "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war",
+     "more": [
+      "<b>Le détroit d'Ormuz.</b> Point de passage d'une grande partie du pétrole et du GNL exportés par le Golfe.",
+      "<b>Fujaïrah.</b> Ce port permet aux Émirats d'exporter sans passer par le détroit : le viser, c'est fermer la voie de contournement."
+     ],
+     "prog": "Matières premières, énergie et géopolitique"
+    }
+   ]
+  },
+  {
+   "title": "IA : la Bourse suspendue aux puces",
+   "stories": [
+    {
+     "eyebrow": "Marchés",
+     "title": "Deux entreprises pour la moitié des profits en plus",
+     "text": [
+      "Selon une analyse de JPMorgan citée par le FT, Nvidia et Micron devraient apporter près de la moitié de la hausse des bénéfices du S&P 500 en 2027. « Deux entreprises sur 500 » : un analyste juge cela « risqué, inquiétant » (FT Newswrap).",
+      "Charles Schwab arrive à une estimation proche. Pour Nvidia, le bénéfice par action attendu passe de 9,65 $ à 16,61 $, soit +72 % ; Micron publiera ses résultats le 17 décembre (TIKR)."
+     ],
+     "why": "Wall Street attend pourtant une hausse à deux chiffres des actions américaines en 2027 (FT Newswrap). Certains investisseurs comparent la situation aux bulles internet et des subprimes. Quand un indice dépend de si peu d'entreprises, une mauvaise nouvelle sur l'une d'elles pèse sur tout le marché.",
+     "rep": 1,
+     "sources": [
+      "FT Newswrap",
+      "TIKR (web)"
+     ],
+     "url": "https://www.tikr.com/blog/80-percent-of-it-is-tech-the-sp-500s-2027-earnings-hinge-on-nvidia-and-micron",
+     "more": [
+      "<b>La concentration.</b> Un indice « diversifié » peut en réalité reposer sur un seul pari : celui de l'IA.",
+      "<b>Les banques reculent.</b> Les prêts gagés sur des puces dépassent 200 Md$ ; après la victoire des démocrates aux élections de mi-mandat, les prêteurs commencent à revendre cette dette (FT Newswrap)."
+     ],
+     "prog": "Marchés financiers, bulles et instabilité financière"
+    },
+    {
+     "eyebrow": "Capital-risque",
+     "title": "L'IA capte 83 % de l'argent des start-up",
+     "text": [
+      "Selon PitchBook, l'IA a reçu 83 % des dollars investis dans les start-up en 2026, contre 29 % en 2020. Elle ne représente pourtant que 45 % des opérations : une levée moyenne atteint 120 M$ dans l'IA, contre 19 M$ ailleurs (NBS).",
+      "Les autres secteurs ne sont pas tous à sec : l'énergie a déjà reçu 8,6 Md$ en neuf mois, plus que sur toute l'année 2025 (NBS)."
+     ],
+     "why": "L'argent suit les rendements espérés, mais une telle concentration rend tout l'écosystème dépendant d'un seul thème. Si les attentes sur l'IA se retournent, les financements peuvent se tarir d'un coup.",
+     "rep": 1,
+     "sources": [
+      "The Next Big Sh*t"
+     ],
+     "more": [
+      "<b>Le capital-risque.</b> Il finance des jeunes entreprises risquées en échange d'une part de leur capital, en misant sur quelques très gros succès."
+     ]
+    },
+    {
+     "eyebrow": "Médias",
+     "title": "Reuters se fait payer par les IA",
+     "text": [
+      "L'agence Reuters a encaissé environ 19 M$ de licences accordées à des entreprises d'IA au troisième trimestre 2026, notamment Meta, Microsoft et Amazon. Sa croissance atteint 12 %, contre 7 % sans ces contrats ponctuels (NBS, Crypto Briefing)."
+     ],
+     "why": "Les modèles d'IA ont besoin d'informations fiables et récentes : les médias peuvent les vendre. Mais ces revenus sont des contrats ponctuels, pas des abonnements, ce qui les rend fragiles (Crypto Briefing).",
+     "rep": 1,
+     "sources": [
+      "The Next Big Sh*t",
+      "Crypto Briefing (web)"
+     ],
+     "url": "https://cryptobriefing.com/thomson-reuters-raises-guidance-ai-growth/"
+    }
+   ]
+  },
+  {
+   "title": "Travail : l'IA change les règles",
+   "stories": [
+    {
+     "eyebrow": "Europe",
+     "title": "Bruxelles veut interdire le licenciement par algorithme",
+     "text": [
+      "La Commission européenne présente aujourd'hui son projet de « Quality Jobs Act ». Selon une version obtenue par Euronews, toute décision de licenciement devrait être prise par un humain. Le texte interdirait aussi le suivi des émotions et l'identification biométrique des salariés, sauf pour la santé et la sécurité.",
+      "Il créerait un droit à la déconnexion dans toute l'UE, qui n'existe aujourd'hui que dans 13 États membres. Un employeur devrait corriger tout de suite un algorithme défaillant et indemniser les salariés touchés (Euronews)."
+     ],
+     "why": "C'est une directive : chaque pays devra la transposer dans son droit. Le RGPD protège déjà contre les décisions entièrement automatisées, mais le texte va plus loin pour le monde du travail. Les syndicats européens demandent pourtant de le retravailler (Next.ink).",
+     "rep": 1,
+     "sources": [
+      "The Next Big Sh*t",
+      "Euronews (web)"
+     ],
+     "url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
+     "more": [
+      "<b>Directive ou règlement.</b> Le règlement s'applique directement ; la directive fixe un objectif que chaque État atteint à sa manière.",
+      "<b>Le management algorithmique.</b> Des logiciels attribuent déjà des tâches et notent les salariés, notamment dans les plateformes de livraison."
+     ],
+     "prog": "Marché du travail, droit social européen et transformations du travail"
+    },
+    {
+     "eyebrow": "Recrutement",
+     "title": "Le retour du piston",
+     "text": [
+      "Avec l'IA, les candidatures explosent : près de trois fois plus par offre qu'il y a quelques années. 40 % des nouvelles descriptions d'expérience sur LinkedIn aux États-Unis seraient générées par IA, et 75 % des recruteurs disent avoir plus de mal à trouver les bons profils (NBS).",
+      "Résultat : la part des embauches issues d'une candidature en ligne est passée de 72 % à 59 % entre 2023 et 2026, au profit des recommandations et des recruteurs (NBS)."
+     ],
+     "why": "Quand un CV ne dit plus rien de fiable, l'employeur cherche d'autres signaux : le réseau, la recommandation. C'est un problème classique d'information imparfaite, qui risque de favoriser ceux qui ont déjà des contacts.",
+     "rep": 1,
+     "sources": [
+      "The Next Big Sh*t"
+     ],
+     "more": [
+      "<b>La théorie du signal (Spence).</b> Un diplôme sert à prouver ses qualités ; si le signal devient trop facile à produire, il perd sa valeur.",
+      "<b>La force des liens faibles (Granovetter).</b> On trouve souvent un emploi grâce à de simples connaissances plutôt qu'à des proches."
+     ],
+     "prog": "Chômage, appariement sur le marché du travail, inégalités"
+    }
+   ]
+  },
+  {
+   "title": "Europe : industrie et sécurité",
+   "stories": [
+    {
+     "img": "img/2026-12-15/serbie.jpg",
+     "alt": "Vue aérienne de l'usine d'explosifs de Baric en flammes, sous un nuage de fumée",
+     "credit": "Reuters, via Al Jazeera",
+     "eyebrow": "Serbie",
+     "title": "L'usine d'armement de Baric détruite",
+     "text": [
+      "Samedi vers 3 h 30, des explosions ont détruit l'usine d'explosifs Prva Iskra, à Baric, au sud-ouest de Belgrade : au moins 11 morts, dont un pompier, et plus de 1 700 blessés. La ville d'environ 6 000 habitants a été évacuée (Al Jazeera).",
+      "La commissaire européenne à la défense estime que la Serbie devrait examiner si les explosions relèvent d'un « terrorisme » soutenu par un État (FT Newswrap). Le ministre serbe de la Défense n'exclut pas le sabotage, sans preuve publique à ce stade (Al Jazeera)."
+     ],
+     "why": "Le FT parle d'au moins 14 morts. L'usine produit pour la défense alors que la demande de munitions explose en Europe. Le même jour, le Royaume-Uni a dit que des espions russes avaient attaqué son secteur de l'énergie cet été (FT Newswrap).",
+     "rep": 1,
+     "sources": [
+      "FT Newswrap",
+      "Al Jazeera (web)"
+     ],
+     "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications",
+     "more": [
+      "<b>La guerre hybride.</b> Sabotages, cyberattaques et désinformation : des attaques sous le seuil de la guerre ouverte, difficiles à attribuer."
+     ],
+     "prog": "Géopolitique européenne, défense et souveraineté"
+    },
+    {
+     "eyebrow": "Énergie",
+     "title": "BP quitte la mer du Nord britannique",
+     "text": [
+      "BP a vendu l'essentiel de ses actifs pétroliers et gaziers de la mer du Nord pour 3,6 Md$, mettant fin à plus de 60 ans d'activité au Royaume-Uni (FT Newswrap).",
+      "Le groupe avait lancé la vente en 2026 ; le portefeuille comprenait notamment des parts dans les champs de Clair et Schiehallion, avec jusqu'à 3 Md$ de coûts de démantèlement prévus (Offshore Magazine)."
+     ],
+     "why": "Les grands groupes partent d'un bassin vieillissant et lourdement taxé, laissant la place à de plus petits acteurs. Pour le Royaume-Uni, cela pose la question des recettes fiscales, des emplois et de la sécurité d'approvisionnement (FT Newswrap).",
+     "rep": 1,
+     "sources": [
+      "FT Newswrap",
+      "Offshore Magazine (web)"
+     ],
+     "url": "https://www.offshore-mag.com/regional-reports/north-sea-europe/news/55395021/bp-launches-sale-of-uk-north-sea-business-as-portfolio-focus-shifts-elsewhere",
+     "more": [
+      "<b>Le démantèlement.</b> Fermer une plateforme coûte cher : l'acheteur reprend aussi cette charge future."
+     ],
+     "prog": "Énergie, transition et politique industrielle"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  [
+   "Japon",
+   "Les grands industriels japonais n'ont jamais été aussi optimistes depuis plus de trente ans, portés par le boom mondial de l'investissement dans l'IA (FT Newswrap)."
+  ],
+  [
+   "Royaume-Uni",
+   "Le taux d'emprunt à 10 ans est passé sous 5 % pour la première fois depuis août : la baisse du pétrole et des salaires rend moins probable une deuxième hausse de taux d'affilée (FT Newswrap)."
+  ],
+  [
+   "États-Unis",
+   "Faute de loi fédérale, les États américains ont voté 181 lois sur l'IA cette année, signe d'une inquiétude croissante du public (FT Newswrap)."
+  ],
+  [
+   "Disney",
+   "Les joueurs dépensent environ 4 Md$ par an dans les jeux qui utilisent ses personnages. Le groupe a investi 1,5 Md$ dans Epic Games ; Roblox a vendu pour 6,8 Md$ en 2025, +55 % (NBS)."
+  ],
+  [
+   "Cinéma",
+   "Le français Mediawan discute d'un rapprochement avec Lionsgate (Hunger Games, John Wick), avec 2 Md$ apportés en argent. Rien n'est signé (NBS)."
+  ],
+  [
+   "Concurrence",
+   "Le régulateur britannique a bloqué une fusion de 2 Md£ entre Netomnia et Nexfibre, qui aurait selon lui affaibli la concurrence dans le haut débit (FT Newswrap)."
+  ],
+  [
+   "Consommation",
+   "88 % des 13-39 ans interrogés ont déjà acheté un jouet pour eux-mêmes ; 49 % de la génération Z prévoient de s'offrir un cadeau à Noël, contre 18 % des baby-boomers (Deloitte, via NBS)."
+  ]
+ ],
+ "good": "Les hippocampes sont revenus dans le golfe de Naples, absents de ces eaux depuis des décennies : ils ont été observés dans les herbiers de posidonie replantés depuis 2023 dans l'aire marine protégée de la Gaiola. La preuve qu'un coup de pouce ciblé suffit parfois à la nature (FT Newswrap, GreenMe).",
+ "map": {
+  "start": "ia",
+  "nodes": [
+   {
+    "id": "ia",
+    "x": 100,
+    "y": 34,
+    "l": [
+     "Boom de l'IA",
+     "et des puces"
+    ],
+    "t": "Le moteur",
+    "d": "Les investissements dans l'IA tirent les marchés et l'industrie, du Japon aux États-Unis."
+   },
+   {
+    "id": "g20",
+    "x": 300,
+    "y": 34,
+    "l": [
+     "G20 de Miami",
+     "Poutine en vidéo"
+    ],
+    "t": "Le sommet",
+    "d": "Poutine nie l'invasion ; plusieurs dirigeants le condamnent (ABC)."
+   },
+   {
+    "id": "bourse",
+    "x": 100,
+    "y": 122,
+    "l": [
+     "Nvidia et Micron",
+     "≈ 50 % des gains"
+    ],
+    "t": "La concentration",
+    "d": "Près de la moitié de la hausse des bénéfices du S&P 500 en 2027 (FT)."
+   },
+   {
+    "id": "chine",
+    "x": 300,
+    "y": 122,
+    "l": [
+     "Chine à l'écart",
+     "du rallye de l'IA"
+    ],
+    "t": "Le contraste",
+    "d": "Part du PIB mondial ramenée à 17 % ; Bourse en berne (FT Opinion)."
+   },
+   {
+    "id": "dette",
+    "x": 100,
+    "y": 210,
+    "l": [
+     "Banques prudentes",
+     "sur la dette IA"
+    ],
+    "t": "Le risque",
+    "d": "Plus de 200 Md$ de prêts gagés sur des puces ; les prêteurs revendent (FT)."
+   },
+   {
+    "id": "xi",
+    "x": 300,
+    "y": 210,
+    "l": [
+     "Xi met en garde",
+     "l'Europe"
+    ],
+    "t": "La riposte",
+    "d": "« Réduire les risques » ne doit pas vouloir dire « dé-siniser » (FT)."
+   },
+   {
+    "id": "emploi",
+    "x": 200,
+    "y": 298,
+    "l": [
+     "Candidatures x3,",
+     "CV moins fiables"
+    ],
+    "t": "Le travail",
+    "d": "Les embauches par candidature en ligne tombent à 59 % (NBS)."
+   },
+   {
+    "id": "ue",
+    "x": 200,
+    "y": 386,
+    "l": [
+     "Bruxelles encadre",
+     "l'IA au travail"
+    ],
+    "t": "La règle",
+    "d": "Projet de Quality Jobs Act présenté le 15 décembre (Euronews)."
+   }
+  ],
+  "edges": [
+   [
+    "ia",
+    "bourse"
+   ],
+   [
+    "bourse",
+    "dette"
+   ],
+   [
+    "ia",
+    "chine"
+   ],
+   [
+    "chine",
+    "xi"
+   ],
+   [
+    "g20",
+    "xi"
+   ],
+   [
+    "ia",
+    "emploi"
+   ],
+   [
+    "emploi",
+    "ue"
+   ]
+  ]
+ },
+ "dossiers": [
+  {
+   "eyebrow": "Croissance",
+   "title": "La Chine, la fin d'un miracle ?",
+   "q": "Pendant trente ans, la Chine a grandi d'environ 10 % par an. Aujourd'hui, sa part du PIB mondial recule et ses marchés déçoivent. Le modèle chinois a-t-il atteint ses limites ?",
+   "steps": [
+    [
+     "Moins de travailleurs",
+     "La population active diminue.",
+     "La croissance chinoise reposait sur l'arrivée massive de travailleurs venus des campagnes ; ce réservoir s'épuise (FT Opinion)."
+    ],
+    [
+     "Une croissance par la dette",
+     "L'État fixe des objectifs élevés.",
+     "Pour les tenir, les autorités et les collectivités s'endettent, souvent pour des investissements de moins en moins rentables (FT Opinion)."
+    ],
+    [
+     "Une demande intérieure faible",
+     "Les ménages consomment peu.",
+     "Le ralentissement intérieur pèse, alors même que les exportations et la technologie restent puissantes (FT Opinion)."
+    ],
+    [
+     "La sanction des marchés",
+     "Les investisseurs se retirent.",
+     "Près de 3 000 Md$ de valeur boursière effacée (Reuters, via The Star) ; plus grand marché le moins performant de l'année (FT Opinion)."
+    ],
+    [
+     "Le recul relatif",
+     "Le poids mondial baisse.",
+     "De 19 % du PIB mondial en 2021 à environ 17 % en 2026 (FT Opinion)."
+    ]
+   ],
+   "split": [
+    [
+     "Oui, un plafond structurel",
+     "Démographie, dette et rendements décroissants de l'investissement : les moteurs du rattrapage s'épuisent, comme au Japon après 1990."
+    ],
+    [
+     "Non, une pause",
+     "La Chine domine des secteurs clés (batteries, véhicules électriques, exportations) ; un rééquilibrage vers la consommation pourrait relancer la croissance."
+    ]
+   ],
+   "refs": [
+    "<b>Arthur Lewis (1954).</b> Le transfert de main-d'œuvre agricole vers l'industrie porte la croissance, jusqu'au « point de Lewis ».",
+    "<b>Robert Solow (1956).</b> Les rendements décroissants du capital : sans progrès technique, la croissance par accumulation ralentit.",
+    "<b>Paul Krugman (1994).</b> « The Myth of Asia's Miracle » : une croissance tirée par les facteurs, pas par la productivité.",
+    "<b>Michael Pettis.</b> Le déséquilibre chinois vient d'une consommation des ménages trop faible."
+   ],
+   "accroche": "En 2026, la Chine a « déçu même les pessimistes » : sa part du PIB mondial est retombée à 17 % (Ruchir Sharma, FT). Le rattrapage d'une économie émergente a-t-il nécessairement une fin ?",
+   "sujets": [
+    "Les limites d'une croissance tirée par l'investissement",
+    "La démographie détermine-t-elle la croissance ?",
+    "Le rattrapage économique est-il inéluctable ?"
+   ]
+  },
+  {
+   "eyebrow": "Finance",
+   "title": "Bourse et IA : une bulle ?",
+   "q": "Deux entreprises pourraient apporter la moitié de la hausse des bénéfices du S&P 500 en 2027. Faut-il y voir une révolution technologique, ou une bulle prête à éclater ?",
+   "steps": [
+    [
+     "Une promesse technologique",
+     "L'IA attire des capitaux massifs.",
+     "83 % des dollars investis dans les start-up en 2026 vont à l'IA (PitchBook, via NBS)."
+    ],
+    [
+     "Des profits concentrés",
+     "Les fabricants de puces encaissent.",
+     "Nvidia et Micron : près de la moitié de la hausse attendue des bénéfices du S&P 500 en 2027 (FT)."
+    ],
+    [
+     "La dette s'en mêle",
+     "On emprunte en gageant des puces.",
+     "Plus de 200 Md$ de prêts garantis par des puces d'IA (FT)."
+    ],
+    [
+     "Le doute s'installe",
+     "Les banques réduisent leurs risques.",
+     "Après les élections de mi-mandat, les prêteurs revendent la dette liée aux data centers (FT)."
+    ],
+    [
+     "Le risque de retournement",
+     "Les cours anticipent des profits futurs.",
+     "Si la croissance des bénéfices déçoit, la valeur actuelle de ces profits chute, et l'indice entier avec elle."
+    ]
+   ],
+   "calc": true,
+   "split": [
+    [
+     "Une bulle",
+     "Valorisations fondées sur des profits futurs incertains, endettement croissant, comparaisons avec la bulle internet de 2000 et les subprimes de 2008."
+    ],
+    [
+     "Une révolution",
+     "Contrairement à 2000, les profits sont déjà là : le bénéfice par action de Nvidia devrait passer de 9,65 $ à 16,61 $ (TIKR). Les investisseurs paient pour une croissance réelle."
+    ]
+   ],
+   "refs": [
+    "<b>Hyman Minsky.</b> La stabilité engendre l'instabilité : l'euphorie pousse à l'endettement, jusqu'au « moment Minsky ».",
+    "<b>Charles Kindleberger.</b> Manias, Panics and Crashes : les bulles suivent souvent une innovation réelle.",
+    "<b>Robert Shiller.</b> L'« exubérance irrationnelle » : des récits contagieux font monter les prix.",
+    "<b>Eugene Fama.</b> L'hypothèse d'efficience : les prix intègrent toute l'information disponible."
+   ],
+   "accroche": "« 2027 dépend des bénéfices, et les bénéfices des puces » (un analyste cité par le FT) : peut-on encore parler de marché diversifié quand deux entreprises portent la moitié des profits attendus ?",
+   "sujets": [
+    "Les marchés financiers sont-ils efficients ?",
+    "Innovation et instabilité financière",
+    "Faut-il craindre la concentration des marchés ?"
+   ]
+  },
+  {
+   "eyebrow": "Travail",
+   "title": "Faut-il encadrer l'IA dans l'entreprise ?",
+   "q": "Les recruteurs croulent sous les candidatures écrites par IA, et des logiciels évaluent déjà les salariés. Bruxelles veut interdire le licenciement par algorithme. Faut-il réguler, au risque de freiner l'innovation ?",
+   "steps": [
+    [
+     "Les candidatures explosent",
+     "L'IA écrit les CV.",
+     "Près de trois fois plus de candidatures par offre ; 40 % des nouvelles descriptions d'expérience LinkedIn aux États-Unis générées par IA (NBS)."
+    ],
+    [
+     "Le signal se brouille",
+     "Les recruteurs ne trient plus.",
+     "75 % disent avoir plus de mal à trouver les bons profils (NBS)."
+    ],
+    [
+     "Le réseau reprend la main",
+     "Recommandations et chasseurs de têtes.",
+     "Les embauches par candidature en ligne passent de 72 % à 59 % entre 2023 et 2026 (NBS)."
+    ],
+    [
+     "L'algorithme décide",
+     "Gestion automatisée des salariés.",
+     "Attribution des tâches, notation, voire sanctions par logiciel."
+    ],
+    [
+     "La réponse européenne",
+     "Un humain pour licencier.",
+     "Le Quality Jobs Act interdirait le licenciement par algorithme et créerait un droit à la déconnexion européen (Euronews)."
+    ]
+   ],
+   "split": [
+    [
+     "Pour la régulation",
+     "Protéger les salariés face à l'asymétrie de pouvoir, garantir des recours et la transparence ; l'Europe peut fixer la norme mondiale."
+    ],
+    [
+     "Contre",
+     "Coûts de conformité pour les entreprises, risque de retard technologique face aux États-Unis ; le RGPD protège déjà contre les décisions entièrement automatisées."
+    ]
+   ],
+   "refs": [
+    "<b>Michael Spence (1973).</b> Le signal sur le marché du travail : un diplôme ou un CV sert à révéler ses qualités.",
+    "<b>Mark Granovetter (1973).</b> La force des liens faibles : les simples connaissances aident à trouver un emploi.",
+    "<b>Acemoglu et Restrepo.</b> L'automatisation remplace des tâches, mais peut en créer de nouvelles.",
+    "<b>Karl Polanyi.</b> Le marché doit être « réencastré » dans des règles sociales."
+   ],
+   "accroche": "Le 15 décembre 2026, Bruxelles propose qu'aucun licenciement ne puisse être décidé par un algorithme : l'innovation technologique doit-elle s'arrêter aux portes du droit du travail ?",
+   "sujets": [
+    "Le progrès technique détruit-il l'emploi ?",
+    "Faut-il réguler l'innovation ?",
+    "Le marché du travail est-il un marché comme les autres ?"
+   ]
+  }
+ ],
+ "flash": [
+  [
+   "17 %",
+   "Chine dans le PIB mondial",
+   "Estimation 2026, contre 19 % en 2021 (FT Opinion)."
+  ],
+  [
+   "3 000 Md$",
+   "Bourse chinoise",
+   "Valeur effacée par le marché baissier, selon Reuters (The Star)."
+  ],
+  [
+   "≈ 50 %",
+   "Nvidia et Micron",
+   "Part de la hausse des bénéfices du S&P 500 attendue en 2027 (FT)."
+  ],
+  [
+   "83 %",
+   "IA et start-up",
+   "Part des dollars investis en 2026, contre 29 % en 2020 (PitchBook, via NBS)."
+  ],
+  [
+   "120 M$",
+   "Levée moyenne dans l'IA",
+   "Contre 19 M$ dans les autres secteurs (NBS)."
+  ],
+  [
+   "59 %",
+   "Embauches par candidature en ligne",
+   "Contre 72 % en 2023 (NBS)."
+  ],
+  [
+   "13",
+   "Droit à la déconnexion",
+   "États membres où il existe déjà ; le Quality Jobs Act l'étendrait à toute l'UE (Euronews)."
+  ],
+  [
+   "3,6 Md$",
+   "BP et la mer du Nord",
+   "Prix de la vente qui clôt plus de 60 ans d'activité au Royaume-Uni (FT)."
+  ],
+  [
+   "181",
+   "Lois sur l'IA",
+   "Votées cette année par les États américains (FT)."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Comment Vladimir Poutine a-t-il participé au G20 de Miami ?",
+   "o": [
+    "En personne, à Doral",
+    "Par vidéo",
+    "Par un communiqué écrit",
+    "Il n'a pas participé du tout"
+   ],
+   "a": 1,
+   "e": "Il s'est adressé au sommet par vidéo, une première depuis 2021 ; Sergueï Lavrov était présent sur place (FT Newswrap, ABC)."
+  },
+  {
+   "q": "Quelle part du PIB mondial la Chine représenterait-elle en 2026, selon Ruchir Sharma ?",
+   "o": [
+    "Environ 25 %",
+    "Environ 19 %",
+    "Environ 17 %",
+    "Environ 10 %"
+   ],
+   "a": 2,
+   "e": "Elle est passée d'un pic de 19 % en 2021 à environ 17 % en 2026 (FT Opinion)."
+  },
+  {
+   "q": "Quel mot Xi Jinping a-t-il utilisé pour mettre en garde l'UE ?",
+   "o": [
+    "Découplage",
+    "Dé-siniser",
+    "Protectionnisme",
+    "Souveraineté"
+   ],
+   "a": 1,
+   "e": "Selon lui, réduire les risques (de-risking) ne doit pas signifier « dé-siniser » le commerce européen (FT Newswrap)."
+  },
+  {
+   "q": "Quelles entreprises porteraient près de la moitié de la hausse des bénéfices du S&P 500 en 2027 ?",
+   "o": [
+    "Apple et Microsoft",
+    "Nvidia et Micron",
+    "Amazon et Meta",
+    "Tesla et Alphabet"
+   ],
+   "a": 1,
+   "e": "Selon une analyse de JPMorgan citée par le FT ; Charles Schwab arrive à une estimation proche (TIKR)."
+  },
+  {
+   "q": "Que prévoit le projet européen de « Quality Jobs Act » ?",
+   "o": [
+    "Interdire l'IA dans toutes les entreprises",
+    "Imposer une décision humaine pour tout licenciement",
+    "Taxer les logiciels de recrutement",
+    "Supprimer le droit à la déconnexion"
+   ],
+   "a": 1,
+   "e": "Il interdirait le licenciement par algorithme et créerait un droit à la déconnexion dans toute l'UE (Euronews)."
+  },
+  {
+   "q": "Quelle est la part des embauches issues d'une candidature en ligne en 2026 ?",
+   "o": [
+    "85 %",
+    "72 %",
+    "59 %",
+    "30 %"
+   ],
+   "a": 2,
+   "e": "Elle est passée de 72 % en 2023 à 59 % en 2026, au profit des recommandations (NBS)."
+  },
+  {
+   "q": "Quel économiste a montré l'importance des « liens faibles » pour trouver un emploi ?",
+   "o": [
+    "Michael Spence",
+    "Mark Granovetter",
+    "Hyman Minsky",
+    "Arthur Lewis"
+   ],
+   "a": 1,
+   "e": "Granovetter (1973) : les simples connaissances transmettent souvent les offres d'emploi les plus utiles."
+  },
+  {
+   "q": "Que représente la vente annoncée par BP ?",
+   "o": [
+    "Le rachat d'un concurrent américain",
+    "La sortie de la mer du Nord britannique après plus de 60 ans",
+    "L'achat de champs en Norvège",
+    "La fermeture de ses stations-service"
+   ],
+   "a": 1,
+   "e": "BP a vendu l'essentiel de ses actifs de la mer du Nord britannique pour 3,6 Md$ (FT Newswrap)."
+  }
+ ],
+ "colle": {
+  "title": "La Chine peut-elle encore rattraper les États-Unis ?",
+  "parts": [
+   [
+    "Un rattrapage spectaculaire, fondé sur l'accumulation",
+    [
+     "Exode rural et industrialisation : le modèle de Lewis",
+     "Investissement massif et exportations, puissance technologique (batteries, véhicules électriques)",
+     "Une part du PIB mondial montée jusqu'à 19 % en 2021 (FT Opinion)"
+    ]
+   ],
+   [
+    "Des moteurs qui s'essoufflent",
+    [
+     "Démographie : une population active qui diminue",
+     "Rendements décroissants (Solow) et dette publique et locale pour tenir les objectifs",
+     "Bourse en marché baissier, 3 000 Md$ effacés ; exclusion du rallye de l'IA"
+    ]
+   ],
+   [
+    "Un rattrapage possible, à condition de changer de modèle",
+    [
+     "Rééquilibrer vers la consommation des ménages (Pettis)",
+     "Gagner en productivité plutôt qu'en accumulation (Krugman)",
+     "Contexte géopolitique : trêve commerciale fragile avec Washington, de-risking européen"
+    ]
+   ]
+  ]
+ },
+ "matrix": {
+  "cols": [
+   "FT Newswrap",
+   "FT Opinion",
+   "NBS",
+   "ABC",
+   "CBC",
+   "Al Jazeera",
+   "Euronews",
+   "TIKR",
+   "Crypto Briefing",
+   "The Star",
+   "Offshore Magazine"
+  ],
+  "rows": [
+   [
+    "G20 : Poutine en vidéo",
+    [
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Iran et Ormuz",
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Xi, l'UE et la trêve",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Chine qui déçoit",
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    "Nvidia, Micron et le S&P 500",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "IA et capital-risque",
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "IA et travail (UE)",
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Explosion en Serbie",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "BP et la mer du Nord",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    "Reuters et les licences IA",
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "FT Newswrap",
+   "newsletter, lun. 14",
+   "G20 et Poutine, Xi et l'UE, dette gagée sur des puces, Nvidia et Micron, Serbie, BP, Iran, Japon, taux britanniques, hippocampes"
+  ],
+  [
+   "FT Opinion",
+   "newsletter, lun. 14",
+   "Déception chinoise (Ruchir Sharma), Iran et ses relais (Vali Nasr)"
+  ],
+  [
+   "The Next Big Sh*t",
+   "newsletter, lun. 14",
+   "Recrutement et piston, Disney et le jeu vidéo, IA et capital-risque, Reuters, Mediawan, kidults, projet européen sur l'IA au travail"
+  ],
+  [
+   "ABC",
+   "web, 15 déc.",
+   "Discours vidéo de Poutine, réactions des dirigeants, cessez-le-feu de Noël"
+  ],
+  [
+   "CBC",
+   "web, 15 déc.",
+   "Poutine au G20 (image)"
+  ],
+  [
+   "Al Jazeera",
+   "web, 4, 10 et 12 déc.",
+   "Attaques de navires près d'Ormuz, trêve commerciale Trump-Xi, explosion de Baric"
+  ],
+  [
+   "Euronews",
+   "web, 9 déc.",
+   "Contenu du projet de Quality Jobs Act"
+  ],
+  [
+   "TIKR",
+   "web, 9 déc.",
+   "Estimations de Schwab sur Nvidia et Micron, bénéfices attendus"
+  ],
+  [
+   "Crypto Briefing",
+   "web, nov.",
+   "Licences IA de Reuters et croissance de 12 %"
+  ],
+  [
+   "The Star (Reuters)",
+   "web, 6 nov.",
+   "Marché baissier chinois, 3 000 Md$ effacés"
+  ],
+  [
+   "Offshore Magazine",
+   "web, 2026",
+   "Mise en vente des actifs de BP en mer du Nord, coûts de démantèlement"
+  ],
+  [
+   "Asia Times",
+   "web, oct.",
+   "Chine à l'écart du rallye boursier de l'IA"
+  ],
+  [
+   "Next.ink",
+   "web, déc.",
+   "Réserves des syndicats européens sur le projet"
+  ],
+  [
+   "GreenMe",
+   "web, 2026",
+   "Retour des hippocampes dans l'aire marine de la Gaiola"
+  ]
+ ],
+ "ia": {
+  "toc": "OpenAI laisse ChatGPT piloter le Mac, une étude d'Anthropic mesure l'accélération de l'IA, Google lance un agent Gemini gratuit, et trois dépôts à installer.",
+  "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+  "signalTitle": "Des agents qui prennent la main",
+  "signal": [
+   {
+    "eyebrow": "Agents",
+    "title": "Skydive : ChatGPT pilote le Mac",
+    "text": [
+     "OpenAI a présenté Skydive, une interface qui permet à ChatGPT d'agir sur un Mac en temps réel, à la voix ou par écrit. Selon OpenAI, les actions sont plus de dix fois plus rapides qu'avec sa fonction actuelle d'usage de l'ordinateur (The Neuron).",
+     "L'accès est d'abord réservé aux abonnés ChatGPT Pro et Business Premium éligibles, sur macOS ; une version Windows est prévue (The Neuron)."
+    ],
+    "why": "Après les agents qui naviguent sur le web, les grands labos s'attaquent au bureau entier : ouvrir des applications, remplir des fichiers, enchaîner des tâches. Le même jour, Google a lancé un agent Gemini qui travaille en arrière-plan. La question devient celle du contrôle : ce que l'agent a le droit de faire sans demander.",
+    "sources": [
+     "The Neuron (web)"
+    ],
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
+   },
+   {
+    "img": "img/2026-12-15/amodei.jpg",
+    "alt": "Portrait en gros plan de Dario Amodei, lunettes bleues, sur fond sombre",
+    "credit": "via TIME",
+    "eyebrow": "Recherche",
+    "title": "L'IA accélérerait déjà la recherche sur l'IA",
+    "text": [
+     "Une étude publiée le 10 décembre sur le site d'Anthropic, signée notamment par les économistes Charles I. Jones, Benjamin F. Jones et Anton Korinek, estime que l'IA pourrait désormais doubler le rythme de progrès des modèles d'Anthropic (Anthropic).",
+     "Dans la majorité des 219 scénarios simulés, les capacités progressent d'ici fin 2028 deux fois plus vite qu'au cours des deux dernières années. Les auteurs préviennent que « tous nos chiffres sont incertains » et que l'étude n'engage pas Anthropic (Anthropic)."
+    ],
+    "why": "Le même jour, le magazine TIME a désigné Dario Amodei, patron d'Anthropic, personnalité de l'année 2026 (TIME). L'idée d'une IA qui accélère sa propre amélioration, longtemps théorique, entre dans les estimations chiffrées des entreprises.",
+    "sources": [
+     "Anthropic (web)",
+     "TIME (web)"
+    ],
+    "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+   },
+   {
+    "eyebrow": "Google",
+    "title": "Un agent Gemini gratuit, et Gemini 4 Live",
+    "text": [
+     "Google lance un agent Gemini capable de mener des tâches en arrière-plan, de se connecter aux applications Google et de préparer des points du matin. Il est d'abord gratuit pour les utilisateurs éligibles aux États-Unis, au Canada, en Australie et en Corée du Sud (The Neuron).",
+     "Gemini 4 Live, le mode de conversation vocale, est déployé dans plus de 190 pays et plus de 70 langues (The Neuron)."
+    ],
+    "why": "Google mise sur la gratuité et sur ses applications (Gmail, Agenda, Drive) pour imposer son agent face à Claude Duet et aux dots de ChatGPT, tous deux payants. L'Europe ne figure pas dans la première vague.",
+    "sources": [
+     "The Neuron (web)"
+    ],
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
+   }
+  ],
+  "models": [
+   {
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "maker": "DeepSeek",
+    "date": "15 déc.",
+    "access": "763 milliards de paramètres, meilleur en code et en contrôle de l'ordinateur ; web, appli, API, Hugging Face et ModelScope.",
+    "price": "Gratuit (appli, poids ouverts) ; prix API inchangés"
+   },
+   {
+    "name": "Gemini 4 Live",
+    "maker": "Google",
+    "date": "15 déc.",
+    "access": "Conversation vocale dans l'appli Gemini, plus de 190 pays et 70 langues.",
+    "price": "Appli Gemini"
+   },
+   {
+    "name": "Kling 4.5 Preview",
+    "maker": "Kuaishou",
+    "date": "15 déc.",
+    "access": "Vidéos jusqu'à 45 secondes, brouillons en 480p moins chers, rendu final en 1080p ; accès anticipé.",
+    "price": "Abonnement Kling"
+   },
+   {
+    "name": "GPT-6.3 Astra",
+    "maker": "OpenAI",
+    "date": "11 déc.",
+    "access": "ChatGPT et Codex pour les abonnés payants ; API, contexte de 1,05 million de tokens.",
+    "price": "Abonnement ; API 8 $ / 40 $ par million de tokens"
+   },
+   {
+    "name": "Molmo 3",
+    "maker": "Ai2",
+    "date": "3 déc.",
+    "access": "Modèle de vision en versions 4B et 8B ; poids, données et code publiés.",
+    "price": "Gratuit (poids ouverts)"
+   }
+  ],
+  "claudeTitle": "Outils",
+  "claude": [
+   {
+    "k": "Claude Code",
+    "t": "Version 2.1.347 : un garde-fou contre les suppressions",
+    "d": "Sur macOS, Linux et WSL, Claude Code refuse désormais de supprimer le dossier personnel, le disque entier ou un dossier système. Nouveautés aussi : /remote-control suivi d'un message active le contrôle à distance et l'envoie ; le mode plan pose plus souvent une question quand la demande est floue (changelog).",
+    "cmd": "claude update",
+    "cmdLabel": "Terminal"
+   },
+   {
+    "k": "Claude",
+    "t": "Des widgets sur l'écran d'accueil",
+    "d": "L'appli Claude propose des widgets personnalisés pour l'écran d'accueil sur iPhone, iPad et Android, en bêta pour les abonnés Pro, Max et Ultra (The Neuron)."
+   },
+   {
+    "k": "Hermes Agent",
+    "t": "La version 1.0 sort de la bêta",
+    "d": "Nous Research a publié le 8 décembre la version 1.0.0 de son agent open source : appli de bureau et appli web repensées, mises à jour environ 50 fois plus rapides et, selon l'éditeur, environ 15 % de dépenses d'API en moins grâce à la mise en cache. Le logiciel est gratuit ; la version 1.0.4 est sortie le 13 décembre (Nous Research, GitHub)."
+   }
+  ],
+  "repos": [
+   {
+    "name": "heygen-com/hyperframes",
+    "stars": "104,9 k",
+    "week": "+1 514 aujourd'hui",
+    "lang": "TypeScript",
+    "what": "Un outil open source qui transforme une page HTML, CSS et JavaScript, avec ses médias, en vidéo MP4. On peut le piloter en ligne de commande ou le confier à un agent comme Claude Code.",
+    "why": "Utile pour produire des vidéos de présentation ou des animations reproductibles à partir de code, sans logiciel de montage. Demande Node.js 22.19 ou plus et FFmpeg. Licence Apache 2.0 (README).",
+    "cmd": "npx hyperframes init my-video"
+   },
+   {
+    "name": "Genymobile/scrcpy",
+    "stars": "158 k",
+    "week": "+174 aujourd'hui",
+    "lang": "C",
+    "what": "Affiche et contrôle un téléphone Android depuis l'ordinateur, en USB ou en Wi-Fi : image, son, clavier, souris, copier-coller dans les deux sens.",
+    "why": "Aucune appli à installer sur le téléphone et pas besoin de root ; il faut activer le débogage USB. Pratique pour enregistrer l'écran ou répondre depuis l'ordinateur. Licence Apache 2.0 (README).",
+    "cmd": "brew install scrcpy"
+   },
+   {
+    "name": "Alishahryar1/free-claude-code",
+    "stars": "80,2 k",
+    "week": "+496 aujourd'hui",
+    "lang": "Python",
+    "what": "Un relais local qui permet d'utiliser Claude Code, Codex, Aider ou OpenCode avec d'autres fournisseurs de modèles, dont des modèles locaux via Ollama ou LM Studio.",
+    "why": "Permet de tester des agents de code avec des modèles gratuits ou locaux. Il faut une clé API d'un fournisseur ; les offres gratuites et leurs limites dépendent de chaque fournisseur et peuvent changer (README). Licence AGPL-3.0.",
+    "cmd": "curl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh"
+   }
+  ],
+  "briefs": [
+   [
+    "Perplexity",
+    "Son revenu annuel a été multiplié par 4,5, ses pertes de trésorerie ont baissé de 47 % et sa dernière levée la valorise 35 Md$, selon son patron Aravind Srinivas (The Neuron)."
+   ],
+   [
+    "Cloudflare",
+    "L'entreprise a signé un contrat de calcul de 7 ans d'environ 8,6 Md$ avec une société américaine non nommée (The Neuron)."
+   ],
+   [
+    "WhatsApp",
+    "L'autorité britannique de la concurrence ordonne à Meta d'ouvrir WhatsApp aux agents IA concurrents pendant son enquête (The Neuron)."
+   ],
+   [
+    "Corée du Sud",
+    "Le programme « AI for All » prévoit des agents IA gratuits pour environ 52 millions de citoyens d'ici 2030, avec 51 entreprises (The Neuron)."
+   ],
+   [
+    "Cybersécurité",
+    "Des cyberattaques menées avec l'IA ont visé la NASA, le ministère de l'Énergie et près de 80 autres agences américaines après la révélation d'une faille dans un logiciel Microsoft (The Neuron)."
+   ],
+   [
+    "Anthropic",
+    "Une enquête auprès de 490 074 utilisateurs de Claude dans 180 pays : 32 % demandent une IA plus sûre, 27 % un meilleur accès (The Neuron)."
+   ]
+  ],
+  "sources": [
+   [
+    "The Neuron",
+    "web, 14 et 15 déc.",
+    "Skydive, agent Gemini, DeepSeek, Kling, widgets Claude, Perplexity, Cloudflare, WhatsApp, Corée du Sud, cyberattaques"
+   ],
+   [
+    "Anthropic",
+    "web, 10 déc.",
+    "Étude sur l'accélération des capacités de l'IA"
+   ],
+   [
+    "TIME",
+    "web, 10 déc.",
+    "Dario Amodei personnalité de l'année"
+   ],
+   [
+    "Changelog Claude Code",
+    "web, déc.",
+    "Version 2.1.347"
+   ],
+   [
+    "Nous Research et GitHub",
+    "web, 8 et 13 déc.",
+    "Hermes Agent 1.0.0 et 1.0.4"
+   ],
+   [
+    "GitHub",
+    "web, 15 déc.",
+    "Dépôts en tendance et leurs README"
+   ]
+  ]
+ }
+}
