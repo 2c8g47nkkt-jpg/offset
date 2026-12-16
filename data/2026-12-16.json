@@ -1,0 +1,1203 @@
+{
+ "date": "2026-12-16",
+ "label": "Mercredi 16 décembre 2026",
+ "period": "15 au 16 décembre",
+ "sourcesCount": 5,
+ "countLabel": "5 newsletters + 9 sources web",
+ "hero": {
+  "img": "img/2026-12-16/buffett.jpg",
+  "alt": "Portrait de Warren Buffett, lunettes et cravate rouge, sur fond sombre",
+  "credit": "Chris Goodney/Bloomberg, via Aktionnaire",
+  "eyebrow": "À la une",
+  "title": "Le testament de Buffett : 99 % pour la philanthropie",
+  "lede": "Le testament de Warren Buffett, mort le 1er décembre à 96 ans, a été rendu public. Sa veuve reçoit 100 millions de dollars, chacun de ses trois enfants 20 millions, et chaque salarié du siège de Berkshire Hathaway au moins 100 000 dollars. Le reste, des actions Berkshire valant près de 160 milliards de dollars, ira à des œuvres caritatives : ses enfants ont huit ans pour tout distribuer."
+ },
+ "brief": [
+  [
+   "Héritage",
+   "Le testament de Warren Buffett confirme que plus de 99 % de sa fortune ira à la philanthropie ; environ 180 M$ seulement reviennent à ses proches et collaborateurs (Aktionnaire, Cosmos Finance, NBS)."
+  ],
+  [
+   "Tech",
+   "Nvidia a effacé tous les gains liés au retour de Jensen Huang ; Oracle va rembourser 13,3 Md$ à des clients après le durcissement américain des exportations de puces d'IA (Aktionnaire, myFT)."
+  ],
+  [
+   "Europe",
+   "Une majorité qualifiée d'États membres a validé le 15 décembre la conduite assistée de Tesla ; la décision de la Commission est attendue en janvier (Aktionnaire, myFT, Agence Europe)."
+  ],
+  [
+   "Autoroutes",
+   "Vinci voulait jusqu'à +61,8 % sur l'A8 pour compenser une taxe plus lourde ; l'État maintient une hausse moyenne de +2,5 % au 1er février 2027 (Aktionnaire, Cosmos Finance, JeChange)."
+  ],
+  [
+   "Dette",
+   "En 2027, la France paierait 71,9 Md€ d'intérêts, plus que le budget de l'enseignement scolaire ou de la défense (NBS, Sénat)."
+  ]
+ ],
+ "figures": [
+  {
+   "v": "71,9 Md€",
+   "l": "charge de la dette de l'État prévue en 2027, contre 58,0 Md€ dans la loi de finances 2026 (Sénat, NBS)",
+   "dir": "up"
+  },
+  {
+   "v": "−60 %",
+   "l": "recul approximatif du bitcoin depuis son record, à environ 44 000 $ (NBS, Coinpaper)",
+   "dir": "down"
+  },
+  {
+   "v": "+2,5 %",
+   "l": "hausse moyenne des péages au 1er février 2027 retenue par l'État, contre +30 % à +61 % demandés par Vinci (Cosmos Finance)",
+   "dir": "up"
+  },
+  {
+   "v": "−11 %",
+   "l": "baisse attendue des ventes de logements anciens en 2027, de 940 000 à 840 000 (BPCE, via Cosmos Finance)",
+   "dir": "down"
+  }
+ ],
+ "themes": [
+  {
+   "title": "Tech : la Bourse et Washington serrent la vis",
+   "stories": [
+    {
+     "img": "img/2026-12-16/oracle.jpg",
+     "alt": "Le logo d'Oracle vu à travers une loupe sur un écran",
+     "credit": "via myFT",
+     "eyebrow": "Puces",
+     "title": "Nvidia efface le « rebond Huang », Oracle rembourse",
+     "text": [
+      "L'action Nvidia est repassée sous son point bas du 20 novembre : elle a effacé tous les gains liés au retour de Jensen Huang, qui l'avait fait bondir de plus de 31 % en une journée il y a trois semaines (Aktionnaire). Selon NBS, sa démission avait d'abord coûté 24 % au titre en 11 jours.",
+      "Oracle va rembourser 13,3 Md$ à des clients après le durcissement des règles américaines sur l'exportation des puces d'IA (myFT). L'action avait pourtant bondi de +9,8 % à la clôture de mardi (Aktionnaire)."
+     ],
+     "why": "Les éditorialistes du FT jugent la gouvernance de Nvidia trop faible : un fondateur qui garde le contrôle rend l'entreprise dépendante d'une seule personne. Le même jour, le FT révèle que Nvidia accorde à Amazon et Meta des délais de paiement généreux pour garder ses plus gros clients (myFT). Un autre article estime que si la bulle de l'IA doit éclater, « maintenant serait un bon moment », avant que les milliers de milliards prévus soient dépensés.",
+     "rep": 3,
+     "sources": [
+      "myFT",
+      "FT Opinion",
+      "Aktionnaire",
+      "The Next Big Sh*t"
+     ],
+     "more": [
+      "<b>Les contrôles à l'export.</b> Washington limite la vente de puces avancées à la Chine, y compris l'accès à distance par le cloud : les contrats déjà signés peuvent tomber.",
+      "<b>Le risque « homme-clé ».</b> Quand la valeur d'une entreprise repose sur son patron, son moindre écart pèse sur le cours."
+     ],
+     "prog": "Marchés financiers, gouvernance d'entreprise et rivalités technologiques"
+    },
+    {
+     "eyebrow": "États-Unis",
+     "title": "IA : les électeurs veulent des règles, Trump n'en veut pas",
+     "text": [
+      "Il faut environ six ans et demi pour faire autoriser un nouveau médicament vétérinaire aux États-Unis, mais aucune autorisation pour lancer un nouveau modèle d'IA, rappelle Ed Luce. Les électeurs américains jugent que quelque chose ne va pas ; Donald Trump estime au contraire qu'il y a trop d'interventions (FT Opinion).",
+      "Faute de loi fédérale, ce sont les États fédérés qui écrivent les règles, montre une grande enquête du FT. Pour un autre chroniqueur, celui qui saura canaliser la peur de l'IA succédera à Trump (myFT)."
+     ],
+     "why": "Rarement un dirigeant élu a été autant en décalage avec l'opinion, écrit Ed Luce. Pilita Clark fait le parallèle avec le climat : les autorités n'ont pas su contenir ce risque créé par l'homme, et ne semblent pas changer d'attitude face à l'IA (FT Opinion). Au G20, Trump a d'ailleurs rejeté l'idée d'un régulateur mondial de l'IA (The Neuron).",
+     "rep": 2,
+     "sources": [
+      "FT Opinion",
+      "myFT"
+     ],
+     "more": [
+      "<b>Le fédéralisme réglementaire.</b> Sans loi nationale, chaque État adopte ses propres règles, au risque d'un patchwork coûteux pour les entreprises.",
+      "<b>Le principe de précaution.</b> Faut-il prouver qu'une innovation est sûre avant de la diffuser, ou corriger après coup ?"
+     ],
+     "prog": "Innovation, régulation et action publique"
+    }
+   ]
+  },
+  {
+   "title": "Europe : la voiture change de cap",
+   "stories": [
+    {
+     "img": "img/2026-12-16/tesla.jpg",
+     "alt": "Intérieur d'une Tesla en conduite assistée, le conducteur les mains près du volant",
+     "credit": "Caradisiac, via Aktionnaire",
+     "eyebrow": "Automobile",
+     "title": "La conduite assistée de Tesla validée en Europe",
+     "text": [
+      "Le 15 décembre, une majorité qualifiée d'États membres a approuvé le système de conduite assistée de Tesla pour toute l'UE. Selon un responsable de la Commission, 22 pays ont voté pour (Agence Europe) ; le FT parle de pays représentant les deux tiers de la population. La Commission doit adopter sa décision en janvier (TeslAnt).",
+      "Il s'agit d'une automatisation de niveau 2++ : les mains doivent rester près du volant, et une caméra les surveille. Les Tesla déjà équipées pourront l'obtenir par simple mise à jour ; là où elle existe, l'option coûte 99 euros par mois (Aktionnaire)."
+     ],
+     "why": "Tesla a gagné +2,25 % en Bourse après l'annonce. Ses ventes en Europe avaient bondi de +72,5 % sur un an en septembre, après le passage à vide de 2025. Le chinois BYD veut faire homologuer son propre système, Renault vise ce marché « d'ici 2030 » (Aktionnaire).",
+     "rep": 2,
+     "sources": [
+      "Aktionnaire",
+      "myFT",
+      "Agence Europe (web)",
+      "TeslAnt (web)"
+     ],
+     "url": "https://agenceurope.eu/en/bulletin/article/14004/6/member-states-approve-possibility-of-eu-wide-authorisation-for-teslas-assisted-driving-system",
+     "more": [
+      "<b>Les niveaux d'autonomie.</b> Au niveau 2, la voiture aide mais le conducteur reste responsable ; les robots-taxis Waymo de Californie sont au niveau 4 (Aktionnaire).",
+      "<b>La majorité qualifiée.</b> Il fallait au moins 15 États sur 27, représentant au moins 65 % de la population de l'UE."
+     ],
+     "prog": "Innovation, normes et marché unique européen"
+    },
+    {
+     "eyebrow": "Climat",
+     "title": "2035 : la fin du « tout électrique »",
+     "text": [
+      "Les eurodéputés renoncent à interdire totalement la vente de voitures neuves thermiques à partir de 2035. Le compromis permettrait de vendre encore certains véhicules essence, diesel et hybrides après cette date, sous conditions environnementales (Cosmos Finance).",
+      "En novembre, la commission environnement du Parlement avait voté pour ramener l'objectif de 100 % à 87,5 % de réduction des émissions, par 48 voix contre 30 (Electrive). Le texte doit encore franchir plusieurs étapes législatives."
+     ],
+     "why": "Le but affiché est de soulager les constructeurs européens, pris entre la concurrence chinoise et le ralentissement du marché électrique (Cosmos Finance). En Allemagne, l'automobile a perdu 142 000 emplois entre 2018 et 2026 (Aktionnaire).",
+     "rep": 1,
+     "sources": [
+      "Cosmos Finance",
+      "Electrive (web)"
+     ],
+     "url": "https://www.electrive.com/2026/11/05/eu-parliament-environment-committee-votes-to-relax-co2-rules/",
+     "more": [
+      "<b>Le trilemme.</b> Climat, emploi industriel et prix pour les consommateurs : l'UE ne peut pas tout maximiser à la fois."
+     ],
+     "prog": "Politique climatique, politique industrielle et concurrence internationale"
+    },
+    {
+     "img": "img/2026-12-16/vinci.jpg",
+     "alt": "Panneau « Bienvenue sur nos autoroutes » de Vinci à une barrière de péage",
+     "credit": "Franck Dubray/Ouest-France, via Aktionnaire",
+     "eyebrow": "Autoroutes",
+     "title": "Vinci menace les péages, l'État refuse",
+     "text": [
+      "Le budget 2027 prévoit de faire passer la taxe sur les sociétés d'autoroutes de 4,6 % à un taux progressif pouvant atteindre 12,2 %. Vinci a répondu en demandant de fortes hausses de péages (Aktionnaire) : +30,1 % sur ASF, +29,5 % sur Cofiroute et +61,8 % sur Escota, le réseau de l'A8 (JeChange).",
+      "Le ministre des Transports, Philippe Tabarot, dénonce des tarifs « délirants » : les péages n'augmenteront que de +2,5 % en moyenne au 1er février 2027, pour une inflation de référence de 3,4 % (Cosmos Finance)."
+     ],
+     "why": "Vinci invoque la clause de neutralité fiscale de ses contrats : une taxe visant spécialement le secteur lui donnerait droit à compensation (JeChange). Il a aussi proposé de prolonger d'un an ses concessions en échange d'une taxe exceptionnelle de 4 Md€. Sa rentabilité dépasse souvent 30 % (Aktionnaire).",
+     "rep": 2,
+     "sources": [
+      "Aktionnaire",
+      "Cosmos Finance",
+      "JeChange (web)"
+     ],
+     "url": "https://www.jechange.fr/assurance/auto/news/peages-2027-vinci-61-8-pourcent-a8-etat-2-38-pourcent-ministere-tranchera",
+     "more": [
+      "<b>La concession.</b> L'État confie l'exploitation d'une infrastructure à une entreprise pour une longue durée, contre des obligations fixées par contrat.",
+      "<b>Les plafonds de l'État.</b> +2,38 % chez ASF et Escota, +2,75 % chez SAPN, +2,99 % chez Cofiroute ; en février 2026, la hausse n'avait été que de +0,86 % (JeChange)."
+     ],
+     "prog": "Régulation des monopoles naturels, État et marché"
+    }
+   ]
+  },
+  {
+   "title": "G20 de Miami : trêves et rapports de force",
+   "stories": [
+    {
+     "img": "img/2026-12-16/trumpxi.jpg",
+     "alt": "Donald Trump et Xi Jinping se serrent la main à une table du G20",
+     "credit": "via myFT",
+     "eyebrow": "Ukraine",
+     "title": "Poutine promet trois trêves, Trump presse Zelensky",
+     "text": [
+      "Par visioconférence, Vladimir Poutine a annoncé au G20 trois trêves : pour le Noël catholique, le Noël orthodoxe et le Nouvel An. Les dirigeants européens ont contesté son discours ; Emmanuel Macron conditionne la levée des sanctions à la fin de la guerre et propose de transformer les cessez-le-feu en armistice (Aktionnaire).",
+      "Selon le FT, Donald Trump a affirmé que Volodymyr Zelensky devrait démissionner pour obtenir la paix (myFT). L'Ukraine n'était pas invitée : Trump a justifié son absence par le fait qu'elle n'est pas membre du G20, contrairement à la Russie (Al Jazeera)."
+     ],
+     "why": "En février 2027, la guerre entrera dans sa cinquième année (Aktionnaire). Trump et Xi Jinping ont clos le sommet par leur quatrième rencontre de l'année, un record ; le FT y voit beaucoup de faste et peu de substance, sur fond de tensions profondes (myFT).",
+     "rep": 2,
+     "sources": [
+      "Aktionnaire",
+      "myFT",
+      "Al Jazeera (web)"
+     ],
+     "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+     "more": [
+      "<b>Trêve, cessez-le-feu, armistice.</b> La trêve est courte et ponctuelle ; l'armistice suspend durablement les combats, sans encore régler la paix.",
+      "<b>Le consensus du G20.</b> La Russie en reste membre : aucune condamnation commune n'est possible sans elle."
+     ],
+     "prog": "Conflits, sécurité européenne et gouvernance mondiale"
+    },
+    {
+     "eyebrow": "Chine",
+     "title": "Comment répondre à une Chine mercantiliste ?",
+     "text": [
+      "Les mercantilistes cherchent la puissance, écrit Martin Wolf : « la capacité de brutaliser les autres et de résister aux brutalités ». La Chine en est la superpuissance, et l'UE doit choisir sa réponse (FT Opinion).",
+      "Première option : se défendre. C'est la plus simple, celle que veut l'opinion et qui respecte les règles du commerce mondial. Seconde option : passer à l'offensive, en identifiant d'où viennent les plus grandes menaces et quelles activités sont essentielles à la sécurité économique de l'Europe (FT Opinion)."
+     ],
+     "why": "Le même jour, un éditorial du FT rappelle que le commerce mondial reste vivant malgré les progrès politiques de l'anti-mondialisation. Et un chroniqueur note qu'en Asie, le supercycle d'investissement continue, même si les dépenses liées à l'IA ralentissent (myFT).",
+     "rep": 2,
+     "sources": [
+      "FT Opinion",
+      "myFT"
+     ],
+     "more": [
+      "<b>Le mercantilisme.</b> Doctrine des XVIe-XVIIIe siècles : la richesse d'une nation vient des excédents commerciaux ; Adam Smith et Ricardo l'ont critiquée.",
+      "<b>La sécurité économique.</b> L'UE cherche à réduire ses dépendances critiques (terres rares, batteries) sans couper ses échanges."
+     ],
+     "prog": "Commerce international, protectionnisme et relations UE-Chine"
+    },
+    {
+     "eyebrow": "Israël",
+     "title": "Eisenkot promet une nouvelle page",
+     "text": [
+      "Le nouveau Premier ministre israélien, Gadi Eisenkot, a ordonné une commission d'enquête sur les attaques du 7 octobre 2023 et veut sévir contre les colons violents, deux choses que Benjamin Netanyahou refusait (FT Opinion).",
+      "Pour Gideon Rachman, il devra faire plus que changer de ton : rebâtir l'image d'Israël suppose de changer de politique envers les Palestiniens (FT Opinion)."
+     ],
+     "why": "L'éditorial du FT parle d'une « remise à zéro désespérément nécessaire » : Eisenkot a promis un nouveau chapitre, reste à le livrer (FT Opinion).",
+     "rep": 1,
+     "sources": [
+      "FT Opinion"
+     ],
+     "prog": "Conflits au Moyen-Orient et relations internationales"
+    }
+   ]
+  },
+  {
+   "title": "France : le budget 2027 sous la pression de la dette",
+   "stories": [
+    {
+     "eyebrow": "Finances publiques",
+     "title": "Les intérêts de la dette dépassent l'école",
+     "text": [
+      "En 2027, la France devrait payer 71,9 Md€ rien qu'en intérêts sur sa dette. C'est plus que le budget de l'enseignement scolaire (65,5 Md€) ou de la défense (63,4 Md€), hors pensions (NBS).",
+      "La note du Sénat confirme ce montant, contre 58,0 Md€ dans la loi de finances 2026, soit +23,9 % (Sénat). Les quatre agences de notation (KBRA, Moody's, Fitch et S&P) envisagent toutes de dégrader la note française (NBS)."
+     ],
+     "why": "Chaque euro d'intérêt est un euro qui ne finance ni écoles ni hôpitaux. Pour boucler le budget, le gouvernement cherche des recettes partout : taxe sur les autoroutes, indemnités de rupture, stationnement à Paris. Une dégradation de la note pourrait renchérir encore les emprunts.",
+     "rep": 1,
+     "sources": [
+      "The Next Big Sh*t",
+      "Sénat (web)"
+     ],
+     "url": "https://www.senat.fr/fileadmin/cru-1796113076/Commissions/Finances/2026-2027/PLF_2027/NP/NP_EFE_PLF_2027.pdf",
+     "more": [
+      "<b>L'effet boule de neige.</b> Quand le taux d'intérêt dépasse la croissance, la dette augmente d'elle-même, même sans nouveau déficit hors intérêts.",
+      "<b>La note souveraine.</b> Elle mesure le risque de défaut ; une note plus basse pousse les investisseurs à exiger un taux plus élevé."
+     ],
+     "prog": "Dette publique, politique budgétaire et soutenabilité"
+    },
+    {
+     "eyebrow": "Fiscalité",
+     "title": "Indemnités de licenciement : une taxe rétroactive",
+     "text": [
+      "Le gouvernement veut réduire l'exonération fiscale des indemnités de licenciement et de rupture conventionnelle : au-delà de 48 060 euros, elles deviendraient imposables, y compris pour celles déjà versées en 2026 (Cosmos Finance).",
+      "Le Sénat avait tenté de supprimer cette rétroactivité, mais le gouvernement l'a rétablie dans son projet de budget, ce qui provoque une bataille juridique (Cosmos Finance)."
+     ],
+     "why": "Changer les règles après coup heurte le principe de sécurité juridique : un salarié qui a négocié son départ en 2026 n'avait pas intégré cet impôt. François Lenglet relève un autre paradoxe : l'État taxe peu à peu ce qu'il encourageait, comme la voiture électrique (Cosmos Finance).",
+     "rep": 1,
+     "sources": [
+      "Cosmos Finance"
+     ],
+     "more": [
+      "<b>La rétroactivité fiscale.</b> Elle est encadrée par le Conseil constitutionnel, qui exige un motif d'intérêt général suffisant."
+     ],
+     "prog": "Fiscalité, prélèvements obligatoires et redistribution"
+    },
+    {
+     "eyebrow": "Immobilier",
+     "title": "Le marché de l'ancien va encore reculer",
+     "text": [
+      "Selon BPCE, les ventes de logements anciens reculeraient de 11 % en 2027 : environ 840 000 transactions, contre 940 000 attendues en 2026. Les prix baisseraient de 2,5 %, après −1,5 % en 2026 (Cosmos Finance).",
+      "En cause : la remontée des taux de crédit, qui pourraient atteindre 4,25 % au troisième trimestre 2027, et l'incertitude liée à la présidentielle (Cosmos Finance)."
+     ],
+     "why": "Faire construire une maison coûte désormais 308 900 euros en moyenne, terrain compris, selon le ministère de la Transition écologique ; ce coût a reculé de 2 % en 2025, surtout grâce à des terrains plus petits (Cosmos Finance).",
+     "rep": 1,
+     "sources": [
+      "Cosmos Finance"
+     ],
+     "more": [
+      "<b>Taux et prix.</b> Quand le crédit renchérit, la capacité d'emprunt baisse : les acheteurs se retirent et les prix finissent par s'ajuster."
+     ],
+     "prog": "Politique monétaire, crédit et patrimoine des ménages"
+    }
+   ]
+  },
+  {
+   "title": "Fortunes et placements",
+   "stories": [
+    {
+     "img": "img/2026-12-16/nyse.jpg",
+     "alt": "Écran géant à la Bourse de New York rendant hommage à Warren Buffett",
+     "credit": "via Cosmos Finance",
+     "eyebrow": "Héritage",
+     "title": "Qui reçoit quoi dans le testament Buffett",
+     "text": [
+      "Son assistante Debbie Bosanek reçoit 3 M$, son ancien directeur financier Marc Hamburg 2 M$, ses neuf petits-enfants 500 000 $ chacun. Un fonds de 20 M$ aidera 28 proches en cas de grave difficulté médicale ou financière, dont la journaliste de CNBC Becky Quick, qui dit ne pas vouloir y toucher (Cosmos Finance, AP via NBC News).",
+      "La fondation d'Ajit Jain, vice-président de Berkshire, reçoit 25 M$. Le testament avait été mis à jour pour la dernière fois en juillet 2024 (AP, via NBC News)."
+     ],
+     "why": "Chacun des trois enfants pourra percevoir jusqu'à 1 M$ par an comme exécuteur testamentaire. Buffett résumait sa philosophie ainsi : laisser à ses enfants assez pour tout faire, mais pas assez pour ne rien faire (Cosmos Finance).",
+     "rep": 3,
+     "sources": [
+      "Cosmos Finance",
+      "Aktionnaire",
+      "The Next Big Sh*t",
+      "NBC News (web)"
+     ],
+     "url": "https://www.nbcnews.com/business/business-news/warren-buffett-will-berkshire-hathaway-becky-quick-rcna614527",
+     "more": [
+      "<b>Les intérêts composés.</b> Les gains réinvestis produisent à leur tour des gains : c'est le cœur de la méthode Buffett, sur plus de 60 ans.",
+      "<b>Berkshire Hathaway.</b> Une ancienne entreprise textile devenue conglomérat : assurance, énergie, rail, et des parts dans Apple, Coca-Cola ou American Express (Cosmos Finance)."
+     ],
+     "prog": "Patrimoine, inégalités et transmission"
+    },
+    {
+     "eyebrow": "Crypto",
+     "title": "Le bitcoin s'effondre, les banques respirent",
+     "text": [
+      "Le bitcoin a perdu près de 60 % depuis son record, autour de 44 000 $ (NBS). Coinpaper parle de la pire performance annuelle depuis le marché baissier de 2022, avec un mois de novembre au plus bas depuis juin 2022.",
+      "La génération Z était en première ligne : dès 2023, 55 % des jeunes investisseurs américains détenaient des cryptomonnaies, contre 41 % des actions en direct (NBS)."
+     ],
+     "why": "Pour NBS, les banques pourraient en profiter : des jeunes échaudés pourraient se tourner vers les livrets et les placements garantis, et le conseil en diversification redevenir visible. C'est une hypothèse, pas encore un constat.",
+     "rep": 1,
+     "sources": [
+      "The Next Big Sh*t",
+      "Coinpaper (web)"
+     ],
+     "url": "https://coinpaper.com/39915/bitcoin-crashes-below-45-000-as-nearly-half-of-its-2026-value-disappears",
+     "more": [
+      "<b>Actif sans flux.</b> Le bitcoin ne verse ni dividende ni intérêt : son prix dépend surtout de ce que les autres acheteurs sont prêts à payer."
+     ],
+     "prog": "Monnaie, finance et comportements d'épargne"
+    },
+    {
+     "eyebrow": "IA en Bourse",
+     "title": "Wall Street mise sur Anthropic, OpenAI vacille",
+     "text": [
+      "Au moins 19 établissements recommandent d'acheter l'action Anthropic, avec des objectifs de 148 à 185 $, contre moins de 122 $ vendredi. Mais 303 millions d'actions peuvent être revendues par les actionnaires historiques à partir de cette semaine (NBS).",
+      "Chez OpenAI, les revenus annualisés atteignaient 50 Md$ fin novembre, 20 % sous l'objectif ; ChatGPT capte 56 % du trafic vers les sites d'IA, contre près de 70 % un an plus tôt. La levée prévue a été réduite de 30 à 20 Md$ (NBS)."
+     ],
+     "why": "Certains évoquent un remplacement de Sam Altman avant l'introduction en Bourse envisagée en 2027, Greg Brockman étant cité comme successeur possible (NBS). Ce ne sont que des spéculations.",
+     "rep": 1,
+     "sources": [
+      "The Next Big Sh*t"
+     ],
+     "more": [
+      "<b>La fin du « lock-up ».</b> Après une introduction en Bourse, les premiers actionnaires ne peuvent pas vendre pendant une période ; à son expiration, l'offre d'actions augmente."
+     ]
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  [
+   "Doctolib",
+   "La famille Saadé, propriétaire de CMA CGM, entre à titre personnel au capital de Doctolib, deux mois après Nvidia (Aktionnaire, NBS, Next.ink)."
+  ],
+  [
+   "Mistral",
+   "La start-up française a levé 229 M€ de dette bancaire pour son data center de l'Essonne, avec une garantie publique de 114,5 M€ via Bpifrance Assurance Export (Aktionnaire)."
+  ],
+  [
+   "Démographie",
+   "Pour la première fois en France, les moins de 20 ans sont aussi nombreux que les plus de 65 ans (Aktionnaire)."
+  ],
+  [
+   "Concurrence",
+   "Meta écope de 275 M€ d'amende en France pour avoir entravé la concurrence dans la vérification des publicités sur Facebook et Instagram (Aktionnaire)."
+  ],
+  [
+   "Paris",
+   "Premier budget d'Emmanuel Grégoire : 11,5 Md€, dont 1,85 Md€ d'investissement en 2027 (+14 %), et 100 M€ de recettes de stationnement en plus (Aktionnaire)."
+  ],
+  [
+   "Royaume-Uni",
+   "Les actions britanniques pèsent moins de 3 % des actifs des fonds de pension du pays, contre plus de la moitié en 1999, rappellent les patrons de la Bourse de Londres (FT Opinion)."
+  ],
+  [
+   "Australie",
+   "La banque centrale australienne va vendre près de la moitié de ses réserves d'or, pour 4,7 Md$ (Aktionnaire)."
+  ]
+ ],
+ "good": "Warren Buffett a tenu parole : plus de 99 % de sa fortune, soit près de 160 Md$ en actions Berkshire, financera des causes philanthropiques. Ses trois enfants ont jusqu'à fin 2034 pour tout distribuer (Cosmos Finance, AP via NBC News).",
+ "map": {
+  "start": "puces",
+  "nodes": [
+   {
+    "id": "puces",
+    "x": 100,
+    "y": 34,
+    "l": [
+     "Washington serre",
+     "l'export de puces"
+    ],
+    "t": "Le choc",
+    "d": "Les règles américaines sur les puces d'IA se durcissent (myFT)."
+   },
+   {
+    "id": "dette",
+    "x": 300,
+    "y": 34,
+    "l": [
+     "Intérêts de la dette",
+     "71,9 Md€ en 2027"
+    ],
+    "t": "La contrainte",
+    "d": "Plus que l'école ou la défense (NBS, Sénat)."
+   },
+   {
+    "id": "tech",
+    "x": 100,
+    "y": 122,
+    "l": [
+     "Nvidia recule,",
+     "Oracle rembourse"
+    ],
+    "t": "Les marchés",
+    "d": "13,3 Md$ remboursés par Oracle ; Nvidia sous son point bas (myFT, Aktionnaire)."
+   },
+   {
+    "id": "budget",
+    "x": 300,
+    "y": 122,
+    "l": [
+     "Budget 2027 :",
+     "chasse aux recettes"
+    ],
+    "t": "La réponse",
+    "d": "Taxe autoroutière, indemnités de rupture imposées (Cosmos Finance)."
+   },
+   {
+    "id": "bulle",
+    "x": 100,
+    "y": 210,
+    "l": [
+     "Le doute gagne",
+     "la bulle de l'IA"
+    ],
+    "t": "Le climat",
+    "d": "Si la bulle doit éclater, « maintenant serait un bon moment » (FT)."
+   },
+   {
+    "id": "taxe",
+    "x": 300,
+    "y": 210,
+    "l": [
+     "Taxe autoroutes",
+     "jusqu'à 12,2 %"
+    ],
+    "t": "La mesure",
+    "d": "Contre 4,6 % aujourd'hui (Aktionnaire)."
+   },
+   {
+    "id": "btc",
+    "x": 100,
+    "y": 298,
+    "l": [
+     "Bitcoin à 44 000 $",
+     "−60 % du record"
+    ],
+    "t": "Les actifs risqués",
+    "d": "La génération Z, très exposée, encaisse (NBS)."
+   },
+   {
+    "id": "peages",
+    "x": 300,
+    "y": 298,
+    "l": [
+     "Vinci : +30 à +61 %",
+     "l'État : +2,5 %"
+    ],
+    "t": "Le bras de fer",
+    "d": "Le ministre juge les demandes « délirantes » (Cosmos Finance)."
+   },
+   {
+    "id": "epargne",
+    "x": 100,
+    "y": 386,
+    "l": [
+     "Retour possible",
+     "à l'épargne sûre"
+    ],
+    "t": "L'hypothèse",
+    "d": "Livrets et placements garantis pourraient regagner les jeunes (NBS)."
+   }
+  ],
+  "edges": [
+   [
+    "puces",
+    "tech"
+   ],
+   [
+    "tech",
+    "bulle"
+   ],
+   [
+    "bulle",
+    "btc"
+   ],
+   [
+    "btc",
+    "epargne"
+   ],
+   [
+    "dette",
+    "budget"
+   ],
+   [
+    "budget",
+    "taxe"
+   ],
+   [
+    "taxe",
+    "peages"
+   ]
+  ]
+ },
+ "dossiers": [
+  {
+   "eyebrow": "Inégalités",
+   "title": "Faut-il taxer davantage l'héritage ?",
+   "q": "Warren Buffett lègue plus de 99 % de sa fortune à la philanthropie et seulement 20 M$ à chacun de ses enfants. Un choix personnel admiré. Mais faut-il laisser ce choix aux milliardaires, ou l'imposer par l'impôt sur les successions ?",
+   "steps": [
+    [
+     "L'accumulation",
+     "Les intérêts composés sur 60 ans.",
+     "Buffett a transformé une entreprise textile en conglomérat ; sa fortune atteint environ 157 Md$ (Cosmos Finance)."
+    ],
+    [
+     "La concentration",
+     "Un patrimoine surtout en actions.",
+     "L'essentiel est fait d'actions Berkshire valant près de 160 Md$ (AP, via NBC News)."
+    ],
+    [
+     "La transmission limitée",
+     "Peu pour la famille.",
+     "Environ 180 M$ pour les proches et collaborateurs, dont 20 M$ par enfant (Cosmos Finance)."
+    ],
+    [
+     "La philanthropie",
+     "Le reste à des œuvres.",
+     "Les enfants distribuent les actions à des associations d'ici huit ans (AP, via NBC News)."
+    ],
+    [
+     "La question politique",
+     "Qui décide de l'usage ?",
+     "La philanthropie privée choisit ses causes ; l'impôt laisse ce choix à la collectivité."
+    ]
+   ],
+   "split": [
+    [
+     "Taxer davantage",
+     "L'héritage reproduit les inégalités d'une génération à l'autre et contredit l'égalité des chances ; sans impôt, tout dépend de la bonne volonté de quelques-uns."
+    ],
+    [
+     "Ne pas alourdir",
+     "Le patrimoine a déjà été taxé ; transmettre est un droit ; l'impôt peut pousser à l'exil fiscal. La philanthropie, comme chez Buffett, peut financer des causes avec efficacité."
+    ]
+   ],
+   "refs": [
+    "<b>Andrew Carnegie (1889).</b> « L'Évangile de la richesse » : mourir riche est un déshonneur, la fortune doit servir la société.",
+    "<b>Thomas Piketty (2013).</b> Quand r > g, le patrimoine hérité pèse de plus en plus face aux revenus du travail.",
+    "<b>Pierre Bourdieu.</b> L'héritage est aussi culturel et social, pas seulement financier.",
+    "<b>John Stuart Mill.</b> Défendait une limite à ce que chacun peut recevoir par héritage."
+   ],
+   "accroche": "« Assez pour tout faire, mais pas assez pour ne rien faire » : en léguant 99 % de sa fortune à la philanthropie, Warren Buffett pose une question d'économie politique. L'égalité des chances suppose-t-elle de limiter l'héritage ?",
+   "sujets": [
+    "L'héritage est-il compatible avec la méritocratie ?",
+    "Faut-il taxer le patrimoine plutôt que le revenu ?",
+    "La philanthropie peut-elle remplacer l'impôt ?"
+   ]
+  },
+  {
+   "eyebrow": "Finances publiques",
+   "title": "Quand la dette coûte plus que l'école",
+   "q": "En 2027, les intérêts de la dette française dépasseraient le budget de l'enseignement scolaire. Comment en est-on arrivé là, et la dette publique est-elle soutenable ?",
+   "steps": [
+    [
+     "Des déficits répétés",
+     "L'État dépense plus qu'il ne perçoit.",
+     "Chaque déficit s'ajoute au stock de dette."
+    ],
+    [
+     "Des taux qui remontent",
+     "Refinancer coûte plus cher.",
+     "Les anciennes dettes à taux bas sont remplacées par des emprunts plus chers ; le Sénat évoque un programme de financement d'environ 340 Md€ en 2027."
+    ],
+    [
+     "La charge explose",
+     "71,9 Md€ d'intérêts.",
+     "Contre 58,0 Md€ dans la loi de finances 2026, soit +23,9 % (Sénat)."
+    ],
+    [
+     "L'effet d'éviction",
+     "Moins de marge pour le reste.",
+     "Plus que l'enseignement scolaire (65,5 Md€) ou la défense (63,4 Md€) (NBS)."
+    ],
+    [
+     "La chasse aux recettes",
+     "Taxes nouvelles et rabots.",
+     "Taxe sur les autoroutes, indemnités de rupture imposées (Aktionnaire, Cosmos Finance)."
+    ],
+    [
+     "La sanction possible",
+     "Les agences menacent.",
+     "KBRA, Moody's, Fitch et S&P envisagent une dégradation (NBS)."
+    ]
+   ],
+   "calc": true,
+   "split": [
+    [
+     "Réduire vite",
+     "Chaque point de taux supplémentaire alourdit la charge ; une dette trop élevée réduit les marges en cas de crise et expose aux marchés."
+    ],
+    [
+     "Étaler l'effort",
+     "Une austérité brutale peut casser la croissance et aggraver le ratio dette/PIB ; l'investissement public prépare la croissance future."
+    ]
+   ],
+   "refs": [
+    "<b>David Ricardo.</b> L'équivalence ricardienne : les ménages anticipent les impôts futurs et épargnent.",
+    "<b>Evsey Domar (1944).</b> La dette est soutenable tant que la croissance dépasse le taux d'intérêt.",
+    "<b>Olivier Blanchard (2019).</b> Quand r < g, la dette coûte peu ; quand r remonte, tout change.",
+    "<b>Reinhart et Rogoff.</b> This Time Is Different : les crises de dette souveraine se répètent."
+   ],
+   "accroche": "En 2027, la France paierait 71,9 Md€ d'intérêts, plus que pour ses écoles (NBS, Sénat). La dette publique est-elle un fardeau légué aux générations futures ?",
+   "sujets": [
+    "La dette publique est-elle un fardeau pour les générations futures ?",
+    "Faut-il craindre la remontée des taux d'intérêt ?",
+    "Les marchés financiers doivent-ils discipliner les États ?"
+   ]
+  },
+  {
+   "eyebrow": "Régulation",
+   "title": "Autoroutes : l'État face au concessionnaire",
+   "q": "Vinci menace d'augmenter les péages de 30 à 61 % pour compenser une taxe ; l'État refuse. Qui doit l'emporter, et faut-il revoir le modèle des concessions ?",
+   "steps": [
+    [
+     "La concession",
+     "Un monopole confié au privé.",
+     "Les autoroutes historiques sont exploitées par des sociétés privées, selon des contrats de longue durée."
+    ],
+    [
+     "Des profits élevés",
+     "Une rentabilité souvent supérieure à 30 %.",
+     "Selon Aktionnaire, la rentabilité de Vinci dépasse souvent 30 %."
+    ],
+    [
+     "L'État veut sa part",
+     "La taxe grimpe.",
+     "De 4,6 % à un taux progressif pouvant aller jusqu'à 12,2 % (Aktionnaire)."
+    ],
+    [
+     "Le contrat comme arme",
+     "La clause de neutralité fiscale.",
+     "Vinci estime qu'une taxe ciblée lui donne droit à compensation (JeChange)."
+    ],
+    [
+     "L'arbitrage",
+     "L'État fixe le plafond.",
+     "+2,5 % en moyenne au 1er février 2027 ; tout autre chiffre « ne sera pas homologué » (Cosmos Finance, JeChange)."
+    ]
+   ],
+   "split": [
+    [
+     "Donner raison à l'État",
+     "Les autoroutes sont un monopole naturel : les profits élevés relèvent d'une rente, que l'État peut légitimement capter."
+    ],
+    [
+     "Donner raison à Vinci",
+     "Un contrat doit être respecté : changer les règles en cours de route décourage l'investissement privé et fait monter le coût des futures concessions."
+    ]
+   ],
+   "refs": [
+    "<b>Jean-Jacques Laffont et Jean Tirole.</b> La régulation sous asymétrie d'information : le régulateur connaît mal les coûts réels.",
+    "<b>Harold Demsetz (1968).</b> La concurrence « pour le marché » remplace la concurrence « sur le marché ».",
+    "<b>George Stigler (1971).</b> La théorie de la capture : le régulateur peut finir par servir les régulés.",
+    "<b>Oliver Williamson.</b> Les contrats incomplets et les coûts de transaction."
+   ],
+   "accroche": "+61,8 % demandés sur l'A8, +2,38 % accordés : le bras de fer entre Vinci et l'État illustre la difficulté de réguler un monopole confié au privé.",
+   "sujets": [
+    "Faut-il réguler les monopoles naturels ?",
+    "L'État doit-il produire lui-même les services publics ?",
+    "Les contrats suffisent-ils à coordonner l'État et les entreprises ?"
+   ]
+  }
+ ],
+ "flash": [
+  [
+   "160 Md$",
+   "Fortune Buffett",
+   "Valeur des actions Berkshire à distribuer à des œuvres en huit ans (AP, NBS)."
+  ],
+  [
+   "100 000 $",
+   "Salariés de Berkshire",
+   "Somme minimale léguée à chacun des salariés du siège ayant six mois d'ancienneté (Cosmos Finance)."
+  ],
+  [
+   "13,3 Md$",
+   "Oracle",
+   "Montant remboursé à des clients après le durcissement des règles sur les puces (myFT)."
+  ],
+  [
+   "22",
+   "Tesla en Europe",
+   "États membres ayant voté pour la conduite assistée, selon la Commission (Agence Europe)."
+  ],
+  [
+   "+61,8 %",
+   "Péages de l'A8",
+   "Hausse demandée par Vinci sur le réseau Escota (JeChange)."
+  ],
+  [
+   "71,9 Md€",
+   "Charge de la dette",
+   "Prévue en 2027, plus que l'enseignement scolaire (Sénat, NBS)."
+  ],
+  [
+   "48 060 €",
+   "Indemnités de rupture",
+   "Plafond au-delà duquel elles deviendraient imposables (Cosmos Finance)."
+  ],
+  [
+   "4,25 %",
+   "Taux de crédit",
+   "Niveau possible au troisième trimestre 2027, selon BPCE (Cosmos Finance)."
+  ],
+  [
+   "56 %",
+   "ChatGPT",
+   "Part du trafic mondial vers les sites d'IA, contre près de 70 % un an plus tôt (NBS)."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Quelle part de sa fortune Warren Buffett destine-t-il à la philanthropie ?",
+   "o": [
+    "Environ 50 %",
+    "Environ 75 %",
+    "Plus de 99 %",
+    "Rien : tout va à ses enfants"
+   ],
+   "a": 2,
+   "e": "Plus de 99 % : ses enfants doivent distribuer les actions Berkshire à des œuvres (Cosmos Finance, AP)."
+  },
+  {
+   "q": "Combien chacun des trois enfants de Buffett hérite-t-il directement ?",
+   "o": [
+    "500 000 $",
+    "20 M$",
+    "1 Md$",
+    "50 Md$"
+   ],
+   "a": 1,
+   "e": "20 M$ chacun ; ils pourront aussi toucher jusqu'à 1 M$ par an comme exécuteurs testamentaires (Cosmos Finance)."
+  },
+  {
+   "q": "Quel niveau d'automatisation correspond au système de Tesla validé en Europe ?",
+   "o": [
+    "Niveau 2++, mains près du volant",
+    "Niveau 4, sans conducteur",
+    "Niveau 5, autonomie totale",
+    "Niveau 0, simple alerte"
+   ],
+   "a": 0,
+   "e": "Un niveau 2++ : une caméra vérifie que les mains restent près du volant (Aktionnaire)."
+  },
+  {
+   "q": "Quelle hausse moyenne des péages l'État retient-il au 1er février 2027 ?",
+   "o": [
+    "+0,86 %",
+    "+2,5 %",
+    "+30 %",
+    "+61,8 %"
+   ],
+   "a": 1,
+   "e": "+2,5 % en moyenne, pour une inflation de référence de 3,4 % ; Vinci demandait jusqu'à +61,8 % (Cosmos Finance, JeChange)."
+  },
+  {
+   "q": "Quelle clause Vinci invoque-t-il pour répercuter la taxe ?",
+   "o": [
+    "La clause de la nation la plus favorisée",
+    "La clause de neutralité fiscale",
+    "La clause de sauvegarde",
+    "La clause de force majeure"
+   ],
+   "a": 1,
+   "e": "Selon Vinci, une taxe visant spécifiquement le secteur lui ouvre droit à compensation (JeChange)."
+  },
+  {
+   "q": "Combien la France devrait-elle payer d'intérêts sur sa dette en 2027 ?",
+   "o": [
+    "35 Md€",
+    "58 Md€",
+    "71,9 Md€",
+    "120 Md€"
+   ],
+   "a": 2,
+   "e": "71,9 Md€, contre 58,0 Md€ dans la loi de finances 2026 (Sénat, NBS)."
+  },
+  {
+   "q": "Selon Domar, quand une dette publique est-elle soutenable ?",
+   "o": [
+    "Quand l'inflation est nulle",
+    "Quand la croissance dépasse le taux d'intérêt",
+    "Quand le déficit est supérieur à 3 %",
+    "Quand la banque centrale achète toute la dette"
+   ],
+   "a": 1,
+   "e": "Si la croissance reste supérieure au taux d'intérêt, le ratio dette/PIB peut se stabiliser."
+  },
+  {
+   "q": "Quelle part du trafic vers les sites d'IA ChatGPT capte-t-il aujourd'hui ?",
+   "o": [
+    "Environ 90 %",
+    "Environ 70 %",
+    "Environ 56 %",
+    "Environ 20 %"
+   ],
+   "a": 2,
+   "e": "56 %, contre près de 70 % un an plus tôt (NBS)."
+  }
+ ],
+ "colle": {
+  "title": "Faut-il limiter l'héritage pour garantir l'égalité des chances ?",
+  "parts": [
+   [
+    "L'héritage, moteur de la reproduction des inégalités",
+    [
+     "Le patrimoine hérité pèse de plus en plus quand r > g (Piketty)",
+     "Un héritage aussi culturel et social (Bourdieu)",
+     "Une contradiction avec l'idéal méritocratique"
+    ]
+   ],
+   [
+    "Mais limiter l'héritage pose des problèmes",
+    [
+     "Le droit de transmettre et la liberté de disposer de ses biens",
+     "Le risque d'exil fiscal et d'évitement",
+     "Un patrimoine souvent déjà taxé au fil de sa constitution"
+    ]
+   ],
+   [
+    "Combiner l'impôt et la philanthropie",
+    [
+     "L'exemple Buffett : 99 % à la philanthropie, 20 M$ par enfant (Cosmos Finance)",
+     "Carnegie : la fortune doit revenir à la société",
+     "Un impôt progressif sur les grosses successions, avec des abattements pour les petites"
+    ]
+   ]
+  ]
+ },
+ "matrix": {
+  "cols": [
+   "FT Opinion",
+   "myFT",
+   "Aktionnaire",
+   "Cosmos Finance",
+   "NBS",
+   "NBC News",
+   "Agence Europe",
+   "TeslAnt",
+   "JeChange",
+   "Sénat",
+   "Coinpaper",
+   "Al Jazeera",
+   "Electrive",
+   "Next.ink"
+  ],
+  "rows": [
+   [
+    "Testament de Buffett",
+    [0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+   ],
+   [
+    "Nvidia, Oracle et les puces",
+    [1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   ],
+   [
+    "Tesla validée en Europe",
+    [0, 1, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0]
+   ],
+   [
+    "Vinci et les péages",
+    [0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+   ],
+   [
+    "G20 : trêves et Ukraine",
+    [0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+   ],
+   [
+    "IA : régulation américaine",
+    [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   ],
+   [
+    "Europe face à la Chine",
+    [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   ],
+   [
+    "Doctolib et Saadé",
+    [0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+   ],
+   [
+    "Charge de la dette",
+    [0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+   ],
+   [
+    "Chute du bitcoin",
+    [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+   ],
+   [
+    "Voitures thermiques 2035",
+    [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "FT Opinion",
+   "newsletter, mar. 15 et mer. 16",
+   "Chine mercantiliste (Martin Wolf), IA et opinion américaine (Ed Luce, Pilita Clark), Israël (Gideon Rachman), gouvernance de Nvidia, Bourse de Londres"
+  ],
+  [
+   "myFT Daily Digest",
+   "newsletter, mer. 16",
+   "Oracle et les puces, Nvidia, Tesla en Europe, G20 et Zelensky, relations Trump-Xi, IA et politique américaine"
+  ],
+  [
+   "Aktionnaire",
+   "newsletter, mer. 16",
+   "Testament Buffett, Tesla, Vinci, Nvidia, G20, Mistral, budget de Paris, Doctolib, Meta, démographie, or australien"
+  ],
+  [
+   "Cosmos Finance (Économix)",
+   "newsletter, mer. 16",
+   "Testament Buffett, péages, indemnités de licenciement, voitures thermiques, immobilier, fiscalité"
+  ],
+  [
+   "The Next Big Sh*t",
+   "newsletter, mar. 15 et mer. 16",
+   "Testament Buffett, bitcoin et génération Z, OpenAI, Anthropic en Bourse, dette française, Doctolib"
+  ],
+  [
+   "NBC News (AP)",
+   "web, 14 déc.",
+   "Détail du testament de Buffett : Ajit Jain, Becky Quick, date du testament"
+  ],
+  [
+   "Agence Europe",
+   "web, 15 déc.",
+   "Vote des États membres sur la conduite assistée de Tesla (22 voix)"
+  ],
+  [
+   "TeslAnt",
+   "web, 15 déc.",
+   "Calendrier : décision de la Commission en janvier"
+  ],
+  [
+   "JeChange",
+   "web, 13 déc.",
+   "Hausses demandées par Vinci réseau par réseau, plafonds de l'État, clause de neutralité fiscale"
+  ],
+  [
+   "Sénat",
+   "web, 2026",
+   "Note sur le budget 2027 : charge de la dette à 71,9 Md€"
+  ],
+  [
+   "Coinpaper",
+   "web, déc.",
+   "Chute du bitcoin, pire année depuis 2022"
+  ],
+  [
+   "Al Jazeera",
+   "web, 13 déc.",
+   "Exclusion de l'Ukraine du G20"
+  ],
+  [
+   "Electrive",
+   "web, 5 nov.",
+   "Vote de la commission environnement sur l'objectif de 2035"
+  ],
+  [
+   "Next.ink",
+   "web, oct.",
+   "Entrée de Nvidia au capital de Doctolib"
+  ]
+ ],
+ "ia": {
+  "toc": "Anthropic compte 43 000 agents pour 5 300 salariés, trois labos démantèlent un réseau russe, OpenAI revendique une preuve mathématique, et trois dépôts à installer.",
+  "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+  "signalTitle": "Des agents par dizaines de milliers",
+  "signal": [
+   {
+    "img": "img/2026-12-16/agents.jpg",
+    "alt": "Illustration en trois panneaux : une spirale, un télescope ancien et un réseau de nœuds reliés",
+    "credit": "via Anthropic",
+    "eyebrow": "Agents",
+    "title": "Chez Anthropic, les agents sont huit fois plus nombreux que les salariés",
+    "text": [
+     "En octobre, la principale plateforme interne d'Anthropic faisait tourner environ 43 000 agents en même temps, pour environ 5 300 salariés. Trois agents sur quatre travaillent en équipes de dix ou plus (Anthropic).",
+     "Le travail confié change de nature : de mars à octobre, les tâches qui prendraient au moins une semaine à une personne sont passées de 4 % à environ 70 % de la production des agents (Anthropic)."
+    ],
+    "why": "Anthropic décrit des équipes de Claude qui se répartissent le travail et coordonnent de longs projets. Les chiffres portent sur ses propres systèmes, pas sur une entreprise ordinaire : coût, fiabilité et responsabilité restent des questions ouvertes (The Neuron). Le même jour, son rapport économique note que la productivité accélère de 6 points de plus dans les secteurs américains les plus exposés à l'IA, sans effet visible sur l'emploi ni les salaires (Anthropic).",
+    "sources": [
+     "Anthropic (web)",
+     "The Neuron (web)"
+    ],
+    "url": "https://www.anthropic.com/institute/scaling-agents"
+   },
+   {
+    "img": "img/2026-12-16/recrutement.jpg",
+    "alt": "Illustration abstraite : carte bleue, foule en noir et blanc et tracés manuscrits",
+    "credit": "via Anthropic",
+    "eyebrow": "Sécurité",
+    "title": "Anthropic, OpenAI et Meta exposent un réseau de recrutement russe",
+    "text": [
+     "Les trois entreprises ont détecté, chacune sur ses services, une opération visant à recruter des étrangers pour l'armée russe. Elle était menée par au moins 52 personnes, depuis une société de logiciels enregistrée à Moscou qui servait de façade (Anthropic).",
+     "Les cibles étaient des chercheurs d'emploi de pays pauvres, comme le Zimbabwe, la RD Congo ou l'Équateur. On leur promettait des postes non combattants, une prime d'environ 15 000 $ et 2 500 $ par mois ; selon Anthropic, ils étaient en réalité destinés au front (Anthropic)."
+    ],
+    "why": "C'est la première fois que les trois groupes publient ensemble un tel cas, pour aider d'autres plateformes et les autorités à repérer ce type de campagne (Anthropic, Cosmos Finance). Chez Anthropic, le premier compte a été repéré par des systèmes automatiques en septembre, puis relié à au moins 11 autres.",
+    "sources": [
+     "Anthropic (web)",
+     "Cosmos Finance"
+    ],
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+   },
+   {
+    "eyebrow": "Mathématiques",
+    "title": "OpenAI revendique une preuve de la conjecture de Beal",
+    "text": [
+     "Un manuscrit signé par OpenAI affirme démontrer la conjecture de Beal, un problème ouvert depuis 1993 doté d'un prix d'un million de dollars, qui donnerait au passage une nouvelle preuve du dernier théorème de Fermat (The Neuron).",
+     "Le mathématicien du MIT Andrew Sutherland a vérifié les fichiers de preuve lisibles par machine : les contrôles formels passent. L'examen mathématique du résultat et l'éligibilité au prix suivent un processus distinct (The Neuron)."
+    ],
+    "why": "Le même jour, Google DeepMind a présenté des travaux scientifiques menés avec Gemini 4, en physique quantique et en conception de protéines (The Neuron). Jack Clark, cofondateur d'Anthropic, estime sur la BBC que les mathématiques assistées par IA avancent plus vite qu'on ne peut les suivre ; c'est son avis, pas un consensus.",
+    "sources": [
+     "The Neuron (web)"
+    ],
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+   }
+  ],
+  "models": [
+   {
+    "name": "Lyria 4",
+    "maker": "Google",
+    "date": "15 déc.",
+    "access": "Musique construite autour de ses propres enregistrements, édition d'une section ou d'un instrument ; Flow Music, AI Studio, API Gemini, appli Gemini.",
+    "price": "Abonnés Google AI Ultra éligibles ; API"
+   },
+   {
+    "name": "Gemini Decision 2",
+    "maker": "Google",
+    "date": "16 déc.",
+    "access": "Modèle rapide de tri et de classement (texte, image, audio, vidéo, documents) ; Google AI Studio.",
+    "price": "0,10 $ par million de tokens en entrée, sortie gratuite"
+   },
+   {
+    "name": "Nemotron 3.5 Decision",
+    "maker": "NVIDIA",
+    "date": "16 déc.",
+    "access": "Modèle de 8 milliards de paramètres qui choisit la prochaine action d'un agent avec un score de confiance ; Hugging Face, OpenRouter.",
+    "price": "Gratuit (poids ouverts)"
+   },
+   {
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "maker": "DeepSeek",
+    "date": "15 déc.",
+    "access": "763 milliards de paramètres, meilleur en code et en contrôle de l'ordinateur ; web, appli, API, Hugging Face.",
+    "price": "Gratuit (appli, poids ouverts) ; prix API inchangés"
+   },
+   {
+    "name": "Kling 4.5 Preview",
+    "maker": "Kuaishou",
+    "date": "15 déc.",
+    "access": "Vidéos jusqu'à 45 secondes, brouillons en 480p, rendu final en 1080p ; accès anticipé.",
+    "price": "Abonnement Kling"
+   }
+  ],
+  "claudeTitle": "Outils",
+  "claude": [
+   {
+    "k": "Claude Code",
+    "t": "Version 2.1.348 : le mode auto ne bloque plus un plan approuvé",
+    "d": "Corrige le mode auto qui refusait des étapes d'un plan que l'on venait de valider, et plusieurs régressions de la 2.1.347. En plein écran, Maj+Gauche permet de sélectionner du texte et Ctrl+] d'ouvrir un lien. Les hooks reçoivent désormais les images et documents joints au message (changelog).",
+    "cmd": "claude update",
+    "cmdLabel": "Terminal"
+   },
+   {
+    "k": "Claude Code",
+    "t": "Des conversations à la voix",
+    "d": "On peut décrire une tâche à voix haute et entendre la réponse de Claude, dans les sessions de code sur le web et sur l'appli de bureau. Bêta pour les offres Pro, Max, Ultra et Team ; rien d'annoncé pour le terminal ni le mobile (The Neuron)."
+   },
+   {
+    "k": "Gemini",
+    "t": "Gemini pilote le Mac, gratuitement",
+    "d": "L'usage de l'ordinateur par Gemini arrive sur Mac pour les comptes personnels éligibles, sans frais. On choisit les applications autorisées et on valide les actions sensibles. Déploiement en anglais aux États-Unis, en Inde, au Japon et en Corée (The Neuron, Google)."
+   }
+  ],
+  "repos": [
+   {
+    "name": "obra/superpowers",
+    "stars": "338,7 k",
+    "week": "+588 aujourd'hui",
+    "lang": "Shell",
+    "what": "Un ensemble de skills qui donne une méthode de travail à un agent de code : il commence par poser des questions pour cerner le besoin, montre la spécification par morceaux, rédige un plan, puis fait exécuter et relire chaque tâche par des sous-agents.",
+    "why": "Utile pour éviter qu'un agent se lance tête baissée dans le code. Les skills se déclenchent seuls. Disponible dans la marketplace officielle de plugins Claude, aussi pour Codex. Licence MIT (README).",
+    "cmd": "/plugin install superpowers@claude-plugins-official"
+   },
+   {
+    "name": "unslothai/unsloth",
+    "stars": "84,3 k",
+    "week": "+1 846 cette semaine",
+    "lang": "Python",
+    "what": "Une appli de bureau pour faire tourner et entraîner des modèles en local : chat, recherche web privée, lecture de PDF, et connexion des modèles locaux à Claude Code ou Codex.",
+    "why": "Permet d'utiliser un modèle gratuit et privé sur sa propre machine, et d'en restreindre l'accès aux fichiers. Fonctionne sur Mac, Windows et Linux ; les performances dépendent du matériel. Licence Apache 2.0 (README).",
+    "cmd": "brew install --cask unsloth"
+   },
+   {
+    "name": "mattpocock/skills",
+    "stars": "348,6 k",
+    "week": "+953 aujourd'hui",
+    "lang": "Shell",
+    "what": "Les skills qu'utilise au quotidien le développeur Matt Pocock : de petites briques d'ingénierie et de productivité, faciles à adapter et à combiner, compatibles avec tous les modèles.",
+    "why": "L'auteur les présente comme une alternative aux méthodes qui imposent tout le processus : on garde la main. Le plugin se met à jour seul ; n'installer qu'une version par agent pour éviter les doublons. Licence MIT (README).",
+    "cmd": "claude plugin install mattpocock-skills@claude-plugins-official"
+   }
+  ],
+  "briefs": [
+   [
+    "G20",
+    "Donald Trump a rejeté l'idée d'un régulateur mondial de l'IA, tout en laissant ouverte une discussion avec la Chine sur des garde-fous ciblés (The Neuron)."
+   ],
+   [
+    "Nvidia",
+    "Le groupe aurait suspendu des livraisons vers la Chine de certaines puces d'IA pourtant autorisées par Washington ; ni la raison ni la durée ne sont connues (The Neuron)."
+   ],
+   [
+    "Pentagone",
+    "Le ministère américain de la Défense demanderait environ 50 Md$ pour du calcul classifié et l'accès à l'IA commerciale (The Neuron)."
+   ],
+   [
+    "Entraînement",
+    "Un marché de fausses entreprises sert à entraîner les agents : Mercor a construit 33 faux bureaux de banquiers et d'avocats, Bespoke Labs a levé 40 M$ (NBS)."
+   ],
+   [
+    "Corée du Sud",
+    "Le gouvernement lance Modu AI, un service gratuit pour concurrencer ChatGPT dans la vie quotidienne (myFT)."
+   ],
+   [
+    "Goodfire",
+    "La start-up, qui étudie pourquoi les modèles se comportent comme ils le font, a levé 200 M$ pour une valorisation annoncée de 2,1 Md$ (The Neuron)."
+   ]
+  ],
+  "sources": [
+   [
+    "Anthropic",
+    "web, 15 déc.",
+    "Agents à grande échelle, réseau de recrutement russe, rapport économique de décembre"
+   ],
+   [
+    "The Neuron",
+    "web, 15 et 16 déc.",
+    "Conjecture de Beal, Gemini 4, Lyria 4, Gemini Decision 2, Nemotron, voix dans Claude Code, Gemini sur Mac, G20, Nvidia, Pentagone, Goodfire"
+   ],
+   [
+    "Google",
+    "web, 15 déc.",
+    "Annonce de Lyria 4"
+   ],
+   [
+    "Changelog Claude Code",
+    "web, déc.",
+    "Version 2.1.348"
+   ],
+   [
+    "GitHub",
+    "web, 16 déc.",
+    "Dépôts en tendance et leurs README"
+   ],
+   [
+    "The Next Big Sh*t, myFT, Cosmos Finance",
+    "newsletters, 16 déc.",
+    "Fausses entreprises d'entraînement, Modu AI, réseau russe"
+   ]
+  ]
+ }
+}
