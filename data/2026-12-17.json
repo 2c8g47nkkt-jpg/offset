@@ -1,0 +1,1472 @@
+{
+ "date": "2026-12-17",
+ "label": "Jeudi 17 décembre 2026",
+ "period": "16 au 17 décembre",
+ "sourcesCount": 7,
+ "countLabel": "7 newsletters + 12 sources web",
+ "hero": {
+  "img": "img/2026-12-17/bourse-paris.jpg",
+  "alt": "La façade à colonnes du palais Brongniart, l'ancienne Bourse de Paris, surmontée d'un drapeau français",
+  "credit": "Sarah Meyssonnier/Reuters, via Aktionnaire",
+  "eyebrow": "À la une",
+  "title": "France : l'Insee voit l'économie à l'arrêt jusqu'à l'été 2027",
+  "lede": "Dans sa note de conjoncture du 16 décembre, l'Insee abaisse sa prévision de croissance pour 2026 à 0,2 %, contre 0,4 % auparavant. Après un rebond de +0,3 % au quatrième trimestre, le PIB ne progresserait que de 0,1 % par trimestre au premier semestre 2027. Près de 120 000 emplois salariés privés disparaîtraient en un an, et le chômage passerait de 8,2 % à 8,5 % à la mi-2027 (Insee, via Boursorama et franceinfo ; Cosmos Finance)."
+ },
+ "brief": [
+  [
+   "Conjoncture",
+   "Croissance de 0,2 % en 2026, chômage à 8,5 % à la mi-2027 selon l'Insee ; l'indice PMI des services tombe à 46 en décembre (Cosmos Finance, Aktionnaire, Insee)."
+  ],
+  [
+   "IA et marchés",
+   "L'action Nvidia a perdu environ la moitié de sa valeur depuis octobre ; la vice-présidente de la Fed chargée de la supervision s'inquiète du financement opaque des data centers (myFT, FT Newswrap, Cosmos Finance)."
+  ],
+  [
+   "Pauvreté",
+   "343 000 personnes sont sans domicile en France métropolitaine, dont un tiers de mineurs ; une sur cinq a un emploi (Money Stack, Insee)."
+  ],
+  [
+   "Capitalisme",
+   "Les investisseurs étrangers détiennent 50,3 % du capital des sociétés françaises du CAC 40 fin 2025 (Cosmos Finance, Aktionnaire, Banque de France)."
+  ],
+  [
+   "Royaume-Uni",
+   "Inflation stable à 3,6 %, plan décennal d'Andy Burnham et redevance BBC remplacée par une contribution de 150 £ par foyer ; décision de la Banque d'Angleterre ce jeudi (FT Newswrap, Aktionnaire)."
+  ]
+ ],
+ "figures": [
+  {
+   "v": "0,2 %",
+   "l": "croissance du PIB français prévue en 2026, contre 0,4 % dans la précédente prévision (Insee, via Boursorama)",
+   "dir": "down"
+  },
+  {
+   "v": "8,5 %",
+   "l": "taux de chômage attendu à la mi-2027, contre 8,2 % au troisième trimestre 2026 (Insee, via Boursorama)",
+   "dir": "up"
+  },
+  {
+   "v": "−2 900 Md$",
+   "l": "capitalisation boursière perdue par Nvidia depuis son pic d'octobre (FT Newswrap, myFT, Cosmos Finance)",
+   "dir": "down"
+  },
+  {
+   "v": "50,3 %",
+   "l": "part du capital des sociétés françaises du CAC 40 détenue par des non-résidents fin 2025 (Banque de France, via Cosmos Finance)",
+   "dir": "up"
+  }
+ ],
+ "themes": [
+  {
+   "title": "France : la croissance cale, la pauvreté s'installe",
+   "stories": [
+    {
+     "img": "img/2026-12-17/conjoncture.jpg",
+     "alt": "Une cliente dans le rayon d'un supermarché",
+     "credit": "via franceinfo",
+     "eyebrow": "Conjoncture",
+     "title": "Les entreprises attendent la présidentielle",
+     "text": [
+      "Le PIB a reculé de 0,2 % au troisième trimestre ; l'Insee prévoit +0,3 % au quatrième, puis +0,1 % par trimestre au premier semestre 2027. L'acquis de croissance à la mi-2027 ne serait que de 0,3 % (Insee, via Boursorama).",
+      "Dans les services, l'indice PMI est tombé à 46 en décembre, contre 47,1 en novembre : sous 50, l'activité recule. Selon Aktionnaire, les entreprises privées suspendent leurs investissements en attendant l'issue de l'élection. La première organisation patronale espère que la dégradation de l'emploi apportera du « réalisme » à la campagne (FT Newswrap)."
+     ],
+     "why": "La hausse du chômage touche d'abord les jeunes et les seniors (Insee, via Boursorama). L'Insee décrit une « morosité persistante » (franceinfo) : 2027 ne ferait guère mieux que 2026. C'est un cas d'école de l'effet de l'incertitude sur l'investissement.",
+     "rep": 3,
+     "sources": [
+      "Cosmos Finance",
+      "Aktionnaire",
+      "FT Newswrap",
+      "Insee (web)",
+      "Boursorama (web)",
+      "franceinfo (web)"
+     ],
+     "more": [
+      "<b>L'indice PMI.</b> Une enquête mensuelle auprès des directeurs d'achat : au-dessus de 50, l'activité progresse ; en dessous, elle recule.",
+      "<b>L'acquis de croissance.</b> La croissance annuelle qu'on obtiendrait si le PIB restait stable jusqu'à la fin de l'année."
+     ],
+     "prog": "Croissance, fluctuations et politiques conjoncturelles ; chômage et marché du travail"
+    },
+    {
+     "img": "img/2026-12-17/sans-domicile.jpg",
+     "alt": "Une personne dort sur un matelas posé sur un trottoir, un chien couché à ses pieds",
+     "credit": "AFP, via Sud Radio",
+     "eyebrow": "Pauvreté",
+     "title": "343 000 sans-domicile, dont un tiers de mineurs",
+     "text": [
+      "Selon l'enquête Sans Domicile de l'Insee et de la Drees, menée au printemps 2025 auprès de plus de 16 000 personnes, environ 343 000 personnes vivaient sans domicile en France métropolitaine (Insee).",
+      "Le profil change : plus de familles et d'enfants. Parmi les plus de 16 ans, 84 % sont immigrés et 42 % sont des femmes. La nuit précédant l'enquête, 7 100 mineurs ont dormi dehors. Une personne sans domicile sur cinq a un emploi (Money Stack, d'après Les Échos)."
+     ],
+     "why": "Le précédent comptage, en 2012, recensait environ 141 500 personnes, mais le champ de l'enquête a été élargi : la comparaison n'est pas directe (Money Stack, Insee). Le fait qu'un emploi ne suffise plus à se loger renvoie à la notion de travailleurs pauvres et à la crise du logement.",
+     "rep": 1,
+     "sources": [
+      "Money Stack",
+      "Insee (web)",
+      "Sud Radio (web)"
+     ],
+     "more": [
+      "<b>Sans-domicile et sans-abri.</b> Un sans-domicile dort dans un hébergement d'urgence, un hôtel social ou dehors ; le sans-abri, lui, dort dans la rue ou un lieu non prévu pour l'habitation."
+     ],
+     "prog": "Pauvreté, inégalités et politiques de redistribution"
+    },
+    {
+     "eyebrow": "Finances publiques",
+     "title": "Trop grosse pour faire faillite, trop chère pour être sauvée",
+     "text": [
+      "Avec une dette proche de 120 % du PIB, la France inquiète Bruxelles. Le fonds de secours européen dispose de 500 Md€, alors qu'un sauvetage comparable à celui de la Grèce pourrait demander environ 1 273 Md€ ; les banques étrangères détiennent près de 193 Md€ de dette française (HyperTextes).",
+      "Sébastien Lecornu a résisté à quatre nouvelles motions de censure ; l'adoption définitive du budget 2027 est attendue vendredi (Aktionnaire). Les salariés pourraient débloquer jusqu'à 7 500 € d'épargne salariale en 2027, si la loi est adoptée (Cosmos Finance)."
+     ],
+     "why": "La présidentielle de 2027 coûterait près de 288 M€ aux contribuables, +20 % par rapport à 2022, surtout à cause de l'envoi des professions de foi (HyperTextes). Le débat sur un retour de la taxe d'habitation pour financer les communes reprend aussi (Cosmos Finance).",
+     "rep": 3,
+     "sources": [
+      "HyperTextes",
+      "Aktionnaire",
+      "Cosmos Finance"
+     ],
+     "more": [
+      "<b>Le risque systémique.</b> Quand un pays est trop gros, son défaut menacerait les banques de toute la zone : c'est la logique du « too big to fail »."
+     ],
+     "prog": "Dette publique, politique budgétaire et zone euro"
+    }
+   ]
+  },
+  {
+   "title": "IA : le doute gagne la finance",
+   "stories": [
+    {
+     "eyebrow": "Bourse",
+     "title": "Nvidia a perdu la moitié de sa valeur en deux mois",
+     "text": [
+      "L'action Nvidia a été divisée par deux depuis son pic de début octobre : environ 2 900 Md$ de capitalisation se sont évaporés (FT Newswrap, myFT, Cosmos Finance). Selon Crypto Briefing, le titre a clôturé à 123,62 $ le 14 décembre, contre un record de 239,24 $ le 6 octobre.",
+      "En cause : le scandale autour de Jensen Huang, qui a admis d'autres liaisons (Aktionnaire), le contrôle accru des dépenses dans l'IA et la rivalité sino-américaine. Le secrétaire au Commerce Howard Lutnick doit s'expliquer devant le Congrès sur des puces avancées parvenues à des acheteurs chinois (myFT)."
+     ],
+     "why": "Au G20, Xi Jinping et Donald Trump auraient convenu de « coopérer » sur les semi-conducteurs, selon les médias chinois (myFT, FT Newswrap). Mais le Congrès, passé aux démocrates, y est opposé, et la promesse pourrait ne pas tenir (Aktionnaire). Côté Bourse, le S&P 500 a effacé l'essentiel de ses gains de l'année depuis octobre (FT Opinion).",
+     "rep": 5,
+     "sources": [
+      "myFT",
+      "FT Newswrap",
+      "Cosmos Finance",
+      "Aktionnaire",
+      "FT Opinion",
+      "Crypto Briefing (web)"
+     ],
+     "more": [
+      "<b>Capitalisation boursière.</b> Le cours de l'action multiplié par le nombre d'actions : c'est la valeur que le marché donne à l'entreprise."
+     ],
+     "prog": "Marchés financiers, valorisation et instabilité financière"
+    },
+    {
+     "img": "img/2026-12-17/bowman.jpg",
+     "alt": "Michelle Bowman, lunettes noires, témoigne devant une commission",
+     "credit": "via myFT",
+     "eyebrow": "Stabilité financière",
+     "title": "La Fed s'inquiète du financement des data centers",
+     "text": [
+      "Michelle Bowman, vice-présidente de la Fed chargée de la supervision bancaire, alerte : le financement de plus en plus opaque du boom de l'IA pourrait provoquer une chute des marchés et un resserrement du crédit (myFT, FT Newswrap).",
+      "Dans son rapport de novembre, la Fed estimait que les plus grandes banques américaines avaient près de 1 000 Md$ d'exposition aux géants de la tech, aux promoteurs de data centers et aux véhicules de crédit privé ; 87 % des acteurs interrogés citaient l'IA comme un risque, contre 50 % six mois plus tôt (Axios)."
+     ],
+     "why": "Le FT juge que la construction des infrastructures d'IA est « plus de deux fois plus chère » que la bulle des télécoms (myFT). Un partenaire d'Anthropic dans les data centers a dû payer un taux élevé pour emprunter 5 Md$ (myFT) : le crédit se renchérit. Robert Armstrong prévient que la Fed ne pourrait pas sauver les marchés si la correction s'aggrave (FT Opinion).",
+     "rep": 3,
+     "sources": [
+      "myFT",
+      "FT Newswrap",
+      "FT Opinion",
+      "Axios (web)"
+     ],
+     "more": [
+      "<b>Le crédit privé.</b> Des prêts accordés par des fonds plutôt que par des banques : moins réglementés, donc moins visibles pour les superviseurs."
+     ],
+     "prog": "Instabilité financière, crises et régulation bancaire"
+    },
+    {
+     "eyebrow": "Anthropic",
+     "title": "17 Md$ de puces Nvidia et un marché noir en Chine",
+     "text": [
+      "Nvidia est proche de vendre pour 17 Md$ de puces à Anthropic, dans un montage financé par Wall Street (myFT). Anthropic discute avec des banques et des fonds pour lever cette somme (Aktionnaire).",
+      "Anthropic interdit l'usage de ses modèles en Chine, mais un réseau mondial de revendeurs permet à des entreprises chinoises d'accéder à Claude (myFT, FT Newswrap)."
+     ],
+     "why": "Les puces d'IA deviennent un actif financé par la dette, comme un avion ou un immeuble. Côté chinois, le durcissement des exportations américaines oblige déjà Tencent à revoir ses ambitions en IA (Aktionnaire).",
+     "rep": 3,
+     "sources": [
+      "myFT",
+      "FT Newswrap",
+      "Aktionnaire"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Capitalisme français : qui possède quoi ?",
+   "stories": [
+    {
+     "img": "img/2026-12-17/cac40.jpg",
+     "alt": "Graphique de la part des non-résidents dans le capital des sociétés françaises, de 2015 à 2025",
+     "credit": "Les Échos / Banque de France, via Cosmos Finance",
+     "eyebrow": "Actionnariat",
+     "title": "La moitié du CAC 40 appartient à l'étranger",
+     "text": [
+      "Fin 2025, les non-résidents détenaient 50,3 % du capital des sociétés françaises du CAC 40, soit 1 169 Md€ d'actions sur 2 325 Md€, le niveau le plus élevé depuis 2018. Sur les 34 sociétés françaises de l'indice, 17 sont détenues en majorité par des non-résidents, dont 7 à plus de 75 % (Cosmos Finance, Aktionnaire, Banque de France).",
+      "Paradoxe : en 2025, les étrangers ont vendu 7,9 Md€ d'actions françaises de plus qu'ils n'en ont acheté. Mais les Français ont vendu davantage (17 Md€), et les groupes ont racheté environ 25 Md€ de leurs propres actions (Cosmos Finance)."
+     ],
+     "why": "Environ 40 % des détenteurs étrangers sont en zone euro et 34 % aux États-Unis ; la part des îles Caïmans est passée de 0,4 % en 2021 à plus de 3 %, en lien avec les fonds spéculatifs (Cosmos Finance). La France reste moins internationalisée que l'Allemagne (58 % pour l'ensemble des actions cotées) ou les Pays-Bas (90 %) (Aktionnaire).",
+     "rep": 2,
+     "sources": [
+      "Cosmos Finance",
+      "Aktionnaire",
+      "Banque de France (web)"
+     ],
+     "more": [
+      "<b>Les rachats d'actions.</b> Une entreprise rachète ses propres titres puis les annule : chaque actionnaire restant détient une part plus grande."
+     ],
+     "prog": "Financiarisation, gouvernance d'entreprise et mondialisation financière"
+    },
+    {
+     "eyebrow": "Bourse",
+     "title": "Renault dépasse Stellantis, Inditex dépasse LVMH",
+     "text": [
+      "Stellantis a chuté de 71 % en Bourse depuis janvier : sa capitalisation est tombée à 8,08 Md€, contre 8,12 Md€ pour Renault, alors qu'il a vendu 5,5 millions de voitures en 2025 contre 2,34 millions (Cosmos Finance, Aktionnaire).",
+      "Pour la première fois depuis 2017, Inditex, maison mère de Zara, vaut plus que LVMH en Bourse : 179 Md€ contre 177 Md€ (Aktionnaire). L'action LVMH a perdu 38 % depuis janvier ; Louis Vuitton aurait trop augmenté ses prix et perdrait des clients (Money Stack)."
+     ],
+     "why": "La Bourse valorise les profits futurs, pas la taille : un groupe qui vend plus mais gagne moins peut valoir moins. Le luxe européen doit aussi repenser son modèle après la fin des achats massifs des clients chinois (FT Newswrap).",
+     "rep": 4,
+     "sources": [
+      "Aktionnaire",
+      "Cosmos Finance",
+      "Money Stack",
+      "FT Newswrap"
+     ]
+    },
+    {
+     "eyebrow": "Concentrations",
+     "title": "TF1 veut M6, L'Oréal entre chez Armani",
+     "text": [
+      "TF1 négocie en exclusivité le rachat de M6, valorisé 1,9 Md€, pour peser face aux plateformes numériques qui font baisser le prix de la publicité (Money Stack). L'opération ne peut pas aboutir avant mai 2028 en raison de la loi de 1986 sur l'audiovisuel (JeChange).",
+      "L'Oréal (10 %) et EssilorLuxottica (2 %) vont entrer au capital du groupe Armani, comme l'avait prévu Giorgio Armani dans son testament ; la fondation et les héritiers gardent le contrôle (Aktionnaire)."
+     ],
+     "why": "Les médias traditionnels se regroupent pour survivre face aux géants du numérique ; l'autorité de la concurrence devra juger si le nouvel ensemble domine trop le marché publicitaire.",
+     "rep": 2,
+     "sources": [
+      "Money Stack",
+      "Aktionnaire",
+      "JeChange (web)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Commerce et monnaie : le monde se réorganise",
+   "stories": [
+    {
+     "eyebrow": "Libre-échange",
+     "title": "L'Europe et l'Inde ouvrent leurs marchés",
+     "text": [
+      "L'UE et l'Inde concluent un accord de libre-échange : 2 milliards d'habitants et près de 25 % du PIB mondial. 90 % des droits de douane seraient supprimés ou réduits ; en Inde, la taxe sur les voitures européennes passerait de 110 % à 10 %, celle sur les vins de 150 % à 20 % (Cosmos Finance).",
+      "Les négociations avaient été conclues le 27 janvier 2026 ; le Parlement européen doit encore donner son accord avant l'entrée en vigueur (EEAS)."
+     ],
+     "why": "Bruxelles et New Delhi diversifient leurs échanges face aux États-Unis et à la Chine (Cosmos Finance). Ailleurs, la Turquie menace de représailles contre les projets européens « Made in Europe », et l'UE se rapproche d'un accord avec le Royaume-Uni sur l'acier (FT Newswrap).",
+     "rep": 2,
+     "sources": [
+      "Cosmos Finance",
+      "FT Newswrap",
+      "EEAS (web)"
+     ],
+     "more": [
+      "<b>Zone de libre-échange.</b> Les pays membres suppriment leurs droits de douane entre eux mais gardent chacun leur politique commerciale envers le reste du monde."
+     ],
+     "prog": "Commerce international, régionalisation et protectionnisme"
+    },
+    {
+     "eyebrow": "Matières et monnaies",
+     "title": "Terres rares brésiliennes et yuan trop faible",
+     "text": [
+      "Le Brésil détient 21 millions de tonnes de terres rares, près d'un quart des réserves mondiales, mais n'en a extrait que 2 000 tonnes en 2025, contre 270 000 pour la Chine. Il menace de limiter ses exportations vers les États-Unis pour peser face à Donald Trump (Cosmos Finance).",
+      "Pour le FT, le G20 a manqué l'occasion de demander à la Chine de laisser sa monnaie s'apprécier (FT Opinion, myFT). Les taux d'emprunt chinois sont au plus bas : croissance faible et déflation persistante (FT Newswrap)."
+     ],
+     "why": "Une monnaie sous-évaluée rend les exportations chinoises moins chères et creuse les déséquilibres mondiaux. Les métaux stratégiques deviennent, eux, une arme de négociation.",
+     "rep": 3,
+     "sources": [
+      "Cosmos Finance",
+      "FT Opinion",
+      "myFT",
+      "FT Newswrap"
+     ],
+     "prog": "Change, déséquilibres mondiaux et géopolitique des ressources"
+    },
+    {
+     "eyebrow": "Paiements",
+     "title": "Feu vert politique pour l'euro numérique",
+     "text": [
+      "Le Conseil de l'UE et le Parlement européen ont trouvé un accord provisoire le 10 décembre sur les règles de l'euro numérique, gratuit et utilisable hors ligne (France Épargne). Chaque portefeuille serait plafonné ; Christine Lagarde a évoqué environ 3 000 € (Money Stack, Presse-citron).",
+      "L'objectif est de moins dépendre de Visa et Mastercard. Les premiers paiements ne sont pas attendus avant 2029 (Money Stack)."
+     ],
+     "why": "Une monnaie de banque centrale accessible à tous pose une question de souveraineté, mais aussi un risque pour les banques si les dépôts s'y déplacent : d'où le plafond.",
+     "rep": 1,
+     "sources": [
+      "Money Stack",
+      "France Épargne (web)"
+     ],
+     "prog": "Monnaie et financement de l'économie"
+    }
+   ]
+  },
+  {
+   "title": "Royaume-Uni et rapports de force",
+   "stories": [
+    {
+     "eyebrow": "Royaume-Uni",
+     "title": "Burnham dévoile son plan, la Banque d'Angleterre décide",
+     "text": [
+      "Le Premier ministre Andy Burnham présente son « Plan pour la Grande-Bretagne » sur dix ans, financé par des économies dans d'autres dépenses. L'inflation est restée stable à 3,6 %, ce qui réduit les arguments pour une hausse des taux (FT Newswrap).",
+      "Chaque foyer paiera une contribution annuelle de 150 £ pour la BBC, au lieu de la redevance actuelle de 180 £ ; la BBC devra aussi quitter Londres (FT Newswrap, Aktionnaire)."
+     ],
+     "why": "Une majorité étroite d'économistes interrogés par Reuters attend un maintien du taux directeur à 4 % ce jeudi ; la BCE se réunit le même jour (Global Banking & Finance). Andy Burnham dit vouloir rester dix ans à Downing Street (FT Newswrap).",
+     "rep": 2,
+     "sources": [
+      "FT Newswrap",
+      "Aktionnaire",
+      "Global Banking & Finance (web)"
+     ],
+     "prog": "Politique monétaire et inflation"
+    },
+    {
+     "eyebrow": "Géopolitique",
+     "title": "Pourquoi les hommes forts sont faibles à l'étranger",
+     "text": [
+      "Pour Janan Ganesh, la puissance de Donald Trump dans son pays ne se traduit pas à l'extérieur : il n'a toujours pas vaincu l'Iran, et la Russie poursuit sa guerre en Ukraine. Aucun État n'a assez de poids pour imposer sa volonté au monde (FT Opinion).",
+      "L'Iran a multiplié les frappes contre des pétroliers dans le Golfe, l'une des semaines les plus intenses depuis le début de la guerre (FT Newswrap). Les émissaires américains Steve Witkoff et Jared Kushner supervisent en Biélorussie un échange de prisonniers russes et ukrainiens, et le FMI s'apprête à financer de nouveau l'Ukraine (FT Newswrap)."
+     ],
+     "why": "Selon Ganesh, libéraux comme populistes ont intérêt à exagérer la force des hommes forts : les premiers pour mobiliser contre une menace, les seconds parce que le « père tout-puissant » est leur idéal (FT Opinion).",
+     "rep": 2,
+     "sources": [
+      "FT Opinion",
+      "FT Newswrap"
+     ]
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  [
+   "Audi",
+   "Volkswagen investit 4,2 Md€ dans la première usine américaine d'Audi, en Géorgie, pour échapper aux droits de douane ; 4 500 emplois prévus (Cosmos Finance)."
+  ],
+  [
+   "Tabac",
+   "L'UE veut réduire de 800 à 200 le nombre indicatif de cigarettes rapportées d'un autre pays membre (Cosmos Finance)."
+  ],
+  [
+   "Apple",
+   "Accord de 8,5 Md$ avec Micron pour produire des puces mémoire aux États-Unis dès 2028 (Aktionnaire)."
+  ],
+  [
+   "Cinéma",
+   "Sortie simultanée d'Avengers : Doomsday et Dune 3 : certains experts attendent 500 M$ de recettes aux États-Unis le premier week-end (Aktionnaire)."
+  ],
+  [
+   "Italie",
+   "Rome renonce à une « taxe de sortie » sur les résidents qui quittent le pays, après la protestation des expatriés fortunés (FT Newswrap)."
+  ],
+  [
+   "Australie",
+   "La banque centrale a vendu près de la moitié de son or pour renforcer ses réserves de change, alors que le dollar australien faiblit (FT Newswrap)."
+  ],
+  [
+   "Halter",
+   "La start-up de colliers connectés pour vaches lève 255 M$ à une valorisation de 5,3 Md$ (Aktionnaire)."
+  ]
+ ],
+ "good": "Les progrès de l'accès à l'eau, à l'assainissement et à l'hygiène auraient sauvé 3,8 millions de vies depuis 2000, selon un rapport de l'Organisation mondiale de la santé (FT Newswrap).",
+ "map": {
+  "start": "pmi",
+  "nodes": [
+   {
+    "id": "nvidia",
+    "x": 100,
+    "y": 34,
+    "l": [
+     "Nvidia divisée",
+     "par deux"
+    ],
+    "t": "Le choc",
+    "d": "Environ 2 900 Md$ de capitalisation perdus depuis octobre (FT Newswrap)."
+   },
+   {
+    "id": "pmi",
+    "x": 300,
+    "y": 34,
+    "l": [
+     "Attentisme avant",
+     "la présidentielle"
+    ],
+    "t": "Le choc",
+    "d": "PMI des services à 46 en décembre ; les investissements sont suspendus (Aktionnaire)."
+   },
+   {
+    "id": "fed",
+    "x": 100,
+    "y": 122,
+    "l": [
+     "La Fed redoute",
+     "la dette de l'IA"
+    ],
+    "t": "L'alerte",
+    "d": "Financement opaque des data centers, près de 1 000 Md$ d'exposition bancaire (myFT, Axios)."
+   },
+   {
+    "id": "insee",
+    "x": 300,
+    "y": 122,
+    "l": [
+     "PIB : +0,2 %",
+     "en 2026"
+    ],
+    "t": "La conséquence",
+    "d": "Puis +0,1 % par trimestre début 2027 (Insee)."
+   },
+   {
+    "id": "credit",
+    "x": 100,
+    "y": 210,
+    "l": [
+     "Emprunter coûte",
+     "plus cher"
+    ],
+    "t": "Le mécanisme",
+    "d": "Un partenaire d'Anthropic paie un taux élevé sur 5 Md$ de dette (myFT)."
+   },
+   {
+    "id": "emploi",
+    "x": 300,
+    "y": 210,
+    "l": [
+     "120 000 emplois",
+     "privés détruits"
+    ],
+    "t": "Le marché du travail",
+    "d": "Sur un an, d'ici juin 2027 (Insee)."
+   },
+   {
+    "id": "sp",
+    "x": 100,
+    "y": 298,
+    "l": [
+     "Le S&P 500 efface",
+     "ses gains annuels"
+    ],
+    "t": "La contagion",
+    "d": "Depuis le pic d'octobre ; la Fed ne pourrait pas tout sauver (FT Opinion)."
+   },
+   {
+    "id": "chomage",
+    "x": 300,
+    "y": 298,
+    "l": [
+     "Chômage à 8,5 %",
+     "à la mi-2027"
+    ],
+    "t": "Le résultat",
+    "d": "Contre 8,2 % au troisième trimestre 2026 (Insee)."
+   },
+   {
+    "id": "pauvrete",
+    "x": 300,
+    "y": 386,
+    "l": [
+     "343 000",
+     "sans-domicile"
+    ],
+    "t": "Le symptôme",
+    "d": "Une personne sans domicile sur cinq travaille (Money Stack, Insee)."
+   }
+  ],
+  "edges": [
+   [
+    "nvidia",
+    "fed"
+   ],
+   [
+    "fed",
+    "credit"
+   ],
+   [
+    "credit",
+    "sp"
+   ],
+   [
+    "pmi",
+    "insee"
+   ],
+   [
+    "insee",
+    "emploi"
+   ],
+   [
+    "emploi",
+    "chomage"
+   ],
+   [
+    "chomage",
+    "pauvrete"
+   ]
+  ]
+ },
+ "dossiers": [
+  {
+   "eyebrow": "Conjoncture",
+   "title": "Quand l'incertitude bloque la croissance",
+   "q": "L'Insee ne prévoit que 0,2 % de croissance en 2026 et presque rien début 2027. Les entreprises attendent l'issue de la présidentielle avant d'investir. Faut-il relancer l'économie, ou d'abord rassurer sur les finances publiques ?",
+   "steps": [
+    [
+     "L'incertitude",
+     "Une élection décisive en 2027.",
+     "Les entreprises privées suspendent leurs investissements (Aktionnaire)."
+    ],
+    [
+     "L'attentisme",
+     "Les services freinent.",
+     "L'indice PMI des services tombe à 46 en décembre (Aktionnaire)."
+    ],
+    [
+     "La croissance cale",
+     "+0,2 % en 2026.",
+     "Puis +0,1 % par trimestre au premier semestre 2027 (Insee)."
+    ],
+    [
+     "L'emploi recule",
+     "120 000 postes privés en moins.",
+     "Le chômage monterait à 8,5 % à la mi-2027 (Insee)."
+    ],
+    [
+     "La contrainte budgétaire",
+     "Une dette proche de 120 % du PIB.",
+     "Peu de marge pour une relance publique (HyperTextes)."
+    ]
+   ],
+   "split": [
+    [
+     "Relancer",
+     "Quand la demande manque, l'État doit soutenir l'activité ; couper les dépenses en pleine stagnation aggrave le chômage et le ratio dette/PIB."
+    ],
+    [
+     "Rassurer d'abord",
+     "Avec une dette élevée, une relance peut inquiéter les marchés et faire monter les taux ; la clarté budgétaire réduit l'incertitude qui freine l'investissement."
+    ]
+   ],
+   "refs": [
+    "<b>John Maynard Keynes (1936).</b> Les « esprits animaux » : l'investissement dépend de la confiance des entrepreneurs, pas seulement des taux.",
+    "<b>Arthur Okun (1962).</b> La loi d'Okun relie le ralentissement de la croissance à la hausse du chômage.",
+    "<b>Baker, Bloom et Davis (2016).</b> Leur indice d'incertitude de politique économique montre que l'incertitude réduit l'investissement et l'emploi.",
+    "<b>Alberto Alesina.</b> Défendait l'idée d'une austérité qui peut rassurer et soutenir la croissance, idée très contestée."
+   ],
+   "accroche": "« Morosité persistante » : c'est ainsi que l'Insee résume l'économie française à l'approche de la présidentielle. Quand les entreprises attendent pour investir, l'incertitude politique devient un coût économique.",
+   "sujets": [
+    "L'incertitude freine-t-elle la croissance ?",
+    "Faut-il une relance budgétaire quand la dette est élevée ?",
+    "Croissance et emploi évoluent-ils toujours ensemble ?"
+   ]
+  },
+  {
+   "eyebrow": "Financiarisation",
+   "title": "À qui appartiennent les grandes entreprises françaises ?",
+   "q": "Les étrangers détiennent 50,3 % du CAC 40. Est-ce le signe de l'attractivité de la France, ou une perte de contrôle sur ses fleurons ?",
+   "steps": [
+    [
+     "L'épargne mondiale",
+     "Des fonds cherchent des actifs rentables.",
+     "40 % des détenteurs étrangers sont en zone euro, 34 % aux États-Unis (Cosmos Finance)."
+    ],
+    [
+     "Les ventes nettes",
+     "Les étrangers vendent pourtant.",
+     "7,9 Md€ de ventes nettes en 2025, un record depuis au moins dix ans (Cosmos Finance)."
+    ],
+    [
+     "Les rachats d'actions",
+     "Les groupes rachètent leurs titres.",
+     "Environ 25 Md€ de rachats en 2025 (Cosmos Finance)."
+    ],
+    [
+     "L'effet mécanique",
+     "Moins d'actions en circulation.",
+     "La part des étrangers monte à 50,3 % sans achats nouveaux (Banque de France)."
+    ],
+    [
+     "Les dividendes",
+     "La rente part à l'étranger.",
+     "Les profits de LVMH, Airbus ou TotalEnergies enrichissent aussi des épargnants étrangers (Cosmos Finance)."
+    ]
+   ],
+   "split": [
+    [
+     "Un atout",
+     "Les capitaux étrangers financent les entreprises, baissent leur coût du capital et témoignent de la confiance des investisseurs ; la France reste moins ouverte que l'Allemagne ou les Pays-Bas."
+    ],
+    [
+     "Un risque",
+     "Des actionnaires lointains peuvent privilégier le rendement à court terme ; les dividendes sortent du pays ; et les fonds spéculatifs, comme ceux des Caïmans, peuvent fuir vite en cas de crise."
+    ]
+   ],
+   "refs": [
+    "<b>Berle et Means (1932).</b> Séparation entre la propriété (actionnaires dispersés) et le contrôle (dirigeants).",
+    "<b>Jensen et Meckling (1976).</b> La théorie de l'agence : comment aligner les dirigeants sur les intérêts des actionnaires.",
+    "<b>William Lazonick (2014).</b> « Des profits sans prospérité » : les rachats d'actions détournent les profits de l'investissement.",
+    "<b>François Chesnais.</b> La mondialisation financière et la montée du pouvoir des investisseurs institutionnels."
+   ],
+   "accroche": "Acheter un sac Louis Vuitton ou faire le plein chez TotalEnergies, c'est aussi enrichir des épargnants américains ou japonais : la moitié du CAC 40 appartient à des non-résidents. La nationalité d'une entreprise a-t-elle encore un sens ?",
+   "sujets": [
+    "La mondialisation financière menace-t-elle la souveraineté économique ?",
+    "Les rachats d'actions nuisent-ils à l'investissement ?",
+    "Qui contrôle l'entreprise : actionnaires ou dirigeants ?"
+   ]
+  },
+  {
+   "eyebrow": "Marchés",
+   "title": "IA : une bulle qui se dégonfle ?",
+   "q": "Nvidia a perdu la moitié de sa valeur en deux mois, et la Fed s'inquiète de la dette qui finance les data centers. La correction est-elle saine, ou le début d'une crise financière ?",
+   "steps": [
+    [
+     "La promesse",
+     "Des profits futurs immenses.",
+     "Les marchés ont fait de Nvidia le baromètre de l'IA (Cosmos Finance)."
+    ],
+    [
+     "L'investissement",
+     "Des data centers financés à crédit.",
+     "Près de 1 000 Md$ d'exposition des grandes banques (Axios)."
+    ],
+    [
+     "Le doute",
+     "Coûts et revenus ne suivent pas.",
+     "Une construction « plus de deux fois plus chère » que la bulle des télécoms (myFT)."
+    ],
+    [
+     "Le taux d'actualisation",
+     "Des profits lointains valent moins.",
+     "Quand les taux et le risque montent, les valeurs de croissance chutent le plus."
+    ],
+    [
+     "La contagion",
+     "Les marchés reculent.",
+     "Le S&P 500 efface l'essentiel de ses gains depuis octobre (FT Opinion)."
+    ]
+   ],
+   "calc": true,
+   "split": [
+    [
+     "Une bulle",
+     "Les dépenses dépassent largement les revenus de l'IA, la dette est opaque et la chute de Nvidia rappelle l'éclatement de la bulle Internet."
+    ],
+    [
+     "Une correction",
+     "La technologie est bien réelle, les profits de l'IA existent ; une baisse des cours peut simplement corriger des excès sans crise bancaire."
+    ]
+   ],
+   "refs": [
+    "<b>Hyman Minsky.</b> La stabilité engendre l'instabilité : l'euphorie pousse à s'endetter jusqu'au retournement.",
+    "<b>Charles Kindleberger (1978).</b> Manias, Panics and Crashes : les bulles suivent un cycle de déplacement, d'euphorie et de panique.",
+    "<b>Robert Shiller (2000).</b> « Exubérance irrationnelle » : les prix s'éloignent des fondamentaux sous l'effet des récits.",
+    "<b>Carlota Perez (2002).</b> Chaque révolution technologique passe par une bulle financière avant son déploiement."
+   ],
+   "accroche": "Si la bulle de l'IA doit éclater, mieux vaut que ce soit avant que des milliers de milliards soient dépensés. La chute de Nvidia pose une question classique : les marchés anticipent-ils l'avenir ou l'inventent-ils ?",
+   "sujets": [
+    "Les bulles financières sont-elles inévitables ?",
+    "L'innovation a-t-elle besoin de la spéculation ?",
+    "Comment les taux d'intérêt influencent-ils la valeur des actifs ?"
+   ]
+  }
+ ],
+ "flash": [
+  [
+   "0,2 %",
+   "Croissance 2026",
+   "Prévision de l'Insee pour le PIB français, contre 0,4 % auparavant (Insee)."
+  ],
+  [
+   "8,5 %",
+   "Chômage",
+   "Taux attendu à la mi-2027 (Insee)."
+  ],
+  [
+   "46",
+   "PMI services",
+   "Indice de décembre en France, contre 47,1 en novembre (Aktionnaire)."
+  ],
+  [
+   "343 000",
+   "Sans-domicile",
+   "Personnes sans domicile en France métropolitaine au printemps 2025 (Insee, Drees)."
+  ],
+  [
+   "50,3 %",
+   "CAC 40",
+   "Part détenue par des non-résidents fin 2025 (Banque de France)."
+  ],
+  [
+   "2 900 Md$",
+   "Nvidia",
+   "Capitalisation perdue depuis le pic d'octobre (FT Newswrap)."
+  ],
+  [
+   "17 Md$",
+   "Anthropic",
+   "Montant des puces Nvidia qu'Anthropic s'apprête à acheter grâce à un financement de Wall Street (myFT)."
+  ],
+  [
+   "3,6 %",
+   "Inflation britannique",
+   "Taux stable, contre une hausse attendue (FT Newswrap)."
+  ],
+  [
+   "3,8 millions",
+   "Vies sauvées",
+   "Grâce à l'accès à l'eau et à l'assainissement depuis 2000 (OMS, via FT Newswrap)."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Quelle croissance l'Insee prévoit-il pour la France en 2026 ?",
+   "o": [
+    "0,2 %",
+    "0,8 %",
+    "1,2 %",
+    "−0,5 %"
+   ],
+   "a": 0,
+   "e": "0,2 %, contre 0,4 % dans la prévision précédente (Insee)."
+  },
+  {
+   "q": "À quel niveau l'Insee attend-il le chômage à la mi-2027 ?",
+   "o": [
+    "7,1 %",
+    "7,8 %",
+    "8,5 %",
+    "10 %"
+   ],
+   "a": 2,
+   "e": "8,5 %, contre 8,2 % au troisième trimestre 2026 (Insee)."
+  },
+  {
+   "q": "Que signifie un indice PMI de 46 ?",
+   "o": [
+    "Une inflation de 4,6 %",
+    "Une activité en recul",
+    "Une croissance de 46 %",
+    "Un chômage en baisse"
+   ],
+   "a": 1,
+   "e": "Sous 50, l'activité se contracte ; au-dessus, elle progresse."
+  },
+  {
+   "q": "Quelle part des personnes sans domicile a un emploi ?",
+   "o": [
+    "Aucune",
+    "Une sur vingt",
+    "Une sur cinq",
+    "La moitié"
+   ],
+   "a": 2,
+   "e": "Une sur cinq : avoir un emploi ne suffit pas pour se loger (Money Stack)."
+  },
+  {
+   "q": "Comment la part des étrangers dans le CAC 40 a-t-elle pu monter alors qu'ils ont vendu des actions ?",
+   "o": [
+    "Par une hausse des dividendes",
+    "Par les rachats d'actions et les ventes des Français",
+    "Par une baisse du nombre de sociétés",
+    "Par une décision de l'AMF"
+   ],
+   "a": 1,
+   "e": "Les Français ont vendu davantage et les entreprises ont racheté environ 25 Md€ de leurs titres (Cosmos Finance)."
+  },
+  {
+   "q": "Quel constructeur vaut désormais plus que Stellantis en Bourse ?",
+   "o": [
+    "Volkswagen",
+    "Renault",
+    "Tesla",
+    "Toyota"
+   ],
+   "a": 1,
+   "e": "Renault : 8,12 Md€ contre 8,08 Md€, malgré des ventes deux fois plus faibles (Cosmos Finance)."
+  },
+  {
+   "q": "Qui a alerté sur le financement opaque des data centers ?",
+   "o": [
+    "La BCE",
+    "Le FMI",
+    "La vice-présidente de la Fed chargée de la supervision",
+    "La Banque d'Angleterre"
+   ],
+   "a": 2,
+   "e": "Michelle Bowman, à la Fed (myFT, FT Newswrap)."
+  },
+  {
+   "q": "Que remplace la nouvelle contribution de 150 £ au Royaume-Uni ?",
+   "o": [
+    "La taxe foncière",
+    "La redevance BBC de 180 £",
+    "L'impôt sur le revenu",
+    "La TVA sur l'énergie"
+   ],
+   "a": 1,
+   "e": "Elle remplace la redevance de 180 £ qui finançait la BBC (FT Newswrap)."
+  }
+ ],
+ "colle": {
+  "title": "L'incertitude politique est-elle un frein à la croissance ?",
+  "parts": [
+   [
+    "L'incertitude freine l'investissement et l'emploi",
+    [
+     "Les « esprits animaux » de Keynes : sans confiance, on reporte les projets",
+     "France 2026 : PMI à 46, investissements suspendus avant la présidentielle (Aktionnaire)",
+     "Croissance de 0,2 % et 120 000 emplois privés détruits d'ici juin 2027 (Insee)"
+    ]
+   ],
+   [
+    "Mais elle n'explique pas tout",
+    [
+     "Des causes structurelles : dette proche de 120 % du PIB, faible productivité",
+     "Un choc extérieur : guerre au Moyen-Orient, prix de l'énergie, rivalités commerciales",
+     "D'autres pays sans échéance électorale ralentissent aussi"
+    ]
+   ],
+   [
+    "Réduire l'incertitude pour relancer",
+    [
+     "Des règles budgétaires crédibles et lisibles",
+     "Une politique monétaire prévisible (forward guidance)",
+     "La stabilité fiscale comme condition de l'investissement de long terme"
+    ]
+   ]
+  ]
+ },
+ "matrix": {
+  "cols": [
+   "FT Opinion",
+   "myFT",
+   "FT Newswrap",
+   "Aktionnaire",
+   "Cosmos Finance",
+   "Money Stack",
+   "HyperTextes",
+   "Insee",
+   "Boursorama",
+   "franceinfo",
+   "Sud Radio",
+   "Axios",
+   "Crypto Briefing",
+   "Banque de France",
+   "JeChange",
+   "EEAS",
+   "France Épargne",
+   "Presse-citron",
+   "Global Banking & Finance"
+  ],
+  "rows": [
+   [
+    "Nvidia divisée par deux",
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Conjoncture française",
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Renault, Stellantis, LVMH",
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "La Fed et la dette de l'IA",
+    [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Anthropic et les puces",
+    [
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Dette et budget français",
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Chine : monnaie et terres rares",
+    [
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "CAC 40 détenu par l'étranger",
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Royaume-Uni : Burnham, BBC, taux",
+    [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    "343 000 sans-domicile",
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Accord UE-Inde",
+    [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Euro numérique",
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ]
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "FT Opinion",
+   "newsletter, jeu. 17",
+   "Hommes forts et politique étrangère (Janan Ganesh), marchés et Fed (Robert Armstrong), yuan, Afrique, Eurostar"
+  ],
+  [
+   "myFT Daily Digest",
+   "newsletter, jeu. 17",
+   "Fed et financement de l'IA, Nvidia, Anthropic, Claude en Chine, Google et la FTC, Trump et Xi, prix aux États-Unis"
+  ],
+  [
+   "FT Newswrap",
+   "newsletter, mer. 16",
+   "Plan Burnham, inflation britannique, BBC, Iran, Fed, Nvidia, Chine, emploi en France, UE, Ukraine, OMS"
+  ],
+  [
+   "Aktionnaire",
+   "newsletter, jeu. 17",
+   "PMI français, Inditex et LVMH, Renault et Stellantis, Armani, puces chinoises, BBC, CAC 40, budget 2027, Apple, Anthropic, Halter"
+  ],
+  [
+   "Cosmos Finance (Économix)",
+   "newsletter, jeu. 17",
+   "CAC 40 et non-résidents, UE-Inde, tabac, Audi, Nvidia, Stellantis, épargne salariale, terres rares, taxe d'habitation, Insee"
+  ],
+  [
+   "Money Stack",
+   "newsletter, jeu. 17",
+   "343 000 sans-domicile, LVMH, TF1-M6, euro numérique, taux américains"
+  ],
+  [
+   "HyperTextes",
+   "newsletter, mer. 16",
+   "Dette française, coût de la présidentielle, mobilisations, entreprises fictives pour l'IA, Skydive"
+  ],
+  [
+   "Insee",
+   "web, 16 déc.",
+   "Note de conjoncture et enquête Sans Domicile 2025"
+  ],
+  [
+   "Boursorama (AFP)",
+   "web, 16 déc.",
+   "Chômage à 8,5 %, croissance trimestrielle, emplois détruits"
+  ],
+  [
+   "franceinfo",
+   "web, 16 déc.",
+   "« Morosité persistante » selon l'Insee ; photo"
+  ],
+  [
+   "Sud Radio",
+   "web, déc.",
+   "Enquête Sans Domicile ; photo"
+  ],
+  [
+   "Axios",
+   "web, nov.",
+   "Rapport de stabilité financière de la Fed : exposition des banques à l'IA"
+  ],
+  [
+   "Crypto Briefing",
+   "web, déc.",
+   "Cours de clôture de Nvidia, record et point bas"
+  ],
+  [
+   "Banque de France",
+   "web, déc.",
+   "Détention du CAC 40 par les non-résidents"
+  ],
+  [
+   "JeChange",
+   "web, déc.",
+   "Calendrier du rachat de M6 par TF1"
+  ],
+  [
+   "EEAS (UE)",
+   "web, janv.",
+   "Conclusion des négociations UE-Inde"
+  ],
+  [
+   "France Épargne",
+   "web, déc.",
+   "Accord provisoire sur l'euro numérique"
+  ],
+  [
+   "Presse-citron",
+   "web, déc.",
+   "Plafond évoqué pour l'euro numérique"
+  ],
+  [
+   "Global Banking & Finance (Reuters)",
+   "web, 10 déc.",
+   "Sondage sur la décision de la Banque d'Angleterre et de la BCE"
+  ]
+ ],
+ "ia": {
+  "toc": "Google réserve son modèle de cybersécurité à des partenaires vérifiés, Anthropic veut brancher les agents sur les machines, la course aux puces se finance à crédit, et trois dépôts à installer.",
+  "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+  "signalTitle": "L'IA passe en défense",
+  "signal": [
+   {
+    "img": "img/2026-12-17/titanium.jpg",
+    "alt": "Le nom Gemini Titanium écrit en blanc sur un bouclier bleu stylisé",
+    "credit": "via Google",
+    "eyebrow": "Cybersécurité",
+    "title": "Gemini Titanium, un modèle de Google réservé aux défenseurs",
+    "text": [
+     "Google a présenté le 16 décembre Gemini Titanium, un modèle spécialisé dans la cyberdéfense. Il n'est pas public : seuls des partenaires approuvés y accèdent, via une offre plus encadrée baptisée Fairwind Beacon, avec une vérification supplémentaire (Google).",
+     "Selon Google, testé sur le code de Chromium, il a découvert 140 failles jusque-là inconnues et cinq fois plus de vulnérabilités vérifiées que les modèles concurrents de sa catégorie. Chez Wiz, il a trouvé en 15 minutes un accès non authentifié au cloud, là où plus de 370 heures d'agents n'avaient rien donné de critique (Google)."
+    ],
+    "why": "Les grands laboratoires sortent désormais des modèles trop puissants pour être ouverts à tous et les distribuent sous contrôle. Le même jour, un chercheur chinois dit avoir utilisé le dernier modèle d'OpenAI pour trouver une attaque théorique contre le chiffrement par courbes elliptiques, qui protège une grande partie des échanges numériques (myFT).",
+    "sources": [
+     "Google (web)",
+     "The Neuron (web)",
+     "myFT"
+    ],
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   },
+   {
+    "img": "img/2026-12-17/mhs.jpg",
+    "alt": "Six vignettes colorées montrant des outils : serre-joint, clés plates, câble réseau, plan technique et circuit",
+    "credit": "via Anthropic",
+    "eyebrow": "Agents",
+    "title": "Anthropic et Arm veulent un standard pour piloter les machines",
+    "text": [
+     "Anthropic, l'institut de recherche HHMI Janelia et Arm élargissent le Model Hardware Standard (MHS), une norme qui permet à des agents d'IA de commander des appareils physiques, des capteurs aux robots, avec des limites de sécurité propres à chaque appareil. Il reste en préversion de recherche (Anthropic).",
+     "Infineon rend ses puces compatibles, Universal Robots l'a utilisé pour faire programmer ses bras robotisés par des agents, et AWS l'ajoute à Strands Agents, sa boîte à outils open source. Anthropic prépare l'ouverture du standard en open source (Anthropic)."
+    ],
+    "why": "C'est l'équivalent, pour les machines, de ce qu'a été MCP pour les logiciels : une prise commune. Si le standard devient ouvert, n'importe quel fabricant pourra rendre ses appareils pilotables par un agent, sans développement sur mesure.",
+    "sources": [
+     "Anthropic (web)"
+    ],
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+   },
+   {
+    "eyebrow": "Industrie",
+    "title": "La course aux puces se finance à crédit",
+    "text": [
+     "Nvidia est proche de vendre pour 17 Md$ de puces à Anthropic, dans un montage financé par des acteurs de Wall Street ; c'est le premier volet d'un accord signé par Jensen Huang avec Apollo, Blackstone et Goldman Sachs (myFT). Un partenaire d'Anthropic dans les data centers a payé un taux élevé pour lever 5 Md$ de dette (myFT).",
+     "En parallèle, Anthropic interdit l'usage de Claude en Chine, mais un réseau de revendeurs en vend l'accès à des entreprises chinoises (myFT, FT Newswrap)."
+    ],
+    "why": "La vice-présidente de la Fed chargée de la supervision juge ce financement de plus en plus opaque et y voit un risque pour la stabilité financière (myFT). L'action Nvidia a perdu la moitié de sa valeur depuis octobre (FT Newswrap).",
+    "sources": [
+     "myFT",
+     "FT Newswrap",
+     "Aktionnaire"
+    ]
+   }
+  ],
+  "models": [
+   {
+    "name": "Gemini Titanium",
+    "maker": "Google",
+    "date": "16 déc.",
+    "access": "Modèle de cyberdéfense réservé à des partenaires approuvés, via l'offre Fairwind Beacon.",
+    "price": "Non communiqué"
+   },
+   {
+    "name": "Muse Video 2 et Muse Image 2",
+    "maker": "Meta",
+    "date": "16 déc.",
+    "access": "Vidéos jusqu'à 30 secondes avec son synchronisé, images et retouches ; dans Muse, Meta AI, Instagram, Edits, WhatsApp et Messenger ; API Meta Model et Muse Code pour les développeurs.",
+    "price": "Inclus dans les applis Meta ; tarif API non précisé"
+   },
+   {
+    "name": "Gemini Decision 2",
+    "maker": "Google",
+    "date": "16 déc.",
+    "access": "Modèle rapide de tri et de classement ; Google AI Studio.",
+    "price": "0,10 $ par million de tokens en entrée, sortie gratuite"
+   },
+   {
+    "name": "Loyal 6GB",
+    "maker": "Loyal",
+    "date": "16 déc.",
+    "access": "Assistant personnel à faire tourner sur sa machine, basé sur Qwen 3.8 27B ; fichier de 6,16 Go, poids ouverts sous licence Apache 2.0 (selon The Neuron).",
+    "price": "Gratuit"
+   },
+   {
+    "name": "GPT-6.3 Astra",
+    "maker": "OpenAI",
+    "date": "11 déc.",
+    "access": "Mode persistant qui travaille des heures sur une même tâche, dans Codex et l'API ; quotas triplés pour Plus, Pro et Business (Wolph).",
+    "price": "API : 8 $ / 40 $ par million de tokens (entrée / sortie)"
+   }
+  ],
+  "claudeTitle": "Outils",
+  "claude": [
+   {
+    "k": "Claude Code",
+    "t": "Version 2.1.349 : un Mac fermé ne brûle plus les quotas la nuit",
+    "d": "Corrige un bug où un MacBook capot fermé renvoyait la même longue requête à chaque bref réveil, ce qui épuisait l'usage pendant la nuit. Ajoute l'abonnement aux événements des serveurs MCP (bêta sur Pro, Max et Ultra), un plugin intégré qui cherche dans la documentation de l'API Claude, et le réglage CLAUDE_CODE_WEB_SEARCH_MODEL pour choisir le modèle des recherches web (changelog).",
+    "cmd": "claude update",
+    "cmdLabel": "Terminal"
+   },
+   {
+    "k": "API Claude",
+    "t": "Un kit officiel pour Rust, en bêta publique",
+    "d": "Anthropic publie une bibliothèque officielle pour appeler Claude depuis un programme en Rust. C'est un outil de développeur, pas un nouveau modèle (The Neuron, GitHub).",
+    "cmd": "cargo add anthropic",
+    "cmdLabel": "Terminal"
+   },
+   {
+    "k": "Plugins Claude",
+    "t": "Se connecter avec son compte Claude",
+    "d": "Les développeurs de plugins peuvent proposer « se connecter avec Claude » : l'utilisateur s'inscrit et relie le plugin avec son compte, sans créer d'identifiant. Disponible en bêta (Claude)."
+   }
+  ],
+  "repos": [
+   {
+    "name": "aquasecurity/trivy",
+    "stars": "40,6 k",
+    "week": "+48 aujourd'hui",
+    "lang": "Go",
+    "what": "Un scanner de sécurité : il fouille un dossier, un dépôt Git ou une image de conteneur à la recherche de failles connues, de mauvaises configurations et de secrets oubliés (mots de passe, clés d'API).",
+    "why": "Utile avant de publier un projet sur GitHub : il repère une clé laissée par erreur dans le code. Gratuit, licence Apache 2.0, installation par Homebrew (README).",
+    "cmd": "brew install trivy\ntrivy fs --scanners vuln,secret,misconfig myproject/"
+   },
+   {
+    "name": "openai/plugins",
+    "stars": "10,5 k",
+    "week": "+907",
+    "lang": "JavaScript",
+    "what": "La collection officielle de plugins d'exemple pour Codex, l'agent de code d'OpenAI : Figma, Notion, création d'applis iOS et macOS, déploiement web, Expo, Remotion, Google Slides.",
+    "why": "Chaque plugin réunit des skills, des connexions MCP et des commandes : une bonne base pour s'inspirer de la structure d'un plugin bien fait (README)."
+   },
+   {
+    "name": "shanraisshan/claude-code-best-practice",
+    "stars": "71,7 k",
+    "week": "+753 aujourd'hui",
+    "lang": "HTML",
+    "what": "Un répertoire tenu à jour des fonctions de Claude Code (plugins, sessions, workflows, agents) avec des liens vers la documentation officielle et des méthodes de travail de développeurs connus.",
+    "why": "Pratique pour repérer une fonction qu'on n'utilise pas encore. Licence MIT (README)."
+   }
+  ],
+  "briefs": [
+   [
+    "Google",
+    "Après un accord à 1 Md$ avec la FTC sur la vie privée des enfants, Google laissera les écoles désactiver l'IA dans son moteur de recherche (myFT, TechCrunch)."
+   ],
+   [
+    "Adobe",
+    "Photoshop 28.1 et Lightroom permettent de désactiver les outils d'IA générative dans les préférences (The Neuron)."
+   ],
+   [
+    "Claude Duet",
+    "L'agent d'Anthropic qui prend des tâches en charge sans attendre qu'on les demande est ouvert dans 153 pays, mais pas en France ni dans l'Union européenne (Wolph)."
+   ],
+   [
+    "OpenAI",
+    "Skydive, l'outil pour commander son ordinateur à la voix, est salué par ses premiers utilisateurs, qui s'interrogent sur la vie privée et la consommation de tokens (myFT, HyperTextes)."
+   ],
+   [
+    "États-Unis",
+    "Quatre États poursuivent des entreprises d'IA, dont OpenAI et Anthropic, pour obtenir des contrôles de sécurité indépendants (The Neuron)."
+   ],
+   [
+    "Entraînement",
+    "Bespoke Labs a levé 40 M$ pour construire des entreprises simulées où des agents s'entraînent ; Mercor paie d'anciens banquiers pour reproduire leur métier dans 33 environnements (HyperTextes)."
+   ]
+  ],
+  "sources": [
+   [
+    "Google",
+    "web, 16 déc.",
+    "Annonce de Gemini Titanium"
+   ],
+   [
+    "Anthropic",
+    "web, 16 déc.",
+    "Model Hardware Standard avec Arm"
+   ],
+   [
+    "Meta",
+    "web, 16 déc.",
+    "Muse Video 2 et Muse Image 2"
+   ],
+   [
+    "The Neuron",
+    "web, 16 et 17 déc.",
+    "Titanium, Loyal 6GB, Gemini Decision 2, SDK Rust, Adobe, procès des États"
+   ],
+   [
+    "Changelog Claude Code",
+    "web, déc.",
+    "Version 2.1.349"
+   ],
+   [
+    "Claude",
+    "web, 16 déc.",
+    "Connexion aux plugins avec son compte Claude"
+   ],
+   [
+    "GitHub",
+    "web, 17 déc.",
+    "Dépôts en tendance et leurs README"
+   ],
+   [
+    "TechCrunch",
+    "web, 16 déc.",
+    "Accord Google-FTC sur l'IA à l'école"
+   ],
+   [
+    "Wolph",
+    "newsletter, 16 déc.",
+    "GPT-6.3 Astra, Claude Duet hors d'Europe"
+   ],
+   [
+    "myFT, FT Newswrap, Aktionnaire, HyperTextes",
+    "newsletters, 16 et 17 déc.",
+    "Puces pour Anthropic, Claude en Chine, chiffrement, Skydive, entreprises simulées"
+   ]
+  ]
+ }
+}
