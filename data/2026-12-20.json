@@ -1,0 +1,511 @@
+{
+"date": "2026-12-20",
+"label": "Dimanche 20 décembre 2026",
+"period": "17 au 20 décembre",
+"sourcesCount": 9,
+"countLabel": "9 newsletters + 9 sources web",
+"hero": {
+"img": "img/2026-12-20/lagarde.jpg",
+"alt": "Christine Lagarde parle derrière un pupitre de la Banque centrale européenne, devant des drapeaux européens",
+"credit": "Heiko Becker/Reuters, via Aktionnaire",
+"eyebrow": "À la une",
+"title": "La BCE relève encore ses taux, pour la troisième fois de l'année",
+"lede": "Le 17 décembre, la Banque centrale européenne a relevé ses trois taux directeurs de 0,25 point : le taux de dépôt passe à 2,75 %, après des hausses en juin et en septembre. En cause, la guerre au Moyen-Orient : les prix de l'énergie ont augmenté de 17,9 % sur un an en novembre et l'inflation atteint 3,7 % dans la zone euro. La BCE ne voit pas l'inflation revenir à 2 % avant 2029 (BCE, CNBC ; Cosmos Finance, Aktionnaire, FT Newswrap, myFT)."
+},
+"brief": [
+["Taux", "La BCE porte son taux de dépôt à 2,75 % ; elle prévoit une inflation de 3,1 % en 2027 et une croissance de 1,4 % (BCE, Cosmos Finance, FT Newswrap)."],
+["Banques centrales", "Londres garde son taux à 4 % par 5 voix contre 4, Tokyo le relève à un niveau inédit depuis 31 ans (myFT, FT Newswrap, ITV)."],
+["France", "Le budget 2027 est définitivement adopté le 18 décembre ; le gouvernement vise un déficit de 5 % du PIB (CNews, Aktionnaire, FT Newswrap)."],
+["Numérique", "Bruxelles inflige à TikTok une amende record de 1,91 Md€ pour la conception addictive de son application (Cosmos Finance, Aktionnaire, FT Newswrap, HyperTextes)."],
+["IA", "Le FT désigne Dario et Daniela Amodei, fondateurs d'Anthropic, personnalités de l'année ; des annotateurs du Sud entraînent les modèles pour 80 € par mois (FT Newswrap, FT Opinion, Money Stack, HyperTextes)."]
+],
+"figures": [
+{"v": "2,75 %", "l": "taux de dépôt de la BCE après sa hausse du 17 décembre, contre 2,50 % auparavant (BCE, Cosmos Finance)", "dir": "up"},
+{"v": "1,91 Md€", "l": "amende infligée à TikTok, la plus lourde jamais prononcée au titre du règlement européen sur les services numériques (Cosmos Finance, TechCrunch)", "dir": "up"},
+{"v": "−17,9 Md$", "l": "dette effacée d'Optimum, ex-Altice USA, cédé par Patrick Drahi à ses créanciers (Aktionnaire, Light Reading)", "dir": "down"},
+{"v": "+684 %", "l": "hausse de l'action Moderna depuis janvier, meilleure performance du S&P 500 en 2026 (Aktionnaire)", "dir": "up"}
+],
+"themes": [
+{
+"title": "Banques centrales : la lutte contre l'inflation reprend",
+"stories": [
+{
+"img": "img/2026-12-20/bce-taux.jpg",
+"alt": "Infographie des trois taux directeurs de la BCE avant et après la hausse : dépôt 2,75 %, refinancement 2,90 %, prêt marginal 3,15 %",
+"credit": "Cosmos Finance",
+"eyebrow": "Zone euro",
+"title": "Francfort serre la vis malgré une économie molle",
+"text": [
+"Le taux de dépôt passe de 2,50 % à 2,75 %, le taux de refinancement à 2,90 % et celui du prêt marginal à 3,15 %. C'est le plus haut niveau depuis février 2025 (Cosmos Finance, BCE).",
+"Les économistes de la BCE prévoient une inflation de 3,1 % en 2026 comme en 2027, contre 2,5 % attendus en 2027 lors des projections de septembre, et une croissance de 1,1 % puis 1,4 % (BCE, CNBC, Cosmos Finance). La banque centrale juge le choc énergétique « plus persistant » que prévu (CNBC)."
+],
+"why": "Une hausse des taux ne produit pas un baril de plus : elle freine le crédit et la demande pour éviter que la hausse de l'énergie se diffuse aux autres prix. Emprunter 300 000 € coûte déjà 80 € de plus par mois qu'il y a un an (Money Stack). Christine Lagarde quitte la BCE en février 2027 pour le Forum économique mondial ; Pablo Hernández de Cos lui succède (Cosmos Finance, CNBC).",
+"rep": 4,
+"sources": ["Cosmos Finance", "Aktionnaire", "FT Newswrap", "myFT", "Money Stack", "BCE (web)", "CNBC (web)"],
+"more": [
+"<b>Le taux de dépôt.</b> Ce que la BCE verse aux banques sur l'argent qu'elles laissent chez elle : c'est le taux qui guide aujourd'hui tous les autres.",
+"<b>Inflation importée.</b> Une hausse des prix qui vient de l'étranger, ici le pétrole et le gaz, et non d'un excès de demande dans le pays."
+],
+"prog": "Politique monétaire, inflation et chocs d'offre"
+},
+{
+"img": "img/2026-12-20/boj.jpg",
+"alt": "La façade à colonnes de la Banque du Japon à Tokyo, derrière un feu de signalisation",
+"credit": "via myFT",
+"eyebrow": "Royaume-Uni, Japon, États-Unis",
+"title": "Londres attend, Tokyo et Washington montent",
+"text": [
+"La Banque d'Angleterre a surpris les marchés en gardant son taux à 4 %, par 5 voix contre 4 ; les investisseurs attendaient une hausse. Le gouverneur Andrew Bailey, qui a voté le maintien, juge une hausse possible en février (myFT, FT Newswrap, ITV, CNBC). L'inflation britannique reste à 3,6 %.",
+"La Banque du Japon relève son taux au plus haut depuis 31 ans, alors que l'inflation japonaise accélère (myFT). Aux États-Unis, la Fed avait relevé ses taux de 0,25 point le 9 décembre et laissé entrevoir deux autres hausses en 2027 (CNBC)."
+],
+"why": "Selon le FT, Kevin Warsh, président de la Fed, montre qu'il est prêt à combattre l'inflation même si cela déplaît à Wall Street et à Donald Trump (myFT). Après des années de baisse, les grandes banques centrales resserrent de nouveau ensemble, ce qui renchérit le coût de la dette partout.",
+"rep": 2,
+"sources": ["myFT", "FT Newswrap", "ITV (web)", "CNBC (web)"],
+"prog": "Politique monétaire et coordination internationale"
+}
+]
+},
+{
+"title": "France : un budget voté, une dette sous surveillance",
+"stories": [
+{
+"eyebrow": "Finances publiques",
+"title": "Le budget 2027 adopté, à 5 % de déficit",
+"text": [
+"L'Assemblée nationale a définitivement adopté le budget de l'État et celui de la Sécurité sociale le 18 décembre, après le rejet de deux motions de censure ; le gouvernement avait utilisé l'article 49.3 (CNews). Il vise un déficit public de 5 % du PIB en 2027, contre 5,4 % attendus en 2026 (CNews).",
+"Le gouvernement a accepté une revalorisation plus généreuse des retraites (FT Newswrap). Au Sénat, Sébastien Lecornu a reproché à la droite et au centre une version du budget qui aboutissait selon lui à 5,2 % de déficit (Aktionnaire)."
+],
+"why": "La Banque de France anticipe plutôt 5,4 % de déficit en 2027 et le déficit de la Sécurité sociale atteint 13,7 Md€ (CNews). Le Conseil constitutionnel doit encore examiner les textes avant la fin de l'année.",
+"rep": 3,
+"sources": ["Aktionnaire", "FT Newswrap", "The Friday memo", "CNews (web)"],
+"more": [
+"<b>L'article 49.3.</b> Il permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure le renverse."
+],
+"prog": "Politique budgétaire et finances publiques"
+},
+{
+"eyebrow": "Dette",
+"title": "Un « scénario grec » coûterait 1 273 Md€",
+"text": [
+"Un rapport de l'économiste François Facchini pour la Fondapol, analysé par What's up EU, chiffre à environ 1 273 Md€ un sauvetage de la France sur le modèle grec. Le fonds de secours de la zone euro plafonne à 500 Md€ (The Friday memo, Money Stack).",
+"La BCE ne rachète sans limite que la dette des pays qui respectent les règles budgétaires. Son chef économiste, Philip Lane, a prévenu : pas d'aide « si le problème est une absence de plan budgétaire solide » (The Friday memo)."
+],
+"why": "La BCE juge le scénario peu probable : la dette française est plus faible que celle de la Grèce en 2009 et son marché obligataire plus profond. Mais toutes les banques européennes détiennent de la dette française : un défaut contaminerait la zone euro (The Friday memo).",
+"rep": 2,
+"sources": ["The Friday memo", "Money Stack"],
+"prog": "Dette publique, zone euro et risque systémique"
+},
+{
+"eyebrow": "Opinion",
+"title": "Sept Français sur dix réclament des compromis",
+"text": [
+"Selon une enquête Ipsos pour l'Institut Montaigne, 7 Français sur 10 jugent qu'il y a trop d'idées et de comportements radicaux en politique ; 63 % préfèrent un dirigeant prêt aux compromis, contre 53 % en septembre (The Friday memo).",
+"La présidentielle de 2027 coûtera 288 M€ à l'État, 20 % de plus qu'en 2022 (The Friday memo)."
+],
+"why": "Une demande de coalition qui tranche avec une Assemblée fragmentée, où chaque budget passe par le 49.3 et des motions de censure.",
+"rep": 1,
+"sources": ["The Friday memo"]
+}
+]
+},
+{
+"title": "IA : Anthropic au sommet, le travail humain dans l'ombre",
+"stories": [
+{
+"eyebrow": "Anthropic",
+"title": "Les Amodei, personnalités de l'année du FT",
+"text": [
+"Le Financial Times désigne Dario et Daniela Amodei, cofondateurs d'Anthropic, personnalités de l'année 2026 : ils ont mené la plus grosse introduction en Bourse de l'histoire. Le magazine Time avait déjà distingué Dario Amodei le 10 décembre (FT Newswrap, FT Opinion, myFT, The Next Web).",
+"Bank of America et Citi prédisent à Anthropic 1 000 Md$ de revenus en 2031 (Money Stack, d'après BFM Bourse). Daniela Amodei devient la femme la plus riche d'Amérique à avoir bâti seule sa fortune (Aktionnaire)."
+],
+"why": "Le FT décrit des patrons vus à la fois comme des visionnaires et des preneurs de risques. Il révèle aussi que des salariés d'Anthropic débattent des droits moraux que pourrait mériter une IA consciente (myFT). Selon Richard Waters, le plus grand risque de l'entreprise pourrait être l'orgueil (FT Newswrap).",
+"rep": 5,
+"sources": ["FT Newswrap", "FT Opinion", "myFT", "Money Stack", "Aktionnaire", "The Next Web (web)"],
+"prog": "Innovation, entreprise et capitalisme financier"
+},
+{
+"eyebrow": "Travail",
+"title": "L'IA « autonome » tourne à 80 € par mois",
+"text": [
+"À Madagascar, en Inde, au Kenya ou au Venezuela, des travailleurs annotent des images et corrigent les algorithmes pour un salaire qui peut descendre à 80 € par mois (Money Stack, HyperTextes). En Inde, des ouvriers du textile sont filmés pour apprendre leurs gestes aux robots, parfois sans supplément (Money Stack).",
+"Le marché de l'annotation passerait de 3,8 à 17,1 Md$ d'ici 2030. La directive européenne CSDDD, qui oblige à vérifier les conditions de travail chez les sous-traitants, ne s'appliquera pas avant 2029 et seulement aux groupes de plus de 5 000 salariés (Money Stack)."
+],
+"why": "Le sociologue Clément Le Ludec parle d'un « effacement stratégique du travail humain », cité par Slate (Money Stack). La chaîne de valeur de l'IA reproduit une division internationale du travail classique : la propriété intellectuelle au Nord, les tâches répétitives au Sud.",
+"rep": 2,
+"sources": ["Money Stack", "HyperTextes"],
+"more": [
+"<b>Division internationale du travail.</b> La répartition des étapes de production entre pays selon leurs coûts et leurs savoir-faire."
+],
+"prog": "Mondialisation, chaînes de valeur et travail"
+},
+{
+"img": "img/2026-12-20/nasdaq.jpg",
+"alt": "Des passants devant les écrans lumineux du Nasdaq à New York, avec un drapeau américain",
+"credit": "via myFT",
+"eyebrow": "Marchés",
+"title": "La tech rebondit, le scandale Nvidia s'étend",
+"text": [
+"Après deux mois de lourdes pertes, le Nasdaq 100 a bondi de 4,4 % jeudi, entraîné par Nvidia (myFT, Aktionnaire). Les valeurs de l'IA représentent désormais plus d'un tiers du portefeuille des particuliers américains (myFT).",
+"Le secrétaire au Commerce Howard Lutnick, auditionné sur la contrebande de puces Nvidia vers la Chine, a rejeté la faute sur d'autres membres du gouvernement ; les démocrates enquêtent sur une possible dissimulation au profit de Jensen Huang (myFT, FT Newswrap, Aktionnaire)."
+],
+"why": "Une telle concentration fait craindre qu'un ralentissement de l'IA touche directement la consommation américaine (myFT). Côté risques, les entreprises américaines déclarent un nombre record de sinistres de cyber-assurance après une vague d'attaques menées avec l'IA (FT Newswrap, myFT).",
+"rep": 3,
+"sources": ["myFT", "FT Newswrap", "Aktionnaire"],
+"prog": "Marchés financiers et effets de richesse"
+}
+]
+},
+{
+"title": "Régulation, commerce, énergie : les États reprennent la main",
+"stories": [
+{
+"img": "img/2026-12-20/tiktok.jpg",
+"alt": "Un smartphone affiche le logo TikTok Shop devant un drapeau européen flou",
+"credit": "Getty Images, via Al Jazeera",
+"eyebrow": "Numérique",
+"title": "TikTok paie 1,91 Md€ pour son design addictif",
+"text": [
+"La Commission européenne reproche à TikTok le défilement infini, la lecture automatique et les recommandations très personnalisées. C'est la plus lourde sanction jamais prononcée au titre du règlement sur les services numériques (DSA) ; 15 % des mineurs y passent plus de quatre heures par jour (Cosmos Finance, Aktionnaire, FT Newswrap, HyperTextes).",
+"TikTok devra aussi modifier son application et présenter un plan d'action d'ici fin mai 2027 ; l'entreprise annonce faire appel (TechCrunch)."
+],
+"why": "En France, Bruxelles autorise Paris à relancer l'interdiction des réseaux sociaux aux moins de 15 ans, visant les plateformes aux fonctionnalités jugées dangereuses, avec une dérogation parentale entre 13 et 15 ans (HyperTextes). Mais vérifier l'âge suppose de collecter davantage de données personnelles.",
+"rep": 4,
+"sources": ["Cosmos Finance", "Aktionnaire", "FT Newswrap", "HyperTextes", "TechCrunch (web)"],
+"more": [
+"<b>Le DSA.</b> Le règlement européen sur les services numériques impose aux grandes plateformes d'évaluer et de réduire les risques qu'elles font courir à leurs utilisateurs."
+],
+"prog": "Régulation de la concurrence et des marchés numériques"
+},
+{
+"eyebrow": "Protectionnisme",
+"title": "Les voitures chinoises bientôt bannies des États-Unis",
+"text": [
+"Les élus américains ont adopté un texte qui interdit les véhicules chinois au moins jusqu'en 2042, au nom de la sécurité nationale ; il vise aussi la Russie, l'Iran et la Corée du Nord (Cosmos Finance, FT Newswrap, myFT). Le texte doit encore être promulgué par Donald Trump (Cosmos Finance).",
+"Tesla a gagné 3,7 %, Ford 2,3 % et General Motors 1,2 % en Bourse (Cosmos Finance). Chaque infraction coûterait 1,5 M$ par jour et par véhicule (Kelley Blue Book)."
+],
+"why": "Au G20 organisé dans le golf de Donald Trump, Xi Jinping a critiqué le protectionnisme ; le Brésil a refusé de signer une déclaration finale qui ne mentionne pas le climat, une première en dix-huit ans (The Friday memo). Pékin laisse entendre que la trêve commerciale avec Washington sera prolongée (myFT).",
+"rep": 4,
+"sources": ["Cosmos Finance", "FT Newswrap", "myFT", "The Friday memo", "Kelley Blue Book (web)"],
+"prog": "Protectionnisme et rivalités commerciales"
+},
+{
+"img": "img/2026-12-20/charbon.jpg",
+"alt": "Chargement de charbon sur un vraquier au mouillage, vu d'en haut",
+"credit": "Getty Images, via AIE",
+"eyebrow": "Énergie",
+"title": "Le charbon bat un nouveau record",
+"text": [
+"Selon l'Agence internationale de l'énergie, la demande mondiale de charbon atteint un record de 8,9 milliards de tonnes en 2026, pour la sixième année consécutive : la flambée du gaz liée à la crise d'Ormuz a poussé plusieurs pays vers le charbon (AIE, Cosmos Finance).",
+"La Chine représente 55 % de la consommation mondiale et l'Inde enregistre la plus forte hausse en volume, +7 % (Cosmos Finance)."
+],
+"why": "Le surplus reste inférieur à 1 % de la demande, mais il suffit à inverser la légère baisse attendue avant la crise (AIE). La sécurité d'approvisionnement passe avant le climat quand l'énergie devient rare.",
+"rep": 1,
+"sources": ["Cosmos Finance", "AIE (web)"],
+"prog": "Énergie, environnement et développement durable"
+}
+]
+},
+{
+"title": "Entreprises : chutes et résurrections",
+"stories": [
+{
+"img": "img/2026-12-20/optimum.jpg",
+"alt": "Le siège d'Optimum, une tour de verre surmontée du logo de l'entreprise",
+"credit": "via Light Reading",
+"eyebrow": "Télécoms",
+"title": "Patrick Drahi perd son empire américain",
+"text": [
+"Optimum, ex-Altice USA, se place sous la protection du chapitre 11 de la loi américaine sur les faillites. L'accord efface 17,9 Md$ de dette, environ 70 % du total, qui retombe à 7,4 Md$ ; les créanciers récupèrent 95,55 % du capital (The Next Big Sh*t, Aktionnaire, Light Reading).",
+"Patrick Drahi ne garderait que 1,8 % de l'entreprise, contre 40 % avant (The Next Big Sh*t). Sa holding récupérerait entre 400 et 500 M$ (Aktionnaire)."
+],
+"why": "Son modèle reposait sur l'effet de levier : racheter à crédit, couper les coûts et rembourser avec les bénéfices des sociétés rachetées (The Next Big Sh*t). Quand les taux montent et que l'activité stagne, la dette devient impossible à servir.",
+"rep": 2,
+"sources": ["The Next Big Sh*t", "Aktionnaire", "Light Reading (web)"],
+"more": [
+"<b>Le LBO.</b> Le rachat d'une entreprise financé surtout par de la dette, remboursée ensuite grâce aux profits de l'entreprise rachetée."
+],
+"prog": "Financement des entreprises et endettement"
+},
+{
+"img": "img/2026-12-20/moderna.jpg",
+"alt": "Le hall d'entrée du siège de Moderna, avec le logo rouge de l'entreprise",
+"credit": "Adam Glanzman/Bloomberg, via Aktionnaire",
+"eyebrow": "Santé",
+"title": "Moderna, meilleure action de l'année grâce à un vaccin contre le cancer",
+"text": [
+"L'action Moderna a gagné 684 % depuis janvier, la meilleure performance du S&P 500. Le laboratoire développe avec Merck l'Intismeran, un vaccin expérimental contre le cancer de la vessie aux résultats préliminaires encourageants (Aktionnaire).",
+"Son chiffre d'affaires était passé de 800 M$ en 2020 à 19,3 Md$ en 2022 avec le vaccin contre le Covid, avant de retomber à 1,9 Md$ en 2025 (Aktionnaire)."
+],
+"why": "Moderna est valorisée 98 Md$ sur la promesse d'un produit pas encore commercialisé. Selon Bloomberg, l'Intismeran pourrait générer jusqu'à 12 Md$ de ventes en 2040 (Aktionnaire) : la Bourse valorise des profits futurs, donc incertains.",
+"rep": 1,
+"sources": ["Aktionnaire"]
+},
+{
+"eyebrow": "Distribution",
+"title": "Nike recule, IKEA se rapproche des villes",
+"text": [
+"Le chiffre d'affaires trimestriel de Nike recule de 11 % sur un an et son bénéfice de 31,4 % ; ses ventes en Chine baissent de 29 %. L'action a perdu près de 50 % cette année (Aktionnaire).",
+"IKEA veut ouvrir 200 à 300 petits magasins, dix fois plus petits que les grands entrepôts, en Europe et en Amérique du Nord, pour 1,2 Md€ d'investissement et jusqu'à 9 000 emplois (Cosmos Finance, Aktionnaire)."
+],
+"why": "Le commerce cherche la proximité : les grandes surfaces périphériques attirent moins, et les marques mondiales souffrent de la concurrence locale, en Chine notamment.",
+"rep": 2,
+"sources": ["Aktionnaire", "Cosmos Finance"]
+}
+]
+}
+],
+"briefs": [
+["Société Générale", "Nouveau plan de 700 suppressions de postes, surtout dans l'informatique, avec plus d'automatisation et de cloud (Cosmos Finance)."],
+["French Tech", "12,1 Md€ levés en 2026, la troisième meilleure année de son histoire ; 63 % des montants sont allés à l'IA (Aktionnaire)."],
+["Alsace", "Première région à taxer les poids lourds au kilomètre dès le 1er janvier 2027 ; 60 M€ de recettes attendues (Cosmos Finance)."],
+["Allemagne", "La Bundesbank voit le pays sortir de plusieurs années de marasme, avec environ 1 % de croissance par an jusqu'en 2029 (FT Newswrap)."],
+["Royaume-Uni", "Le plan sur dix ans d'Andy Burnham prévoit de supprimer la Chambre des lords ; le FT demande comment il sera financé (FT Newswrap, FT Opinion, Aktionnaire)."],
+["Transport maritime", "2026 a été l'année la plus dangereuse depuis des décennies : plus de 500 navires touchés dans des conflits (FT Newswrap, myFT)."],
+["Démographie", "Toulouse dépasse Lyon et devient la troisième ville de France avec 524 000 habitants (Aktionnaire)."]
+],
+"good": "Des chercheurs britanniques ont découvert que le chant du padda, un oiseau rare, suit une règle du langage humain : les « syllabes » raccourcissent quand la séquence s'allonge. Une piste pour comprendre l'origine de la parole et protéger l'espèce (FT Newswrap).",
+"map": {
+"start": "guerre",
+"nodes": [
+{"id": "guerre", "x": 200, "y": 34, "l": ["Guerre au", "Moyen-Orient"], "t": "Le choc", "d": "Le conflit avec l'Iran perturbe le détroit d'Ormuz depuis le printemps (CNBC, AIE)."},
+{"id": "energie", "x": 200, "y": 122, "l": ["Énergie : +17,9 %", "sur un an"], "t": "La transmission", "d": "Hausse des prix de l'énergie en zone euro en novembre (Eurostat, via CNBC)."},
+{"id": "inflation", "x": 200, "y": 210, "l": ["Inflation de la", "zone euro : 3,7 %"], "t": "Le résultat", "d": "Loin de l'objectif de 2 % ; retour attendu en 2029 (BCE, CNBC)."},
+{"id": "bce", "x": 100, "y": 298, "l": ["BCE : taux de", "dépôt à 2,75 %"], "t": "La réponse", "d": "Troisième hausse de l'année, le 17 décembre (BCE, Cosmos Finance)."},
+{"id": "boe", "x": 300, "y": 298, "l": ["Londres garde", "son taux à 4 %"], "t": "Le contre-exemple", "d": "Vote serré, 5 voix contre 4 ; une hausse reste possible en février (ITV)."},
+{"id": "credit", "x": 100, "y": 386, "l": ["Crédit immobilier", "plus cher"], "t": "Le mécanisme", "d": "+80 € par mois pour 300 000 € empruntés, en un an (Money Stack)."},
+{"id": "croissance", "x": 300, "y": 386, "l": ["France : 0,2 %", "de croissance"], "t": "Le risque", "d": "La hausse des taux pourrait freiner encore l'investissement (Aktionnaire)."}
+],
+"edges": [["guerre", "energie"], ["energie", "inflation"], ["inflation", "bce"], ["inflation", "boe"], ["bce", "credit"], ["credit", "croissance"]]
+},
+"dossiers": [
+{
+"eyebrow": "Politique monétaire",
+"title": "Monter les taux face à un choc pétrolier ?",
+"q": "La BCE relève ses taux pour contenir une inflation venue de l'énergie, alors que l'économie européenne ralentit. Peut-on combattre un choc d'offre avec la politique monétaire sans casser la croissance ?",
+"steps": [
+["Le choc d'offre", "L'énergie flambe.", "+17,9 % sur un an en novembre en zone euro (Eurostat, via CNBC)."],
+["La diffusion", "Transports, usines, agriculture.", "L'énergie entre dans presque tous les coûts de production (Cosmos Finance)."],
+["Le risque de spirale", "Les prix et les salaires s'emballent.", "La BCE veut « limiter les répercussions » sur l'inflation au sens large (Cosmos Finance)."],
+["La hausse des taux", "Le crédit devient plus cher.", "Taux de dépôt à 2,75 %, troisième hausse de l'année (BCE)."],
+["Le coût", "Moins d'investissement et de demande.", "Croissance de la zone euro de 1,1 % en 2026 ; 0,2 % seulement en France (BCE, Aktionnaire)."]
+],
+"calc": true,
+"split": [
+["Monter les taux", "Laisser filer l'inflation risque de désancrer les anticipations et d'enclencher une boucle prix-salaires ; la crédibilité de la banque centrale se joue maintenant."],
+["Attendre", "Les taux ne produisent pas de pétrole ; si le choc est temporaire, monter les taux pèse sur l'emploi pour rien. La Banque d'Angleterre a d'ailleurs choisi de patienter."]
+],
+"refs": [
+"<b>Milton Friedman (1968).</b> L'inflation est toujours un phénomène monétaire ; les anticipations rendent la courbe de Phillips verticale à long terme.",
+"<b>John Taylor (1993).</b> La règle de Taylor relie le taux directeur à l'écart d'inflation et à l'écart de production.",
+"<b>Kydland et Prescott (1977).</b> L'incohérence temporelle justifie une banque centrale indépendante et crédible.",
+"<b>Olivier Blanchard.</b> Face à un choc d'offre, une banque centrale arbitre entre stabiliser les prix et stabiliser l'activité."
+],
+"accroche": "« Pour Noël, Christine Lagarde a décidé d'offrir aux Européens une nouvelle hausse des taux d'intérêt » (Cosmos Finance). Un cadeau amer, qui pose une vieille question : une banque centrale peut-elle soigner une inflation qui vient du pétrole ?",
+"sujets": [
+"La politique monétaire peut-elle répondre à un choc d'offre ?",
+"Faut-il craindre le retour de l'inflation ?",
+"L'indépendance des banques centrales est-elle encore justifiée ?"
+]
+},
+{
+"eyebrow": "Économie numérique",
+"title": "Faut-il réguler l'économie de l'attention ?",
+"q": "Bruxelles sanctionne TikTok pour son design addictif et Paris veut interdire les réseaux sociaux aux moins de 15 ans. Le temps d'écran est-il une défaillance de marché que l'État doit corriger ?",
+"steps": [
+["Le modèle", "La gratuité financée par la publicité.", "Plus l'utilisateur reste, plus la plateforme gagne."],
+["Le design", "Défilement infini, lecture automatique.", "Des fonctions que Bruxelles juge addictives (Cosmos Finance)."],
+["Le coût caché", "Des mineurs captifs.", "15 % des mineurs passent plus de quatre heures par jour sur TikTok (Cosmos Finance)."],
+["La sanction", "Une amende record.", "1,91 Md€ au titre du DSA, et l'obligation de modifier l'application (TechCrunch)."],
+["La loi nationale", "Interdire avant 15 ans.", "Avec une dérogation parentale entre 13 et 15 ans (HyperTextes)."]
+],
+"split": [
+["Réguler", "Les plateformes exploitent des biais cognitifs ; les mineurs ne peuvent pas arbitrer librement. C'est une externalité négative sur la santé, que le marché ne corrige pas."],
+["Responsabiliser", "Une interdiction est difficile à faire respecter, oblige à vérifier l'âge, donc à collecter plus de données, et prive les jeunes d'outils sociaux ; mieux vaut éduquer et outiller les parents."]
+],
+"refs": [
+"<b>Herbert Simon (1971).</b> Une abondance d'information crée une pauvreté d'attention.",
+"<b>Thaler et Sunstein (2008).</b> Les « nudges » : l'architecture des choix oriente les comportements.",
+"<b>Arthur Pigou (1920).</b> L'État doit corriger les externalités négatives par la taxe ou la règle.",
+"<b>Shoshana Zuboff (2019).</b> Le capitalisme de surveillance fait des données comportementales une matière première."
+],
+"accroche": "Quand un service est gratuit, c'est que vous êtes le produit. L'amende record infligée à TikTok rappelle que l'attention est devenue une ressource rare, que les plateformes extraient et que les États commencent à protéger.",
+"sujets": [
+"Le numérique appelle-t-il une nouvelle régulation des marchés ?",
+"L'État doit-il protéger les individus contre eux-mêmes ?",
+"La gratuité est-elle une illusion ?"
+]
+},
+{
+"eyebrow": "Finance d'entreprise",
+"title": "L'effet de levier, accélérateur ou piège ?",
+"q": "Patrick Drahi a bâti un empire en achetant à crédit, avant de le perdre au profit de ses créanciers. La dette est-elle un moteur de croissance pour l'entreprise, ou une fragilité qui finit toujours par se payer ?",
+"steps": [
+["L'emprunt", "Racheter avec l'argent des autres.", "Le modèle de Patrick Drahi depuis 2015 aux États-Unis (The Next Big Sh*t)."],
+["Le levier", "Rentabilité amplifiée.", "Tant que les profits dépassent le coût de la dette, l'actionnaire gagne plus."],
+["Le retournement", "Activité sous pression, taux en hausse.", "La valorisation d'Optimum tombe à 115 M$, contre 23,81 Md$ en 2017 (Aktionnaire)."],
+["La faillite", "Chapitre 11.", "17,9 Md$ de dette effacés (Light Reading)."],
+["Le transfert", "Les créanciers prennent le contrôle.", "95,55 % du capital pour eux, 1,8 % pour Patrick Drahi (The Next Big Sh*t)."]
+],
+"split": [
+["Un accélérateur", "La dette permet de financer des projets plus vite et d'augmenter la rentabilité des fonds propres ; elle discipline aussi les dirigeants, contraints de dégager du cash."],
+["Un piège", "Le levier joue dans les deux sens : quand les taux montent ou que l'activité recule, les pertes sont amplifiées et l'entreprise perd sa liberté."]
+],
+"refs": [
+"<b>Modigliani et Miller (1958).</b> Sans impôts ni coûts de faillite, la structure du financement ne change pas la valeur de l'entreprise.",
+"<b>Michael Jensen (1986).</b> La dette discipline les dirigeants en limitant le cash disponible.",
+"<b>Hyman Minsky.</b> Le passage de la finance prudente à la finance spéculative prépare les crises.",
+"<b>Irving Fisher (1933).</b> La déflation par la dette : vendre pour rembourser fait chuter la valeur des actifs."
+],
+"accroche": "En 2017, Altice USA valait 23,81 Md$ en Bourse ; en décembre 2026, 115 M$. Entre les deux, une dette devenue trop lourde. L'histoire de Patrick Drahi illustre la face cachée de l'effet de levier.",
+"sujets": [
+"L'endettement est-il un frein ou un moteur de la croissance des entreprises ?",
+"Qui contrôle l'entreprise : actionnaires ou créanciers ?",
+"Les taux d'intérêt élevés menacent-ils la stabilité financière ?"
+]
+}
+],
+"flash": [
+["2,75 %", "Taux de dépôt BCE", "Après la hausse du 17 décembre, la troisième de 2026 (BCE)."],
+["3,7 %", "Inflation zone euro", "En novembre, sur un an, pour un objectif de 2 % (Cosmos Finance, CNBC)."],
+["4 %", "Taux britannique", "Maintenu par la Banque d'Angleterre, par 5 voix contre 4 (ITV)."],
+["5 %", "Déficit visé", "Objectif de déficit public de la France en 2027, contre 5,4 % en 2026 (CNews)."],
+["1 273 Md€", "Scénario grec", "Coût estimé d'un sauvetage de la France ; le fonds de secours plafonne à 500 Md€ (The Friday memo)."],
+["1,91 Md€", "TikTok", "Amende record au titre du règlement sur les services numériques (Cosmos Finance)."],
+["17,9 Md$", "Optimum", "Dette effacée lors de la faillite de l'ex-Altice USA (Light Reading)."],
+["8,9 Md t", "Charbon", "Demande mondiale record en 2026 (AIE)."],
+["80 €", "Annotateurs", "Salaire mensuel de certains travailleurs qui entraînent l'IA à Madagascar (Money Stack)."]
+],
+"quiz": [
+{"q": "À quel niveau la BCE a-t-elle porté son taux de dépôt le 17 décembre ?", "o": ["2,75 %", "2,25 %", "3,25 %", "4 %"], "a": 0, "e": "2,75 %, contre 2,50 % auparavant : troisième hausse de l'année (BCE)."},
+{"q": "Quelle est la principale cause de l'inflation en zone euro selon la BCE ?", "o": ["La hausse des salaires", "La flambée de l'énergie liée à la guerre au Moyen-Orient", "La baisse de l'euro", "La hausse de la TVA"], "a": 1, "e": "Les prix de l'énergie ont augmenté de 17,9 % sur un an en novembre (CNBC, Cosmos Finance)."},
+{"q": "Qu'a décidé la Banque d'Angleterre le 17 décembre ?", "o": ["Une hausse de 0,5 point", "Une baisse de 0,25 point", "Le maintien de son taux à 4 %", "La fin de son indépendance"], "a": 2, "e": "Maintien à 4 %, par 5 voix contre 4, contre l'avis des marchés (ITV)."},
+{"q": "Quel déficit public la France vise-t-elle en 2027 ?", "o": ["3 % du PIB", "4 % du PIB", "5 % du PIB", "6 % du PIB"], "a": 2, "e": "5 % du PIB, contre 5,4 % attendus en 2026 (CNews)."},
+{"q": "Pourquoi TikTok a-t-il été condamné à 1,91 Md€ d'amende ?", "o": ["Pour abus de position dominante", "Pour la conception addictive de son application", "Pour fraude fiscale", "Pour publicité mensongère"], "a": 1, "e": "Défilement infini, lecture automatique et recommandations personnalisées, au titre du DSA (Cosmos Finance)."},
+{"q": "Que récupèrent les créanciers d'Optimum, ex-Altice USA ?", "o": ["10 % du capital", "50 % du capital", "95,55 % du capital", "Rien"], "a": 2, "e": "95,55 % du capital, en échange de 17,9 Md$ de dette effacée (Light Reading, The Next Big Sh*t)."},
+{"q": "Qui le Financial Times a-t-il désigné personnalités de l'année 2026 ?", "o": ["Sam Altman", "Dario et Daniela Amodei", "Jensen Huang", "Christine Lagarde"], "a": 1, "e": "Les cofondateurs d'Anthropic, après la plus grosse introduction en Bourse de l'histoire (FT Newswrap)."},
+{"q": "Quelle part de la consommation mondiale de charbon revient à la Chine ?", "o": ["15 %", "30 %", "55 %", "80 %"], "a": 2, "e": "55 %, alors que la demande mondiale atteint un record en 2026 (Cosmos Finance, AIE)."}
+],
+"colle": {
+"title": "Une banque centrale peut-elle lutter contre une inflation importée ?",
+"parts": [
+["La hausse des taux reste l'arme de la banque centrale", ["Ancrer les anticipations : Friedman, Kydland et Prescott", "BCE : taux de dépôt à 2,75 % pour limiter la diffusion du choc énergétique (BCE)", "Fed et Banque du Japon resserrent aussi (CNBC, myFT)"]],
+["Mais elle ne traite pas la cause du choc", ["Les taux ne produisent pas d'énergie : +17,9 % sur un an en novembre (CNBC)", "Un coût pour l'activité : croissance de 0,2 % en France, crédit immobilier plus cher (Aktionnaire, Money Stack)", "La Banque d'Angleterre choisit d'attendre (ITV)"]],
+["Combiner les politiques", ["Politique énergétique : diversifier l'approvisionnement, mais le charbon revient (AIE)", "Politique budgétaire ciblée, sous contrainte d'une dette élevée", "Coordination entre banque centrale et gouvernement"]]
+]
+},
+"matrix": {
+"cols": ["FT Opinion", "myFT", "FT Newswrap", "Aktionnaire", "Cosmos Finance", "The Next Big Sh*t", "HyperTextes", "The Friday memo", "Money Stack", "BCE", "CNBC", "ITV", "CNews", "TechCrunch", "Kelley Blue Book", "Light Reading", "AIE", "The Next Web"],
+"rows": [
+["Anthropic, personnalités de l'année", [1, 1, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]],
+["La BCE relève ses taux", [0, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0]],
+["Amende record contre TikTok", [0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]],
+["Voitures chinoises interdites aux États-Unis", [0, 1, 1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]],
+["Budget 2027 adopté", [0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]],
+["Banques d'Angleterre et du Japon", [0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0]],
+["Nasdaq et scandale Nvidia", [0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]],
+["Patrick Drahi perd Optimum", [0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]],
+["Scénario grec pour la France", [0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]],
+["Annotateurs de l'IA à 80 €", [0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]],
+["IKEA et Nike", [0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]],
+["Record du charbon", [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]]
+]
+},
+"sources": [
+["FT Opinion", "newsletters, ven. 18 et sam. 19", "Personnalités de l'année, plan Burnham, IA et cyberattaques, santé mentale des jeunes"],
+["myFT Daily Digest", "newsletters, ven. 18, sam. 19 et dim. 20", "Banques centrales, Nasdaq, scandale Nvidia, Anthropic, voitures chinoises, cyber-assurance, Robinhood, Axa"],
+["FT Newswrap", "newsletter, ven. 18", "Personnalités de l'année, BCE, Banque d'Angleterre, budget français, Allemagne, TikTok, transport maritime, bonne nouvelle"],
+["Aktionnaire", "newsletter, ven. 18", "Moderna, BCE, Nike, Mistral, Drahi, Claude en Chine, French Tech, budget, brèves"],
+["Cosmos Finance", "newsletter, ven. 18", "Hausse des taux de la BCE, IKEA, Alsace, Société Générale, Pasqal, charbon, TikTok, voitures chinoises"],
+["The Next Big Sh*t", "newsletter, ven. 18", "Drahi et Optimum, compagnons IA, jeunes entrepreneurs, expatriation des Américains"],
+["HyperTextes", "newsletter, ven. 18", "TotalEnergies au Brésil, réseaux sociaux avant 15 ans, CNews, annotateurs de l'IA"],
+["The Friday memo", "newsletter, jeu. 17", "G20 chez Trump, scénario grec, compromis politique, coût de la présidentielle"],
+["Money Stack", "newsletter, sam. 19", "Annotateurs de l'IA, scénario grec, crédit immobilier, Anthropic, puissance de calcul européenne"],
+["BCE", "web, 17 déc.", "Décision de politique monétaire et taux en vigueur"],
+["CNBC", "web, 17 déc.", "Projections de la BCE, prix de l'énergie, vote de la Banque d'Angleterre, hausse de la Fed"],
+["ITV", "web, 17 déc.", "Maintien du taux britannique à 4 % et perspective de février"],
+["CNews", "web, 18 déc.", "Adoption définitive du budget 2027, objectif de déficit, Sécurité sociale"],
+["TechCrunch", "web, 17 déc.", "Amende contre TikTok, obligations et appel"],
+["Kelley Blue Book", "web, déc.", "Sanctions prévues par le texte contre les voitures chinoises"],
+["Light Reading", "web, 17 déc.", "Faillite d'Optimum, dette effacée et part des créanciers"],
+["AIE", "web, déc.", "Rapport Coal 2026 : demande record de charbon"],
+["The Next Web", "web, 10 déc.", "Dario Amodei, personnalité de l'année du magazine Time"]
+],
+"ia": {
+"toc": "Anthropic distinguée par le FT, Mistral sort ses premiers modèles ouverts entraînés avec Nvidia, Claude propose des centaines d'hypothèses en biologie, et trois dépôts à installer.",
+"intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+"signalTitle": "Ouvrir, découvrir, inquiéter",
+"signal": [
+{
+"img": "img/2026-12-20/mensch.jpg",
+"alt": "Arthur Mensch, PDG de Mistral, souriant, la main près du visage, sur une scène",
+"credit": "David Paul Morris/Bloomberg, via Aktionnaire",
+"eyebrow": "Poids ouverts",
+"title": "Mistral 5 : deux modèles ouverts coentraînés avec Nvidia",
+"text": [
+"Mistral a présenté le 17 décembre Mistral 5 Nano et Mistral 5 Flash, en préversion, avec des poids téléchargeables. Ce sont les premiers modèles que la start-up a entraînés de zéro avec Nvidia. Nano fonctionne sur une seule carte graphique H100 ou H200 ; Flash, plus puissant, demande plusieurs cartes (Aktionnaire, The Next Web).",
+"Les deux acceptent le texte et l'image et lisent jusqu'à un million de tokens d'un coup. Selon The Next Web, Flash obtient 40,4 à l'indice d'Artificial Analysis, juste derrière le dernier modèle de DeepSeek (40,6)."
+],
+"why": "TechCrunch y voit une réponse à la domination chinoise sur les modèles ouverts. Pour une entreprise, un modèle qu'on peut installer chez soi évite d'envoyer ses données à un fournisseur américain. La licence est une licence MIT modifiée, avec des restrictions pour les très grandes entreprises.",
+"sources": ["Aktionnaire", "The Next Web (web)", "TechCrunch (web)"],
+"url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+},
+{
+"eyebrow": "Science",
+"title": "Claude Conjectures : des hypothèses de biologie à tester en labo",
+"text": [
+"Anthropic a publié le 17 décembre un catalogue ouvert d'hypothèses en biologie moléculaire produites par des milliers d'agents Claude à partir de données publiques sur les génomes et les protéines. Il les accompagne de jusqu'à 100 M$ de subventions pour que des laboratoires les vérifient (Anthropic, SiliconANGLE).",
+"Chaque projet retenu reçoit 120 000 $ et 100 000 $ de crédits Claude ; seuls les établissements universitaires et à but non lucratif sont éligibles. Anthropic publie aussi en open source VIA-align, un algorithme d'alignement de structures de protéines (Research & Development World)."
+],
+"why": "Anthropic reconnaît que certaines hypothèses se révéleront fausses ou déjà connues, et ne publie aucun taux de réussite ; son propre laboratoire n'en a pour l'instant validé que quatre de façon préliminaire. L'IA sert ici à produire des pistes, la preuve reste expérimentale.",
+"sources": ["Anthropic (web)", "SiliconANGLE (web)", "Research & Development World (web)"],
+"url": "https://www.anthropic.com/news/claude-conjectures"
+},
+{
+"eyebrow": "Industrie",
+"title": "Anthropic, entreprise de l'année, et la question des droits de Claude",
+"text": [
+"Le Financial Times désigne Dario et Daniela Amodei personnalités de l'année, après l'introduction en Bourse d'Anthropic, la plus grosse de l'histoire. Time avait choisi Dario Amodei le 10 décembre (FT Newswrap, The Next Web).",
+"Le même jour, le FT révèle que des salariés d'Anthropic discutent des obligations morales qu'aurait l'entreprise si une IA devenait un jour consciente (myFT, FT Newswrap)."
+],
+"why": "L'industrie paie aussi le revers de ses progrès : les entreprises américaines déclarent un nombre record de sinistres de cyber-assurance après une vague d'attaques menées avec l'IA, et un chercheur chinois affirme avoir utilisé un modèle d'OpenAI pour trouver des failles dans des algorithmes de chiffrement (FT Newswrap).",
+"sources": ["FT Newswrap", "myFT", "FT Opinion", "The Next Web (web)"]
+}
+],
+"models": [
+{"name": "Mistral 5 Nano", "maker": "Mistral", "date": "17 déc.", "access": "Préversion à poids ouverts (licence MIT modifiée) sur Hugging Face ; tourne sur une seule carte H100 ou H200 ; texte et image, un million de tokens.", "price": "Poids gratuits ; API à la moitié du prix de Flash (selon The Next Web)"},
+{"name": "Mistral 5 Flash", "maker": "Mistral", "date": "17 déc.", "access": "Préversion à poids ouverts, plus puissante, qui demande au moins deux cartes B200 ou quatre H200.", "price": "0,21 $ par million de tokens en entrée, 0,60 $ en sortie (selon The Next Web)"},
+{"name": "Gemini Titanium", "maker": "Google", "date": "16 déc.", "access": "Modèle de cyberdéfense réservé à des partenaires approuvés.", "price": "Non communiqué"},
+{"name": "Muse Video 2 et Muse Image 2", "maker": "Meta", "date": "16 déc.", "access": "Vidéos jusqu'à 30 secondes avec son, dans Meta AI, Instagram, WhatsApp et Messenger ; API pour les développeurs.", "price": "Inclus dans les applis Meta"},
+{"name": "GPT-6.1 Terra (Skydive)", "maker": "OpenAI", "date": "14 déc.", "access": "Le modèle qui pilote le Mac à la voix dans ChatGPT pour macOS ; abonnés Pro et Business Premium, hors Europe, Suisse et Royaume-Uni.", "price": "Inclus dans les offres concernées"}
+],
+"claudeTitle": "Outils",
+"claude": [
+{"k": "Claude Code", "t": "Versions 2.1.352 et 2.1.353 : les skills des serveurs MCP pour tous", "d": "Les skills fournies par des serveurs MCP sont désormais disponibles pour tous. /code-review --stack relit une branche et celles sur lesquelles elle s'appuie en une seule passe. Un correctif refuse les commandes find qui combinent -prune et -delete, qui pouvaient effacer des fichiers dans un dossier exclu (changelog).", "cmd": "claude update", "cmdLabel": "Terminal"},
+{"k": "Claude", "t": "Installer un artefact comme une vraie appli", "d": "Un artefact créé dans Claude peut s'installer comme application de bureau sur Mac et Windows, avec le bouton « Install as app » : un petit outil sur mesure devient une appli à part, dans le Dock (Anthropic, via Releasebot)."},
+{"k": "Claude pour Outlook", "t": "Disponible sur toutes les offres payantes", "d": "Après Excel, PowerPoint et Word, le module pour Outlook sort de la bêta : il résume, trie et rédige des mails dans la messagerie de Microsoft (Releasebot, Claudaily)."}
+],
+"repos": [
+{"name": "magnitudedev/magnitude", "stars": "23 k", "week": "+4 755 cette semaine", "lang": "Rust", "what": "Un moteur open source qui fait tourner de grands modèles ouverts sur un ordinateur ordinaire, en répartissant le modèle entre la carte graphique, la mémoire vive et le disque SSD. Il marche sur les Mac à puce Apple, sur les cartes Nvidia, AMD ou Intel, ou sur le seul processeur.", "why": "Gratuit et privé : les fichiers et les questions restent sur la machine, sans abonnement ni connexion une fois le modèle téléchargé. Il se branche en un clic sur des agents comme Codex ou Claude Code (README, licence Apache 2.0).", "cmd": "curl -fsSL https://magnitude.dev/install.sh | sh"},
+{"name": "google-gemini/gemini-skills", "stars": "7,2 k", "week": "+1 508 cette semaine", "lang": "Python", "what": "La bibliothèque officielle de skills de Google pour construire avec l'API Gemini : génération de texte, d'images et de musique, transcription, recherche documentaire (RAG), voix en temps réel.", "why": "Une skill donne à un agent la documentation à jour qu'il n'a pas apprise. Selon Google, elle fait passer à 96 % la part de code correct généré avec Gemini 3.1 Pro. Elle s'installe aussi dans Claude Code (README).", "cmd": "/plugin marketplace add google-gemini/gemini-skills\n/plugin install gemini-skills@gemini-skills"},
+{"name": "shiyu-coder/Kronos", "stars": "50,3 k", "week": "+1 443 cette semaine", "lang": "Python", "what": "Un modèle de fondation open source entraîné sur les cours de plus de 45 places boursières : il lit des séries de bougies (ouverture, plus haut, plus bas, clôture, volume) et en prolonge la tendance. Article accepté à la conférence AAAI 2026.", "why": "Un outil de recherche pour étudier les séries financières, pas un conseil d'investissement : les marchés restent très bruités. Les petites versions (4 à 100 millions de paramètres) tournent sur un ordinateur portable (README, licence MIT).", "cmd": "git clone https://github.com/shiyu-coder/Kronos.git\ncd Kronos\npip install -r requirements.txt"}
+],
+"briefs": [
+["Claude en Chine", "Un revendeur indonésien aurait créé 155 comptes Claude en novembre pour les revendre à des clients chinois, deux à quatre fois le prix officiel (Aktionnaire)."],
+["Puissance de calcul", "Selon Xavier Timbeau, conseiller scientifique de l'Insee, les États-Unis disposent de 50 fois plus de puissance de calcul pour l'IA que l'Europe (Money Stack)."],
+["Développeurs", "Les codeurs capables de piloter des agents d'IA obtiennent des salaires nettement plus élevés, selon des données de recrutement (myFT)."],
+["Robinhood", "Les clients du courtier qui confient leurs ordres à l'IA Grok peuvent désactiver les contrôles humains (myFT)."],
+["Axa", "Son patron, Thomas Buberl, juge « inévitable » le recours aux modèles chinois et pense que l'IA peut augmenter la demande de travail (myFT)."],
+["Google", "Sergey Brin décide de nouveau quelles équipes ont accès aux puces d'IA, en donnant la priorité à Gemini et au cloud (The Next Big Sh*t, FT Newswrap)."]
+],
+"sources": [
+["The Next Web", "web, 17 déc.", "Mistral 5 Nano et Flash : architecture, scores, prix"],
+["TechCrunch", "web, 17 déc.", "Mistral face aux modèles ouverts chinois"],
+["Anthropic", "web, 17 déc.", "Annonce de Claude Conjectures"],
+["SiliconANGLE", "web, 17 déc.", "Subventions de Claude Conjectures et conditions"],
+["Research & Development World", "web, 17 déc.", "Méthode, nombre d'hypothèses, VIA-align"],
+["Changelog Claude Code", "web, 17 et 18 déc.", "Versions 2.1.352 et 2.1.353"],
+["Releasebot", "web, déc.", "Artefacts installables, Claude pour Outlook"],
+["GitHub", "web, 20 déc.", "Dépôts en vogue de la semaine et leurs README"]
+]
+}
+}
