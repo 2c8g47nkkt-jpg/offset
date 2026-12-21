@@ -1,0 +1,1127 @@
+{
+ "date": "2026-12-21",
+ "label": "Lundi 21 décembre 2026",
+ "period": "20 au 21 décembre",
+ "sourcesCount": 1,
+ "countLabel": "1 newsletter + 12 sources web",
+ "hero": {
+  "img": "img/2026-12-21/openai.jpg",
+  "alt": "Le logo d'OpenAI posé sur une carte électronique éclairée en bleu",
+  "credit": "via myFT",
+  "eyebrow": "À la une",
+  "title": "OpenAI doit emprunter à des conditions plus dures",
+  "lede": "Selon le Financial Times, des prêteurs exigent désormais d'OpenAI que ses prêts adossés à des puces soient remboursés en trois ans, et non plus en cinq. En cause : des pertes attendues d'environ 45 Md$ cette année et un plan de 600 Md$ d'investissements dans les puces et les centres de données d'ici 2030. L'entreprise garde environ 130 Md$ de trésorerie (myFT ; Seeking Alpha, Analytics Insight)."
+ },
+ "brief": [
+  [
+   "IA",
+   "Les prêteurs d'OpenAI demandent des remboursements sur trois ans au lieu de cinq ; ils regardent les flux de trésorerie plus que la valeur des puces (myFT, Seeking Alpha)."
+  ],
+  [
+   "France",
+   "73 000 manifestants contre la vie chère le 19 décembre selon le ministère de l'Intérieur, 662 interpellations ; à Marseille, les commerçants ont perdu 40 % de chiffre d'affaires (franceinfo)."
+  ],
+  [
+   "Serbie",
+   "Le renseignement américain soupçonne la Russie d'avoir provoqué l'explosion meurtrière d'une usine d'explosifs ; la présidentielle anticipée a lieu le 27 décembre (myFT, France 24)."
+  ],
+  [
+   "Liban",
+   "Le Hezbollah a réuni environ 200 000 personnes à Beyrouth contre son désarmement ; un mort au retour du rassemblement (myFT, Al-Monitor)."
+  ],
+  [
+   "Fiscalité",
+   "L'IA pourrait réduire les recettes tirées du travail en Europe ; des experts appellent à s'y préparer « urgently » (myFT, The Next Web)."
+  ]
+ ],
+ "figures": [
+  {
+   "v": "3 ans",
+   "l": "durée exigée par certains prêteurs pour les prêts d'OpenAI adossés à des puces, contre 5 ans d'habitude (Seeking Alpha, d'après le FT)",
+   "dir": "down"
+  },
+  {
+   "v": "−45 Md$",
+   "l": "perte attendue d'OpenAI en 2026, contre 25 Md$ estimés auparavant (Analytics Insight)",
+   "dir": "down"
+  },
+  {
+   "v": "73 000",
+   "l": "manifestants en France le 19 décembre selon le ministère de l'Intérieur, contre 550 000 le 17 octobre (franceinfo)",
+   "dir": "down"
+  },
+  {
+   "v": "−40 %",
+   "l": "chiffre d'affaires des commerçants de Marseille le 19 décembre, par rapport au même samedi de 2025, selon la CCI (franceinfo)",
+   "dir": "down"
+  }
+ ],
+ "themes": [
+  {
+   "title": "IA : l'heure de payer la facture",
+   "stories": [
+    {
+     "eyebrow": "Financement",
+     "title": "Les prêteurs serrent la bride à OpenAI",
+     "text": [
+      "Le FT rapporte que des prêteurs demandent à OpenAI des prêts sur trois ans au lieu de cinq pour financer ses puces, et que des fonds de dette privée veulent être remboursés avant la fin des contrats de location du matériel. Ils jugent désormais la capacité à rembourser plus que la valeur des puces données en garantie (Seeking Alpha, myFT).",
+      "OpenAI disposait d'environ 130 Md$ de trésorerie fin septembre, mais prévoit une perte d'environ 45 Md$ en 2026 et 600 Md$ d'investissements d'ici 2030. De futurs prêts pourraient exiger une garantie de Nvidia (Seeking Alpha, Analytics Insight)."
+     ],
+     "why": "Le contraste avec Anthropic est net : selon Bloomberg, cité par Semafor, sa rivale négocie un prêt de 17 Md$ pour acheter des puces Nvidia, mené par Blackstone, Apollo et Goldman Sachs. Quand le crédit se resserre, ce sont les entreprises qui brûlent le plus de trésorerie qui paient le plus cher.",
+     "rep": 1,
+     "sources": [
+      "myFT",
+      "Seeking Alpha (web)",
+      "Analytics Insight (web)",
+      "Semafor (web)"
+     ],
+     "more": [
+      "<b>Prêt adossé à des actifs.</b> Un emprunt garanti par un bien, ici des puces : si l'emprunteur ne rembourse pas, le prêteur saisit le bien. Mais une puce d'IA perd vite de sa valeur."
+     ],
+     "prog": "Financement de l'économie et risque de crédit"
+    },
+    {
+     "img": "img/2026-12-21/thane.jpg",
+     "alt": "Des habitants de Thane brandissent des pancartes contre un centre de données, dont l'une dit que leur eau potable ne peut pas attendre",
+     "credit": "via myFT",
+     "eyebrow": "Inde",
+     "title": "L'eau contre les centres de données",
+     "text": [
+      "À Thane, près de Bombay, des habitants manifestent contre un projet de centre de données d'Amazon, alors que la ville manque d'eau ; Amazon affirme que son site serait refroidi sans eau (myFT, AI Weekly).",
+      "Selon S&P Global, 60 à 80 % des centres de données indiens pourraient subir un fort stress hydrique d'ici 2030 (Chip Dispatch)."
+     ],
+     "why": "L'IA n'est pas immatérielle : elle consomme de l'électricité, de l'eau et du foncier. Les conflits d'usage autour de ces ressources deviennent un frein politique à la construction des infrastructures.",
+     "rep": 1,
+     "sources": [
+      "myFT",
+      "AI Weekly (web)",
+      "Chip Dispatch (web)"
+     ],
+     "prog": "Croissance, ressources naturelles et soutenabilité"
+    },
+    {
+     "eyebrow": "Chine",
+     "title": "L'IA chinoise broie du noir",
+     "text": [
+      "Le FT décrit une industrie chinoise de l'IA moins capable de suivre des modèles américains de plus en plus puissants (myFT).",
+      "Alibaba et Tencent réorientent une partie de leurs investissements de 2027 vers des puces chinoises, mais produire ces puces en volume reste un goulot d'étranglement (Nikkei Asia)."
+     ],
+     "why": "Les restrictions américaines sur les exportations de puces jouent à double tranchant : elles freinent la Chine à court terme, mais l'obligent à bâtir sa propre filière.",
+     "rep": 1,
+     "sources": [
+      "myFT",
+      "Nikkei Asia (web)"
+     ],
+     "prog": "Rivalités technologiques et puissance"
+    }
+   ]
+  },
+  {
+   "title": "Vie chère : la colère des ménages, l'impuissance des États",
+   "stories": [
+    {
+     "img": "img/2026-12-21/manif.jpg",
+     "alt": "Une manifestante masquée, lunettes de ski sur le front, brandit une pancarte « Génération refait 68 » et un bonnet de Noël",
+     "credit": "via franceinfo",
+     "eyebrow": "France",
+     "title": "Un samedi de mobilisation avant Noël",
+     "text": [
+      "Le 19 décembre, 73 000 personnes ont manifesté en France selon le ministère de l'Intérieur, dont 5 500 à Paris ; l'Union étudiante en a compté 100 000. Le ministre Laurent Nuñez a annoncé 662 interpellations ; 70 000 policiers et gendarmes étaient mobilisés (franceinfo, AFP).",
+      "Le mouvement, qui proteste notamment contre la vie chère, avait réuni 550 000 personnes le 17 octobre puis 44 500 le 28 novembre, selon le ministère (franceinfo). Les cortèges étaient interdits dans les centres-villes et près des centres commerciaux."
+     ],
+     "why": "La mobilisation reflue mais ne s'éteint pas. L'appel venait de la coordination des gilets jaunes, du collectif étudiant Interfac et de syndicats lycéens (franceinfo).",
+     "rep": 0,
+     "sources": [
+      "franceinfo (web)"
+     ],
+     "prog": "Conflits sociaux et pouvoir d'achat"
+    },
+    {
+     "img": "img/2026-12-21/commerces.jpg",
+     "alt": "La devanture d'une boutique Aroma-Zone protégée par des panneaux de bois, devant laquelle passent des piétons",
+     "credit": "via franceinfo",
+     "eyebrow": "Commerce",
+     "title": "Le dernier samedi avant Noël gâché",
+     "text": [
+      "À Marseille, les commerçants ont vu leur chiffre d'affaires chuter de 40 % par rapport au même samedi de 2025, selon la CCI. « C'est un échec total », résume l'association Commerces 13 (franceinfo).",
+      "À Paris, l'Umih fait état de réservations hôtelières en baisse de 30 % (franceinfo)."
+     ],
+     "why": "Le paradoxe de la vie chère : la protestation contre les prix pèse sur l'activité des petits commerçants, eux-mêmes pris en étau entre leurs coûts et la demande.",
+     "rep": 0,
+     "sources": [
+      "franceinfo (web)"
+     ]
+    },
+    {
+     "eyebrow": "Analyse",
+     "title": "Deux crises du pouvoir d'achat",
+     "text": [
+      "Pour le FT, il y a deux crises à la fois : les ménages n'arrivent plus à payer la vie quotidienne, et les gouvernements n'ont plus les moyens de les protéger (myFT).",
+      "Le journal se demande aussi si la « chance » économique de l'Australie est épuisée : la banque centrale australienne a laissé son taux à 4,85 % le 8 décembre, après cinq hausses en 2026 (myFT, SBS)."
+     ],
+     "why": "Avec des dettes publiques élevées et des taux en hausse, les États ne peuvent plus répéter les « boucliers » de 2022. La question sociale devient une question budgétaire.",
+     "rep": 1,
+     "sources": [
+      "myFT",
+      "SBS (web)"
+     ],
+     "more": [
+      "<b>Bouclier tarifaire.</b> Un plafonnement des prix de l'énergie payé par l'État, comme en France en 2022 : il protège les ménages mais alourdit la dette."
+     ],
+     "prog": "Inflation, répartition et politique budgétaire"
+    }
+   ]
+  },
+  {
+   "title": "Europe et Proche-Orient : sabotages et rapports de force",
+   "stories": [
+    {
+     "img": "img/2026-12-21/cupic.jpg",
+     "alt": "Aleksandar Čupić, président par intérim de la Serbie, homme barbu à lunettes, devant un fond aux couleurs du Parlement serbe",
+     "credit": "via myFT",
+     "eyebrow": "Serbie",
+     "title": "Une explosion attribuée à Moscou, une présidentielle sans le parti au pouvoir",
+     "text": [
+      "Selon le New York Times, le renseignement américain pense que le renseignement militaire russe est derrière l'explosion du 12 décembre à l'usine d'explosifs Prva Iskra, près de Belgrade : au moins 16 morts et plus de 1 700 blessés. Des usines serbes auraient discrètement livré des armes destinées à l'Ukraine (France 24, Euronews, myFT).",
+      "Moscou dénonce une spéculation « disgusting ». Le président par intérim, Aleksandar Čupić, veut une enquête internationale ; l'UE a annoncé 60 M€ (France 24). La présidentielle anticipée a lieu le 27 décembre, après la démission d'Aleksandar Vučić ; son parti, le SNS, n'y participe pas (Eurasia Review, myFT)."
+     ],
+     "why": "Si l'attribution se confirme, ce serait l'une des plus graves opérations de sabotage russes en Europe, dans un pays pourtant traditionnellement proche de Moscou.",
+     "rep": 1,
+     "sources": [
+      "myFT",
+      "France 24 (web)",
+      "Euronews (web)",
+      "Eurasia Review (web)"
+     ],
+     "prog": "Géopolitique de l'Europe et guerre en Ukraine"
+    },
+    {
+     "img": "img/2026-12-21/beyrouth.jpg",
+     "alt": "Une femme brandit un drapeau jaune du Hezbollah par la fenêtre d'une voiture à Beyrouth",
+     "credit": "AFP, via Al-Monitor",
+     "eyebrow": "Liban",
+     "title": "Le Hezbollah montre sa force à Beyrouth",
+     "text": [
+      "Le 20 décembre, le Hezbollah a organisé son plus grand rassemblement contre le gouvernement, environ 200 000 personnes selon une source sécuritaire. Son chef Naim Qassem a promis une mobilisation « no limits » et réclamé l'expulsion de l'ambassadeur américain (Al-Monitor, myFT).",
+      "Le gouvernement veut désarmer le groupe et a transmis à la justice d'exception la saisie d'une demi-tonne d'explosifs. Le Premier ministre Nawaf Salam refuse de reculer ; une personne a été tuée par des tirs au retour du rassemblement (Al-Monitor)."
+     ],
+     "why": "Le monopole de la violence légitime est la définition même de l'État selon Max Weber : le Liban tente de le reconstruire face à une milice plus armée que son armée.",
+     "rep": 1,
+     "sources": [
+      "myFT",
+      "Al-Monitor (web)"
+     ],
+     "prog": "État, souveraineté et conflits"
+    },
+    {
+     "eyebrow": "Défense",
+     "title": "Londres mise sur une start-up pour exploiter les données ukrainiennes",
+     "text": [
+      "Le ministère britannique de la Défense a choisi la start-up londonienne Valarian pour construire un système sécurisé qui stocke et analyse avec l'IA des données militaires classifiées, dont celles collectées par l'Ukraine au combat (myFT, LB.ua)."
+     ],
+     "why": "Le contrat répond à la crainte de dépendre de fournisseurs étrangers, américains notamment : la souveraineté numérique devient une question de défense.",
+     "rep": 1,
+     "sources": [
+      "myFT",
+      "LB.ua (web)"
+     ],
+     "prog": "Innovation et souveraineté"
+    }
+   ]
+  },
+  {
+   "title": "Fiscalité : qui paiera quand les robots travailleront ?",
+   "stories": [
+    {
+     "img": "img/2026-12-21/parlement.jpg",
+     "alt": "L'hémicycle vide du Parlement européen à Strasbourg, avec ses sièges bleus",
+     "credit": "via The Next Web",
+     "eyebrow": "Europe",
+     "title": "L'IA menace les recettes fiscales européennes",
+     "text": [
+      "Des experts interrogés par le FT pressent les gouvernements européens de prévoir comment remplacer les impôts sur le travail si l'IA automatise des emplois. Selon le FMI, ce sont les pays qui achètent l'IA plutôt qu'ils ne la produisent qui verront leur base fiscale s'éroder le plus (myFT, The Next Web).",
+      "En 2025, les États-Unis ont produit 50 modèles d'IA notables, la Chine 30, l'Europe 2, selon le Stanford AI Index. Les dépenses sociales dépassent 25 % du PIB dans plusieurs grands pays de l'UE (The Next Web)."
+     ],
+     "why": "Pascal Saint-Amans, ancien responsable fiscal de l'OCDE, propose de taxer davantage le capital ; Vítor Constâncio, ancien vice-président de la BCE, préfère taxer plus-values, dividendes et successions plutôt que les robots. Le FMI déconseille la « taxe robot » (The Next Web).",
+     "rep": 1,
+     "sources": [
+      "myFT",
+      "The Next Web (web)"
+     ],
+     "more": [
+      "<b>Assiette fiscale.</b> Ce sur quoi porte un impôt : les salaires, les profits, la consommation. Si les salaires reculent, l'assiette se réduit."
+     ],
+     "prog": "Fiscalité, État-providence et progrès technique"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  [
+   "Semaine à venir",
+   "PIB britannique du troisième trimestre mardi, PIB et indice des prix PCE américains mercredi ; Bourses fermées le 25 décembre (CNBC, myFT)."
+  ],
+  [
+   "Marchés",
+   "Le FT se demande si la chute des valeurs technologiques est terminée (myFT)."
+  ],
+  [
+   "Football",
+   "Le FT analyse le déclin de Manchester United comme celui d'une « fonction de production » cassée (myFT)."
+  ],
+  [
+   "Écoles anglaises",
+   "Seul un tiers des écoles d'Angleterre ont une vraie politique d'usage de l'IA (myFT)."
+  ],
+  [
+   "Anthropic",
+   "La société négocie un prêt de 17 Md$ pour acheter des puces Nvidia, selon Bloomberg cité par Semafor (Semafor)."
+  ],
+  [
+   "Mot de l'année",
+   "Le FT retient « P(doom) », la probabilité estimée qu'une IA menace l'humanité (myFT)."
+  ]
+ ],
+ "map": {
+  "start": "puces",
+  "nodes": [
+   {
+    "id": "puces",
+    "x": 200,
+    "y": 34,
+    "l": [
+     "Course aux",
+     "puces d'IA"
+    ],
+    "t": "Le moteur",
+    "d": "OpenAI prévoit 600 Md$ d'investissements d'ici 2030 (Seeking Alpha)."
+   },
+   {
+    "id": "pertes",
+    "x": 100,
+    "y": 122,
+    "l": [
+     "OpenAI : 45 Md$",
+     "de pertes"
+    ],
+    "t": "Le coût",
+    "d": "Perte attendue en 2026 (Analytics Insight)."
+   },
+   {
+    "id": "chine",
+    "x": 300,
+    "y": 122,
+    "l": [
+     "Chine : pénurie",
+     "de puces"
+    ],
+    "t": "La contrainte",
+    "d": "Alibaba et Tencent se tournent vers les puces chinoises (Nikkei Asia)."
+   },
+   {
+    "id": "credit",
+    "x": 100,
+    "y": 210,
+    "l": [
+     "Prêts sur 3 ans",
+     "et non 5"
+    ],
+    "t": "La réaction des prêteurs",
+    "d": "Ils regardent la trésorerie plus que la valeur des puces (Seeking Alpha)."
+   },
+   {
+    "id": "eau",
+    "x": 300,
+    "y": 210,
+    "l": [
+     "Inde : l'eau",
+     "contre les serveurs"
+    ],
+    "t": "Le conflit d'usage",
+    "d": "Manifestations à Thane contre un centre d'Amazon (myFT)."
+   },
+   {
+    "id": "emplois",
+    "x": 200,
+    "y": 298,
+    "l": [
+     "Automatisation",
+     "des emplois"
+    ],
+    "t": "L'effet attendu",
+    "d": "Moins de salaires, donc moins d'impôts sur le travail (The Next Web)."
+   },
+   {
+    "id": "impots",
+    "x": 200,
+    "y": 386,
+    "l": [
+     "Europe : recettes",
+     "fiscales menacées"
+    ],
+    "t": "La conséquence",
+    "d": "Le FMI juge les pays acheteurs d'IA les plus exposés (The Next Web)."
+   }
+  ],
+  "edges": [
+   [
+    "puces",
+    "pertes"
+   ],
+   [
+    "puces",
+    "chine"
+   ],
+   [
+    "pertes",
+    "credit"
+   ],
+   [
+    "puces",
+    "eau"
+   ],
+   [
+    "puces",
+    "emplois"
+   ],
+   [
+    "emplois",
+    "impots"
+   ]
+  ]
+ },
+ "dossiers": [
+  {
+   "eyebrow": "Finance",
+   "title": "La dette peut-elle financer la révolution de l'IA ?",
+   "q": "OpenAI perd des dizaines de milliards par an mais doit investir des centaines de milliards. Ses prêteurs durcissent leurs conditions. La dette est-elle un bon moyen de financer une innovation aux revenus incertains ?",
+   "steps": [
+    [
+     "La promesse",
+     "Des revenus futurs énormes.",
+     "OpenAI est valorisée environ 1 250 Md$ après sa levée de novembre (Analytics Insight)."
+    ],
+    [
+     "Le besoin",
+     "Des puces très chères.",
+     "600 Md$ d'investissements prévus d'ici 2030 (Seeking Alpha)."
+    ],
+    [
+     "Le trou",
+     "Des pertes qui se creusent.",
+     "Environ 45 Md$ en 2026, contre 25 Md$ prévus auparavant (Analytics Insight)."
+    ],
+    [
+     "La garantie fragile",
+     "Une puce se déprécie vite.",
+     "Les prêteurs exigent un remboursement avant la fin des locations de matériel (Seeking Alpha)."
+    ],
+    [
+     "Le resserrement",
+     "Des prêts plus courts.",
+     "Trois ans au lieu de cinq, peut-être avec une garantie de Nvidia (Seeking Alpha)."
+    ]
+   ],
+   "calc": true,
+   "split": [
+    [
+     "La dette convient",
+     "Elle permet d'investir vite sans diluer les actionnaires ; adossée à des actifs revendables, elle reste moins chère que les fonds propres."
+    ],
+    [
+     "Les fonds propres conviennent mieux",
+     "Une innovation risquée, sans profits, doit être financée par des actionnaires qui acceptent de tout perdre ; la dette impose des échéances que les revenus futurs ne couvrent peut-être pas."
+    ]
+   ],
+   "refs": [
+    "<b>Joseph Schumpeter (1911).</b> Le crédit bancaire finance l'entrepreneur innovateur avant que l'innovation ne rapporte.",
+    "<b>Hyman Minsky (1986).</b> Les périodes d'euphorie poussent vers une finance spéculative, puis « Ponzi », qui ne rembourse qu'en empruntant encore.",
+    "<b>Myers et Majluf (1984).</b> La théorie du financement hiérarchique : autofinancement d'abord, dette ensuite, actions en dernier.",
+    "<b>Carlota Perez (2002).</b> Chaque révolution technologique passe par une bulle financière avant son déploiement."
+   ],
+   "accroche": "Les chemins de fer au XIXe siècle, Internet en 2000 : chaque révolution technique a été financée par une euphorie qui s'est mal terminée pour beaucoup d'investisseurs. Quand les prêteurs d'OpenAI raccourcissent leurs crédits, ils se demandent si l'IA suivra la même pente.",
+   "sujets": [
+    "Le crédit est-il le moteur de l'innovation ?",
+    "Les bulles financières sont-elles utiles ?",
+    "Faut-il craindre l'endettement des entreprises ?"
+   ]
+  },
+  {
+   "eyebrow": "Finances publiques",
+   "title": "Faut-il taxer les robots ?",
+   "q": "En Europe, l'État-providence repose surtout sur les impôts et cotisations prélevés sur les salaires. Si l'IA remplace des emplois, qui financera les retraites et la santé ?",
+   "steps": [
+    [
+     "L'automatisation",
+     "L'IA remplace des tâches.",
+     "Les experts appellent les gouvernements à se préparer (The Next Web)."
+    ],
+    [
+     "La base qui fond",
+     "Moins de salaires taxés.",
+     "Le travail est la principale assiette fiscale européenne."
+    ],
+    [
+     "Les profits ailleurs",
+     "L'IA est américaine ou chinoise.",
+     "50 modèles notables aux États-Unis, 30 en Chine, 2 en Europe en 2025 (Stanford AI Index)."
+    ],
+    [
+     "Les dépenses",
+     "Un État-providence coûteux.",
+     "Plus de 25 % du PIB de dépenses sociales dans plusieurs grands pays de l'UE (The Next Web)."
+    ],
+    [
+     "Le choix fiscal",
+     "Taxer autre chose.",
+     "Capital, rentes, successions ou taxe sur les services numériques de 3 % (The Next Web)."
+    ]
+   ],
+   "split": [
+    [
+     "Taxer les robots",
+     "Remplacer un salarié par une machine fait disparaître des cotisations ; une taxe rétablirait l'égalité de traitement et ralentirait des destructions d'emplois trop rapides."
+    ],
+    [
+     "Taxer le capital et les rentes",
+     "Une taxe robot freinerait la productivité et serait facile à contourner ; mieux vaut taxer les profits excédentaires, les dividendes ou les successions, comme le suggèrent le FMI et Vítor Constâncio."
+    ]
+   ],
+   "refs": [
+    "<b>David Ricardo (1821).</b> Le chapitre « Des machines » admet que la mécanisation peut nuire aux travailleurs.",
+    "<b>Alfred Sauvy (1980).</b> La théorie du déversement : les emplois détruits renaissent dans d'autres secteurs.",
+    "<b>Thomas Piketty (2013).</b> Quand le rendement du capital dépasse la croissance, les inégalités se creusent ; il plaide pour un impôt sur le capital.",
+    "<b>Acemoglu et Restrepo (2019).</b> L'automatisation déplace le travail ; tout dépend de la création de nouvelles tâches."
+   ],
+   "accroche": "En 2017, Bill Gates proposait déjà de taxer les robots comme on taxe les salariés. Huit ans plus tard, le FMI et d'anciens responsables de l'OCDE et de la BCE reposent la question en Europe, mais pour y répondre autrement.",
+   "sujets": [
+    "Le progrès technique menace-t-il l'État-providence ?",
+    "Faut-il taxer davantage le capital ?",
+    "Le progrès technique détruit-il l'emploi ?"
+   ]
+  },
+  {
+   "eyebrow": "Société",
+   "title": "La vie chère, une crise sans solution budgétaire ?",
+   "q": "Les ménages protestent contre les prix, mais les États, très endettés, ne peuvent plus les protéger comme en 2022. Comment répondre à une crise du pouvoir d'achat quand les marges budgétaires ont disparu ?",
+   "steps": [
+    [
+     "Les prix",
+     "Le quotidien coûte plus cher.",
+     "Le FT parle d'une crise du pouvoir d'achat des ménages (myFT)."
+    ],
+    [
+     "La colère",
+     "Des mobilisations répétées.",
+     "550 000 manifestants le 17 octobre, 73 000 le 19 décembre (ministère de l'Intérieur, via franceinfo)."
+    ],
+    [
+     "Le coût économique",
+     "Les commerces en pâtissent.",
+     "Chiffre d'affaires en baisse de 40 % à Marseille le 19 décembre (CCI, via franceinfo)."
+    ],
+    [
+     "La contrainte",
+     "Des États sans marges.",
+     "Le FT décrit des gouvernements qui n'ont plus les moyens de protéger les ménages (myFT)."
+    ],
+    [
+     "Les réponses",
+     "Salaires, concurrence, ciblage.",
+     "Aides ciblées, hausse des salaires, ou action sur les marges et la concurrence."
+    ]
+   ],
+   "split": [
+    [
+     "Aider les ménages",
+     "Sans soutien, la baisse du pouvoir d'achat nourrit la colère sociale et la défiance politique ; des aides ciblées sur les plus modestes coûtent peu et soutiennent la demande."
+    ],
+    [
+     "Préserver les finances publiques",
+     "Une dette déjà lourde et des taux en hausse rendent chaque aide plus chère ; mieux vaut agir sur la concurrence et la productivité."
+    ]
+   ],
+   "refs": [
+    "<b>John Maynard Keynes (1936).</b> Soutenir la demande en période de difficultés évite que la crise ne s'auto-entretienne.",
+    "<b>Albert Hirschman (1970).</b> Face au mécontentement, les individus choisissent entre la défection et la prise de parole.",
+    "<b>Pierre Rosanvallon (2006).</b> La contre-démocratie : la défiance des citoyens s'exprime hors des urnes.",
+    "<b>Olivier Blanchard.</b> Avec des taux supérieurs à la croissance, la soutenabilité de la dette impose des choix."
+   ],
+   "accroche": "« Tous dehors », pouvait-on lire sur les murs de Paris avant le 19 décembre. Comme les gilets jaunes en 2018, la mobilisation contre la vie chère rappelle que le pouvoir d'achat reste une question politique avant d'être une statistique.",
+   "sujets": [
+    "Le pouvoir d'achat est-il une bonne mesure du niveau de vie ?",
+    "L'État doit-il protéger les ménages contre l'inflation ?",
+    "Les marges de manœuvre budgétaires ont-elles disparu ?"
+   ]
+  }
+ ],
+ "flash": [
+  [
+   "3 ans",
+   "Prêts d'OpenAI",
+   "Durée exigée par certains prêteurs, contre 5 ans d'habitude (Seeking Alpha)."
+  ],
+  [
+   "45 Md$",
+   "Pertes d'OpenAI",
+   "Perte attendue en 2026 (Analytics Insight)."
+  ],
+  [
+   "130 Md$",
+   "Trésorerie d'OpenAI",
+   "Liquidités disponibles fin septembre (Seeking Alpha)."
+  ],
+  [
+   "17 Md$",
+   "Prêt d'Anthropic",
+   "En négociation pour acheter des puces Nvidia (Semafor)."
+  ],
+  [
+   "73 000",
+   "Manifestants",
+   "En France le 19 décembre, selon le ministère de l'Intérieur (franceinfo)."
+  ],
+  [
+   "662",
+   "Interpellations",
+   "Le 19 décembre en France (franceinfo)."
+  ],
+  [
+   "16",
+   "Morts en Serbie",
+   "Au moins, dans l'explosion de l'usine Prva Iskra le 12 décembre (France 24)."
+  ],
+  [
+   "200 000",
+   "Beyrouth",
+   "Participants au rassemblement du Hezbollah, selon une source sécuritaire (Al-Monitor)."
+  ],
+  [
+   "4,85 %",
+   "Taux australien",
+   "Maintenu le 8 décembre après cinq hausses en 2026 (SBS)."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Que demandent certains prêteurs à OpenAI ?",
+   "o": [
+    "Des prêts sur trois ans au lieu de cinq",
+    "Une entrée au conseil d'administration",
+    "Des taux d'intérêt nuls",
+    "La vente de ChatGPT"
+   ],
+   "a": 0,
+   "e": "Trois ans au lieu de cinq pour les prêts adossés à des puces (Seeking Alpha, d'après le FT)."
+  },
+  {
+   "q": "Quelle perte OpenAI attend-elle pour 2026 ?",
+   "o": [
+    "5 Md$",
+    "15 Md$",
+    "Environ 45 Md$",
+    "100 Md$"
+   ],
+   "a": 2,
+   "e": "Environ 45 Md$, contre 25 Md$ estimés auparavant (Analytics Insight)."
+  },
+  {
+   "q": "Combien de manifestants le ministère de l'Intérieur a-t-il comptés le 19 décembre ?",
+   "o": [
+    "7 300",
+    "73 000",
+    "550 000",
+    "1 million"
+   ],
+   "a": 1,
+   "e": "73 000, dont 5 500 à Paris ; 550 000 le 17 octobre (franceinfo)."
+  },
+  {
+   "q": "Qui le renseignement américain soupçonne-t-il dans l'explosion de l'usine serbe Prva Iskra ?",
+   "o": [
+    "Le Kosovo",
+    "Le renseignement militaire russe",
+    "Un groupe djihadiste",
+    "Un accident industriel"
+   ],
+   "a": 1,
+   "e": "Selon le New York Times, repris par France 24 et Euronews ; Moscou dément."
+  },
+  {
+   "q": "Pourquoi le Hezbollah manifeste-t-il à Beyrouth ?",
+   "o": [
+    "Contre la vie chère",
+    "Contre les efforts du gouvernement pour le désarmer",
+    "Pour réclamer des élections",
+    "Contre Israël uniquement"
+   ],
+   "a": 1,
+   "e": "Il conteste notamment la transmission à la justice d'une saisie d'explosifs (Al-Monitor)."
+  },
+  {
+   "q": "Selon le FMI, quels pays verront le plus leur base fiscale sur le travail s'éroder avec l'IA ?",
+   "o": [
+    "Les pays qui produisent l'IA",
+    "Les pays qui achètent surtout l'IA",
+    "Les pays pauvres",
+    "Aucun"
+   ],
+   "a": 1,
+   "e": "Les pays consommateurs d'IA, comme l'Europe, sont les plus exposés (The Next Web)."
+  },
+  {
+   "q": "Combien de modèles d'IA notables l'Europe a-t-elle produits en 2025, selon le Stanford AI Index ?",
+   "o": [
+    "2",
+    "12",
+    "30",
+    "50"
+   ],
+   "a": 0,
+   "e": "2, contre 50 aux États-Unis et 30 en Chine (The Next Web)."
+  },
+  {
+   "q": "Quel est le taux directeur australien après la réunion du 8 décembre ?",
+   "o": [
+    "2,75 %",
+    "3,60 %",
+    "4,85 %",
+    "6 %"
+   ],
+   "a": 2,
+   "e": "Maintenu à 4,85 % après cinq hausses en 2026 (SBS)."
+  }
+ ],
+ "colle": {
+  "title": "Le progrès technique menace-t-il le financement de l'État-providence ?",
+  "parts": [
+   [
+    "L'État-providence repose sur le travail salarié",
+    [
+     "Cotisations et impôts sur les salaires, principale assiette en Europe",
+     "Plus de 25 % du PIB de dépenses sociales dans plusieurs grands pays de l'UE (The Next Web)",
+     "Le modèle bismarckien lie protection et emploi"
+    ]
+   ],
+   [
+    "L'IA fragilise cette base",
+    [
+     "Automatisation des tâches : Ricardo, Acemoglu et Restrepo",
+     "Des profits captés hors d'Europe : 2 modèles notables européens contre 50 américains (Stanford AI Index)",
+     "Le FMI juge les pays acheteurs d'IA les plus exposés (The Next Web)"
+    ]
+   ],
+   [
+    "Adapter la fiscalité plutôt que freiner le progrès",
+    [
+     "Le déversement d'Alfred Sauvy : de nouveaux emplois peuvent naître",
+     "Taxer le capital, les rentes ou les successions (Saint-Amans, Constâncio)",
+     "Taxe européenne sur les services numériques de 3 % à l'étude (The Next Web)"
+    ]
+   ]
+  ]
+ },
+ "matrix": {
+  "cols": [
+   "myFT",
+   "Seeking Alpha",
+   "Analytics Insight",
+   "Semafor",
+   "Nikkei Asia",
+   "franceinfo",
+   "SBS",
+   "France 24",
+   "Euronews",
+   "Eurasia Review",
+   "Al-Monitor",
+   "The Next Web",
+   "CNBC"
+  ],
+  "rows": [
+   [
+    "OpenAI : prêteurs plus exigeants",
+    [
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Serbie : explosion et présidentielle",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "L'IA et les recettes fiscales",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    "Le Hezbollah à Beyrouth",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    "Vie chère et mobilisation",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "L'IA chinoise en difficulté",
+    [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Semaine à venir",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "myFT Daily Digest",
+   "newsletter, lun. 21",
+   "OpenAI, IA chinoise, Serbie, Liban, vie chère, Australie, fiscalité et IA, centres de données en Inde, Valarian, semaine à venir"
+  ],
+  [
+   "Seeking Alpha",
+   "web, 20 déc.",
+   "Conditions de prêt d'OpenAI, trésorerie et plan d'investissement, d'après le FT"
+  ],
+  [
+   "Analytics Insight",
+   "web, 20 déc.",
+   "Pertes attendues et valorisation d'OpenAI"
+  ],
+  [
+   "Semafor",
+   "web, 17 déc.",
+   "Prêt de 17 Md$ négocié par Anthropic"
+  ],
+  [
+   "Nikkei Asia",
+   "web, déc.",
+   "Alibaba et Tencent se tournent vers les puces chinoises"
+  ],
+  [
+   "franceinfo",
+   "web, 19 et 21 déc.",
+   "Bilan de la mobilisation du 19 décembre, commerces à Marseille et à Paris"
+  ],
+  [
+   "SBS",
+   "web, 8 déc.",
+   "Décision de la banque centrale australienne"
+  ],
+  [
+   "France 24",
+   "web, 20 déc.",
+   "Explosion de Prva Iskra, attribution à la Russie, réactions"
+  ],
+  [
+   "Euronews",
+   "web, 20 déc.",
+   "Bilan et enquête sur l'explosion en Serbie"
+  ],
+  [
+   "Eurasia Review",
+   "web, 21 déc.",
+   "Présidentielle serbe du 27 décembre, analyse de l'IFIMES"
+  ],
+  [
+   "Al-Monitor",
+   "web, 20 déc.",
+   "Rassemblement du Hezbollah et position du gouvernement libanais"
+  ],
+  [
+   "The Next Web",
+   "web, 20 déc.",
+   "IA et recettes fiscales en Europe, d'après le FT"
+  ],
+  [
+   "CNBC",
+   "web, 20 déc.",
+   "Calendrier économique de la semaine de Noël"
+  ],
+  [
+   "AI Weekly, Chip Dispatch, LB.ua",
+   "web, déc.",
+   "Centres de données en Inde, contrat Valarian"
+  ]
+ ],
+ "ia": {
+  "toc": "Google sort Gemini Helium, ChatGPT voit et entend en même temps, Anthropic publie un langage de programmation vérifiable, et trois dépôts à installer.",
+  "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+  "signalTitle": "Plus rapide, plus vivant, plus sûr",
+  "signal": [
+   {
+    "eyebrow": "Google",
+    "title": "Gemini Helium : un modèle rapide, ouvert à tous dans l'appli",
+    "text": [
+     "Google a présenté le 18 décembre Gemini Helium, un modèle conçu pour la vitesse et les tâches en grand volume. Selon Google, il atteint le niveau de son modèle Hydrogen en produisant plus de 40 % de tokens de sortie en moins (Google).",
+     "Il est déployé dans l'appli Gemini, y compris pour les comptes gratuits via la sélection automatique du modèle, dans l'API, Google AI Studio et Antigravity. Prix de l'API : 1,50 $ par million de tokens en entrée, 7,50 $ en sortie, avec une fenêtre d'un million de tokens (Google)."
+    ],
+    "why": "Helium devient le modèle par défaut du nouvel agent Gemini. La course ne porte plus seulement sur le modèle le plus fort, mais sur le moins cher à faire tourner en continu, ce qui décide du prix des agents qui travaillent des heures.",
+    "sources": [
+     "Google (web)"
+    ],
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   },
+   {
+    "eyebrow": "OpenAI",
+    "title": "GPT-Live-1.2 : ChatGPT écoute, parle et voit en même temps",
+    "text": [
+     "OpenAI a lancé le 18 décembre GPT-Live-1.2, son nouveau modèle vocal : il écoute, répond et regarde la vidéo en direct en même temps. Sur iOS et Android, les abonnés Plus, Pro, Business et Enterprise peuvent partager leur caméra ou leur écran pendant une conversation (OpenAI).",
+     "Les comptes gratuits et Go passent à une version allégée, GPT-Live-1.2 Quip. Le modèle est aussi disponible dans l'API, avec 40 voix (OpenAI)."
+    ],
+    "why": "Montrer un écran ou un objet à l'assistant pendant qu'on parle rend l'aide pratique bien plus directe : un réglage introuvable, un montage, une erreur à l'écran. OpenAI cite comme partenaires Be My Eyes et HubSpot.",
+    "sources": [
+     "OpenAI (web)"
+    ],
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+   },
+   {
+    "eyebrow": "Anthropic",
+    "title": "Rattle : un langage où le code doit prouver qu'il est correct",
+    "text": [
+     "Anthropic a publié sur GitHub Rattle, un langage proche de Rust dans lequel chaque fonction porte des contrats vérifiés jusqu'au code machine. Le dépôt montre une version vérifiée de zlib environ 1,5 fois plus rapide que libdeflate dans un test préliminaire (GitHub).",
+     "C'est un aperçu de recherche, non maintenu, sans audit de sécurité : Anthropic déconseille tout usage en production (GitHub)."
+    ],
+    "why": "Le dépôt explique le pari : quand les modèles écrivent l'essentiel du code, il faut pouvoir prouver mathématiquement qu'il fait ce qu'on attend, et des modèles plus forts aideront à écrire ces preuves. Il a dépassé 27 000 étoiles en quelques jours.",
+    "sources": [
+     "GitHub (web)"
+    ],
+    "url": "https://github.com/anthropics/rattle"
+   }
+  ],
+  "models": [
+   {
+    "name": "Gemini Helium",
+    "maker": "Google",
+    "date": "18 déc.",
+    "access": "Appli Gemini (comptes gratuits via la sélection automatique), API, AI Studio, Antigravity ; mode IA de Google Search pour AI Pro et Ultra.",
+    "price": "1,50 $ / 7,50 $ par million de tokens (entrée / sortie)"
+   },
+   {
+    "name": "GPT-Live-1.2",
+    "maker": "OpenAI",
+    "date": "18 déc.",
+    "access": "Voix de ChatGPT pour Plus, Pro, Business et Enterprise, vidéo et partage d'écran sur mobile ; version Quip pour Free et Go ; API.",
+    "price": "Inclus dans ChatGPT ; prix API non communiqué"
+   },
+   {
+    "name": "Muse Realtime Voice",
+    "maker": "Meta",
+    "date": "18 déc.",
+    "access": "Modèle vocal temps réel pour les développeurs.",
+    "price": "0,02 $ la minute, plus le raisonnement (selon The Neuron)"
+   },
+   {
+    "name": "Mistral 5 Nano et Flash",
+    "maker": "Mistral",
+    "date": "17 déc.",
+    "access": "Préversion à poids ouverts sur Hugging Face ; Nano tourne sur une seule carte H100 ou H200.",
+    "price": "Poids gratuits ; Flash à 0,21 $ / 0,60 $ par million de tokens (selon The Next Web)"
+   }
+  ],
+  "claudeTitle": "Outils",
+  "claude": [
+   {
+    "k": "ChatGPT",
+    "t": "Montrer sa caméra ou son écran à la voix de ChatGPT",
+    "d": "Dans l'appli iOS ou Android, en mode voix, les abonnés payants peuvent désormais partager la caméra ou l'écran pendant qu'ils parlent. Les comptes gratuits gardent la voix seule (notes de version d'OpenAI)."
+   },
+   {
+    "k": "Gemini",
+    "t": "Helium dans l'appli gratuite",
+    "d": "Gemini Helium arrive dans l'appli Gemini pour tous ; les comptes gratuits y accèdent par la sélection automatique du modèle. Pour tester l'API sans rien installer, Google AI Studio le propose aussi (Google)."
+   },
+   {
+    "k": "Claude",
+    "t": "Sept projets de sécurité à lancer maintenant",
+    "d": "Anthropic a publié le 18 décembre un guide de sept projets concrets de cyberdéfense à mener avec Claude, destiné aux équipes qui protègent leurs systèmes (claude.com)."
+   }
+  ],
+  "repos": [
+   {
+    "name": "fastrepl/anarlog",
+    "stars": "12 k",
+    "week": "en tendance cette semaine",
+    "lang": "Rust",
+    "what": "Un bloc-notes de réunion open source : il écoute le son de l'ordinateur, transcrit sans envoyer de robot dans l'appel et range notes et transcriptions dans une base locale.",
+    "why": "La transcription peut tourner entièrement sur la machine (Mac à puce Apple, ou Whisper sur Windows et Linux) et les résumés avec un modèle local comme Ollama. Export en Markdown à tout moment. Alternative gratuite à Granola (README, licence MIT).",
+    "cmd": "brew install --cask anarlog"
+   },
+   {
+    "name": "Leonxlnx/cinetic",
+    "stars": "7,7 k",
+    "week": "+4 287 cette semaine",
+    "lang": "TypeScript",
+    "what": "Une skill de motion design pour agents de code : à partir d'un brief, l'agent écrit le script, anime les visuels, monte sur la musique et vérifie l'export d'un film de lancement ou de démo.",
+    "why": "On obtient le film et le code pour le modifier, sans logiciel de montage. Utile pour présenter un produit ou une appli. Fonctionne avec Claude Code et Codex (README, licence MIT).",
+    "cmd": "/plugin marketplace add Leonxlnx/cinetic\n/plugin install cinetic@cinetic"
+   },
+   {
+    "name": "abhinavxd/libredesk",
+    "stars": "5,7 k",
+    "week": "+1 662 cette semaine",
+    "lang": "Go",
+    "what": "Un service client open source auto-hébergé en un seul programme : boîte partagée pour les mails, le chat et WhatsApp, centre d'aide, automatisations et assistant IA qui répond à partir de la base de connaissances.",
+    "why": "Une alternative gratuite à Zendesk ou Intercom pour gérer les messages des clients d'un vrai produit, sans abonnement par agent (README, licence AGPL-3.0).",
+    "cmd": "curl -LO https://github.com/abhinavxd/libredesk/raw/main/docker-compose.yml\ncurl -LO https://github.com/abhinavxd/libredesk/raw/main/config.sample.toml\ncp config.sample.toml config.toml\ndocker compose up -d"
+   }
+  ],
+  "briefs": [
+   [
+    "OpenAI",
+    "Les prêteurs exigent des remboursements sur trois ans au lieu de cinq pour ses prêts adossés à des puces (myFT, Seeking Alpha)."
+   ],
+   [
+    "Anthropic",
+    "La société négocie un prêt de 17 Md$ pour acheter des puces Nvidia, selon Bloomberg cité par Semafor."
+   ],
+   [
+    "Anthropic",
+    "Elle annonce bloquer la recherche sur le pré-entraînement avec son prochain modèle Opus, par précaution (Anthropic)."
+   ],
+   [
+    "Apple",
+    "Un accord de 8,5 Md$ avec Micron pour des puces mémoire (The Neuron)."
+   ],
+   [
+    "OpenAI",
+    "Plus de 1,2 milliard d'utilisateurs par semaine, selon son premier rapport d'impact (The Neuron)."
+   ],
+   [
+    "Mac Intel",
+    "ChatGPT cessera de prendre en charge les Mac à processeur Intel le 15 janvier 2027 (OpenAI)."
+   ]
+  ],
+  "sources": [
+   [
+    "Google",
+    "web, 18 déc.",
+    "Annonce de Gemini Helium : accès, prix, performances"
+   ],
+   [
+    "OpenAI",
+    "web, 18 déc.",
+    "GPT-Live-1.2, notes de version de ChatGPT"
+   ],
+   [
+    "GitHub",
+    "web, 21 déc.",
+    "Dépôt Rattle d'Anthropic ; README des dépôts présentés ; tendances de la semaine"
+   ],
+   [
+    "Anthropic, claude.com",
+    "web, 18 déc.",
+    "Garde-fous sur la recherche, guide de cyberdéfense"
+   ],
+   [
+    "The Neuron",
+    "web, 18 déc.",
+    "Muse Realtime Voice, Apple et Micron, rapport d'OpenAI"
+   ],
+   [
+    "Semafor",
+    "web, 17 déc.",
+    "Prêt de 17 Md$ d'Anthropic"
+   ],
+   [
+    "The Next Web",
+    "web, 17 déc.",
+    "Prix de Mistral 5 Flash"
+   ]
+  ]
+ }
+}
