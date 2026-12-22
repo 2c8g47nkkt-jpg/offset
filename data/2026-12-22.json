@@ -22,16 +22,16 @@
    "Le Congrès américain vote à l'unanimité, 331 voix contre 0 à la Chambre, un durcissement des exportations de puces vers la Chine ; Pékin menace de riposter, l'Europe proteste (Korea Times, Reuters)."
   ],
   [
-   "Automobile",
-   "Les 27 échouent à s'entendre sur le « Made in Europe » et sur l'objectif CO₂ de 2035 ; la discussion reprend en 2027 (Économix, Reuters)."
-  ],
-  [
-   "Banques",
-   "Les incidents informatiques signalés à la BCE passent de 45 à 90 en un an ; une responsable conseille de garder un peu d'argent liquide chez soi (Économix, franceinfo)."
+   "Europe",
+   "Les 27 échouent à s'entendre sur le « Made in Europe » automobile ; les incidents informatiques signalés par les banques à la BCE doublent, de 45 à 90 (Économix, Reuters, franceinfo)."
   ],
   [
    "Cuba",
    "Malgré l'embargo, les États-Unis deviennent le premier partenaire commercial de l'île, une première depuis 1959 (Économix, Le Grand Continent)."
+  ],
+  [
+   "ONU",
+   "Faute d'accord entre grandes puissances, le Conseil de sécurité recommande une cheffe par intérim, Catherine Pollard, pour deux mois (AFP, via Boursorama)."
   ]
  ],
  "figures": [
@@ -134,7 +134,7 @@
    ]
   },
   {
-   "title": "Le commerce comme arme",
+   "title": "Washington, entre puces et pétrole",
    "stories": [
     {
      "img": "img/2026-12-22/puces.jpg",
@@ -157,25 +157,6 @@
       "<b>Deux catégories.</b> Les puces « restricted », comme les Blackwell de Nvidia, sont interdites de licence ; les « covered », comme les H200, restent possibles avec un préavis de 15 jours au Congrès (ABC News)."
      ],
      "prog": "Rivalités de puissance et mondialisation"
-    },
-    {
-     "img": "img/2026-12-22/cuba.jpg",
-     "alt": "Les drapeaux cubain et américain flottent côte à côte",
-     "credit": "via Latin Times",
-     "eyebrow": "Cuba",
-     "title": "L'embargo fait de Washington le premier partenaire",
-     "text": [
-      "De janvier à octobre, les États-Unis ont exporté plus de 1,3 Md$ de biens vers Cuba, environ le double de la même période de 2025. Les exportations chinoises ont reculé de 30 %, celles de l'UE de 41 % (Économix, Le Grand Continent, Latin Times).",
-      "Le Venezuela et le Mexique ont cessé de livrer du pétrole. Washington autorise désormais la vente de carburant américain, mais au seul secteur privé cubain (Le Grand Continent)."
-     ],
-     "why": "Couper les autres fournisseurs puis vendre soi-même crée une dépendance, donc un levier politique. L'économie cubaine reculerait de plus de 10 % cette année selon l'ONU (Latin Times).",
-     "rep": 1,
-     "sources": [
-      "Économix",
-      "Le Grand Continent (web)",
-      "Latin Times (web)"
-     ],
-     "prog": "Échanges internationaux et puissance"
     },
     {
      "eyebrow": "Moyen-Orient",
@@ -261,6 +242,25 @@
   {
    "title": "Puissances et institutions",
    "stories": [
+    {
+     "img": "img/2026-12-22/cuba.jpg",
+     "alt": "Les drapeaux cubain et américain flottent côte à côte",
+     "credit": "via Latin Times",
+     "eyebrow": "Cuba",
+     "title": "L'embargo fait de Washington le premier partenaire",
+     "text": [
+      "De janvier à octobre, les États-Unis ont exporté plus de 1,3 Md$ de biens vers Cuba, environ le double de la même période de 2025. Les exportations chinoises ont reculé de 30 %, celles de l'UE de 41 % (Économix, Le Grand Continent, Latin Times).",
+      "Le Venezuela et le Mexique ont cessé de livrer du pétrole. Washington autorise désormais la vente de carburant américain, mais au seul secteur privé cubain (Le Grand Continent)."
+     ],
+     "why": "Couper les autres fournisseurs puis vendre soi-même crée une dépendance, donc un levier politique. L'économie cubaine reculerait de plus de 10 % cette année selon l'ONU (Latin Times).",
+     "rep": 1,
+     "sources": [
+      "Économix",
+      "Le Grand Continent (web)",
+      "Latin Times (web)"
+     ],
+     "prog": "Échanges internationaux et puissance"
+    },
     {
      "eyebrow": "États-Unis",
      "title": "Le Sud peut-il garder son avance ?",
