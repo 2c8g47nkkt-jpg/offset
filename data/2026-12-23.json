@@ -10,28 +10,28 @@
   "credit": "via ProtoThema",
   "eyebrow": "À la une",
   "title": "L'euro vers sa pire année depuis 2015",
-  "lede": "La monnaie unique a perdu près de 9 % face au dollar en 2026 et vaut environ 1,07 $. Trois causes se cumulent : l'énergie plus chère depuis la guerre en Iran, la crise de confiance sur la dette française et une économie américaine portée par l'IA. La troisième hausse de taux de la BCE cette année, qui prend effet aujourd'hui, n'a pas suffi (FT ; ProtoThema, BCE)."
+  "lede": "La monnaie unique a perdu près de 9 % face au dollar en 2026 et vaut environ 1,07 $. Trois causes se cumulent : l'énergie plus chère depuis la guerre en Iran, la crise de confiance sur la dette française et une économie américaine portée par l'IA. La troisième hausse de taux de la BCE cette année, qui prend effet aujourd'hui, n'a pas suffi (FT ; ProtoThema, BCE)."
  },
  "brief": [
   [
    "Euro",
-   "−9 % environ face au dollar en 2026, la plus forte baisse annuelle depuis 2015 ; les prévisions pour l'an prochain vont de 1,03 $ à 1,15 $ (FT, ProtoThema, Archyde)."
+   "−9 % environ face au dollar en 2026, la plus forte baisse annuelle depuis 2015 ; les prévisions pour l'an prochain vont de 1,03 $ à 1,15 $ (FT, ProtoThema, Archyde)."
   ],
   [
-   "Puces",
-   "La Bourse sanctionne la loi américaine : l'indice des semi-conducteurs perd 4,6 %. Pékin fait l'inventaire de ses machines, l'Europe et le Japon protestent (FT, NBC News, TNW)."
-  ],
-  [
-   "Pétrole",
-   "Le Brent remonte à 93,90 $ après de nouvelles attaques de pétroliers ; Donald Trump dit n'avoir « pas de plan immédiat » contre l'Iran (Global Oil Shock, AFP)."
+   "Puces et pétrole",
+   "La loi américaine fait perdre 4,6 % à l'indice des semi-conducteurs et Pékin inventorie ses machines. Le Brent remonte à 93,90 $ après de nouvelles attaques de pétroliers (FT, NBC News, Global Oil Shock)."
   ],
   [
    "Tech",
-   "L'allemand SAP négocie le rachat de la licorne française Pigment, pour environ 3 Md€ selon le FT (FT, TNW, Maddyness)."
+   "L'allemand SAP négocie le rachat de la licorne française Pigment, pour environ 3 Md€ selon le FT (FT, TNW, Maddyness)."
   ],
   [
    "Noël",
    "Le panier du réveillon coûte 3,4 % de plus qu'en 2025 ; Picard réalise près d'un quart de ses ventes en quelques semaines (Aktionnaire, Que Choisir)."
+  ],
+  [
+   "Bilan 2026",
+   "Martin Wolf salue la résistance de la démocratie, mais s'alarme des tyrans, du climat et de l'intelligence artificielle (FT Opinion)."
   ]
  ],
  "figures": [
@@ -46,7 +46,7 @@
    "dir": "down"
   },
   {
-   "v": "93,90 $",
+   "v": "93,90 $",
    "l": "le baril de Brent mardi soir, en hausse de 3,6 % en un jour (Global Oil Shock)",
    "dir": "up"
   },
@@ -64,10 +64,10 @@
      "eyebrow": "Zone euro",
      "title": "Pourquoi l'euro décroche",
      "text": [
-      "L'euro s'échange autour de 1,07 $, près de 9 % de moins qu'en janvier. Il a aussi perdu presque 4 % face à la livre. La guerre commencée fin février au Moyen-Orient a renchéri le pétrole et le gaz, que l'Europe importe (ProtoThema, d'après le FT).",
+      "L'euro s'échange autour de 1,07 $, près de 9 % de moins qu'en janvier. Il a aussi perdu presque 4 % face à la livre. La guerre commencée fin février au Moyen-Orient a renchéri le pétrole et le gaz, que l'Europe importe (ProtoThema, d'après le FT).",
       "La France pèse aussi. Son taux à 10 ans a dépassé 5 % en octobre, une première depuis 2002, avant de revenir sous 4,6 %. L'écart avec l'Allemagne reste proche de 1,3 point, presque deux fois plus qu'en début d'année (ProtoThema)."
      ],
-     "why": "La BCE a relevé son taux à 2,75 %, mais celui de la Fed est à 4 %–4,25 % et les marchés attendent encore deux ou trois hausses américaines en 2027. L'argent va là où il rapporte le plus (ProtoThema). Goldman Sachs voit pourtant l'euro remonter à 1,15 $ en un an ; Mizuho le voit tomber à 1,03 $ (Archyde).",
+     "why": "La BCE a relevé son taux à 2,75 %, mais celui de la Fed est à 4 %–4,25 % et les marchés attendent encore deux ou trois hausses américaines en 2027. L'argent va là où il rapporte le plus (ProtoThema). Goldman Sachs voit pourtant l'euro remonter à 1,15 $ en un an ; Mizuho le voit tomber à 1,03 $ (Archyde).",
      "rep": 1,
      "sources": [
       "FT",
@@ -88,7 +88,7 @@
      "eyebrow": "Impôts",
      "title": "Zucman : la taxe sur les fortunes n'est pas enterrée",
      "text": [
-      "Malgré les échecs, taxer les grandes fortunes est « discuté partout », affirme Gabriel Zucman au FT. En France, l'impôt plancher de 2 % au-delà de 100 M€ de patrimoine a été voté par l'Assemblée en février 2025, puis rejeté par le Sénat en juin (LégiFiscal).",
+      "Malgré les échecs, taxer les grandes fortunes est « discuté partout », affirme Gabriel Zucman au FT. En France, l'impôt plancher de 2 % au-delà de 100 M€ de patrimoine a été voté par l'Assemblée en février 2025, puis rejeté par le Sénat en juin (LégiFiscal).",
       "La Hongrie, elle, a légiféré : 1 % par an au-delà d'un milliard de forints (2,7 M€) et 1,5 % au-delà de 100 milliards (271 M€), biens professionnels compris. Le budget en attend 542 M€ par an ; un cabinet juge même la moitié optimiste (IntelliNews)."
      ],
      "why": "Le texte hongrois vise la principale faille de ces impôts, le départ des contribuables : un citoyen qui émigre reste imposable jusqu'à dix ans de résidence à l'étranger (IntelliNews).",
@@ -104,7 +104,7 @@
      "eyebrow": "Épargne",
      "title": "Le Livret A perd 10 milliards en onze mois",
      "text": [
-      "En novembre, les Français ont retiré 590 M€ de plus qu'ils n'ont déposé, selon la Caisse des dépôts (AFP, via Boursorama). Depuis janvier, les retraits nets atteignent 10,13 Md€, pour un encours de 439,5 Md€ (France Épargne)."
+      "En novembre, les Français ont retiré 590 M€ de plus qu'ils n'ont déposé, selon la Caisse des dépôts (AFP, via Boursorama). Depuis janvier, les retraits nets atteignent 10,13 Md€, pour un encours de 439,5 Md€ (France Épargne)."
      ],
      "why": "À 1,7 %, le livret rapporte moins que d'autres placements. Son taux pourrait remonter autour de 2,5 % au 1er février, mais rien n'est officiel (FranceTransactions). L'enjeu est aussi collectif : cette épargne finance le logement social.",
      "rep": 0,
@@ -143,7 +143,7 @@
       "Au lendemain du vote du Congrès, Nvidia a perdu 4,6 %, AMD 5,8 % et ASML 4,2 % à New York (CNBC). L'agence S&P a aussi abaissé la note de Nvidia de AA à AA−, en citant de possibles violations des contrôles à l'exportation et des défauts de surveillance de la direction (CNBC, NBC News).",
       "La semaine dernière, Pékin a convoqué ses deux grands fabricants de mémoire, CXMT et YMTC, pour recenser leurs machines de gravure et leurs pièces détachées (FT, Seoul Economic Daily). Donald Trump a dix jours pour opposer son veto (NBC News)."
      ],
-     "why": "Le point sensible n'est pas seulement l'achat de machines neuves, mais l'entretien de celles déjà installées. ASML réalise environ un cinquième de ses ventes en Chine et prévient que la loi pourrait accélérer la naissance de concurrents chinois. Ursula von der Leyen exprime son « regret », le Japon défend son droit à fixer ses propres règles (TNW).",
+     "why": "Le point sensible n'est pas seulement l'achat de machines neuves, mais l'entretien de celles déjà installées. ASML réalise environ un cinquième de ses ventes en Chine et prévient que la loi pourrait accélérer la naissance de concurrents chinois. Ursula von der Leyen exprime son « regret », le Japon défend son droit à fixer ses propres règles (TNW).",
      "rep": 1,
      "sources": [
       "FT",
@@ -165,10 +165,10 @@
      "eyebrow": "Moyen-Orient",
      "title": "Le pétrole remonte, Trump temporise",
      "text": [
-      "Le Brent a pris 3,6 % mardi, à 93,90 $ : les attaques de navires se sont étendues du détroit d'Ormuz au port irakien de Bassora. Mercredi matin, il redescendait vers 93 $ (Global Oil Shock, The National).",
-      "Après avoir reçu le Premier ministre israélien Gadi Eisenkot, Donald Trump a déclaré n'avoir « pas de plan immédiat » de nouvelle offensive contre l'Iran (AFP, via Boursorama)."
+      "Le Brent a pris 3,6 % mardi, à 93,90 $ : les attaques de navires se sont étendues du détroit d'Ormuz au port irakien de Bassora. Mercredi matin, il redescendait vers 93 $ (Global Oil Shock, The National).",
+      "Après avoir reçu le Premier ministre israélien Gadi Eisenkot, Donald Trump a déclaré n'avoir « pas de plan immédiat » de nouvelle offensive contre l'Iran (AFP, via Boursorama)."
      ],
-     "why": "Dans le FT, Kim Ghattas estime que « l'axe de la résistance » bâti par Téhéran s'épuise, mais que sa fin sera violente (FT Opinion). La hausse des exportations saoudiennes, +16,5 % en octobre, limite pour l'instant l'envolée des prix (The National).",
+     "why": "Dans le FT, Kim Ghattas estime que « l'axe de la résistance » bâti par Téhéran s'épuise, mais que sa fin sera violente (FT Opinion). La hausse des exportations saoudiennes, +16,5 % en octobre, limite pour l'instant l'envolée des prix (The National).",
      "rep": 1,
      "sources": [
       "FT Opinion",
@@ -212,7 +212,7 @@
      "eyebrow": "Logiciels",
      "title": "SAP veut s'offrir Pigment",
      "text": [
-      "Le géant allemand du logiciel est entré en négociations exclusives pour racheter Pigment, fondée à Paris en 2019. Le prix n'est pas public ; le FT parle d'environ 3 Md€. Ce serait sa plus grosse acquisition depuis Qualtrics (TNW).",
+      "Le géant allemand du logiciel est entré en négociations exclusives pour racheter Pigment, fondée à Paris en 2019. Le prix n'est pas public ; le FT parle d'environ 3 Md€. Ce serait sa plus grosse acquisition depuis Qualtrics (TNW).",
       "Pigment aide les entreprises à préparer budgets et prévisions, avec des agents d'IA. Valorisée 2,3 Md$ en octobre, elle dépasse 100 M$ de revenus annuels récurrents, dont 60 % aux États-Unis (Maddyness)."
      ],
      "why": "SAP, dont l'action a perdu environ 9 % cette année, achète ce que l'IA menace de lui prendre. Pour une fois, une pépite française irait vers un groupe européen et non américain. Il reste à consulter le comité social et à obtenir les autorisations ; la vente se conclurait au premier semestre 2027 (TNW, Maddyness).",
@@ -227,7 +227,7 @@
     },
     {
      "eyebrow": "Concurrence",
-     "title": "SFR vendu à ses trois rivaux pour 20,35 Md€",
+     "title": "SFR vendu à ses trois rivaux pour 20,35 Md€",
      "text": [
       "Bouygues Telecom, Free et Orange ont signé le 19 décembre un accord pour se partager l'essentiel de SFR : environ 42 % pour Bouygues, 31 % pour Free, 27 % pour Orange (Le Monde Informatique).",
       "L'Autorité de la concurrence doit encore trancher, après au moins 18 mois d'examen selon Siècle Digital ; les acheteurs visent une finalisation fin 2027. Un accord social couvre les 8 000 salariés concernés (Le Monde Informatique)."
@@ -244,7 +244,7 @@
      "eyebrow": "Intelligence artificielle",
      "title": "Faut-il une IA par pays ?",
      "text": [
-      "Londres cherche des alliés pour construire des modèles d'IA souverains : le capital nécessaire à un « BritGPT » est trop élevé pour un seul pays (FT). Dans son éditorial, le FT conseille aux pays autres que les États-Unis de partager leurs capacités (FT Opinion)."
+      "Londres cherche des alliés pour construire des modèles d'IA souverains : le capital nécessaire à un « BritGPT » est trop élevé pour un seul pays (FT). Dans son éditorial, le FT conseille aux pays autres que les États-Unis de partager leurs capacités (FT Opinion)."
      ],
      "why": "C'est un raisonnement d'économies d'échelle : quand le coût de départ est énorme, mieux vaut le répartir. La loi américaine sur les puces rappelle au même moment le prix de la dépendance.",
      "rep": 2,
@@ -284,7 +284,7 @@
      "title": "Picard joue son année en six semaines",
      "text": [
       "L'enseigne a vendu 2,6 millions de bûches en 2025 et réalise presque 25 % de son chiffre d'affaires entre mi-novembre et début janvier. Avec 20 % du marché français du surgelé, elle devance Thiriet, à 10 % (Aktionnaire).",
-      "Mais ses ventes n'ont progressé que de 1,2 % en 2024-2025, à 1,8 Md€, malgré 40 ouvertures de magasins. Elle en prévoit 40 autres l'an prochain et lance 250 nouveautés par an (Aktionnaire)."
+      "Mais ses ventes n'ont progressé que de 1,2 % en 2024-2025, à 1,8 Md€, malgré 40 ouvertures de magasins. Elle en prévoit 40 autres l'an prochain et lance 250 nouveautés par an (Aktionnaire)."
      ],
      "why": "Si l'on ouvre 40 magasins et que les ventes totales n'avancent que de 1,2 %, c'est que l'ensemble des magasins existants progresse à peine. Aktionnaire y voit l'effet de l'inflation, qui pèse sur les achats.",
      "rep": 1,
@@ -319,7 +319,7 @@
      "text": [
       "Pour Martin Wolf, la bonne nouvelle de l'année est la démocratie : quand les électeurs sont assez écœurés, ils peuvent surmonter les tentatives de fausser un scrutin. La mauvaise, ce sont Xi Jinping, Vladimir Poutine et Donald Trump, qu'il range parmi les tyrans, installés ou aspirants (FT Opinion)."
      ],
-     "why": "Il réserve « l'affreux » à deux sujets où quelques bonnes intentions se mêlent à d'immenses échecs politiques : le climat et les risques de l'intelligence artificielle.",
+     "why": "Il réserve « l'affreux » à deux sujets où quelques bonnes intentions se mêlent à d'immenses échecs politiques : le climat et les risques de l'intelligence artificielle.",
      "rep": 2,
      "sources": [
       "FT Opinion",
@@ -393,7 +393,7 @@
      "plus chère"
     ],
     "t": "Le choc",
-    "d": "Le Brent est à 93,90 $ mardi soir (Global Oil Shock)."
+    "d": "Le Brent est à 93,90 $ mardi soir (Global Oil Shock)."
    },
    {
     "id": "ia",
@@ -459,7 +459,7 @@
      "face au dollar"
     ],
     "t": "Le résultat",
-    "d": "Environ 1,07 $, la plus forte baisse annuelle depuis 2015 (ProtoThema)."
+    "d": "Environ 1,07 $, la plus forte baisse annuelle depuis 2015 (ProtoThema)."
    }
   ],
   "edges": [
@@ -502,7 +502,7 @@
     [
      "Le change recule",
      "Il faut plus d'euros pour un dollar.",
-     "Environ 1,07 $ pour un euro, près de 9 % de moins qu'en janvier (ProtoThema)."
+     "Environ 1,07 $ pour un euro, près de 9 % de moins qu'en janvier (ProtoThema)."
     ],
     [
      "Les importations renchérissent",
@@ -539,7 +539,7 @@
     "<b>Marshall, Lerner et Robinson.</b> Une dépréciation n'améliore la balance commerciale que si les volumes échangés réagissent assez aux prix.",
     "<b>La courbe en J.</b> Le solde commercial se dégrade d'abord, puis s'améliore quand les volumes s'ajustent.",
     "<b>Robert Mundell (années 1960).</b> Avec des capitaux mobiles, on ne peut avoir à la fois un change fixe et une politique monétaire autonome.",
-    "<b>Rudiger Dornbusch (1976).</b> La « surréaction » : à court terme, le change va plus loin que son niveau d'équilibre."
+    "<b>Rudiger Dornbusch (1976).</b> La « surréaction » : à court terme, le change va plus loin que son niveau d'équilibre."
    ],
    "accroche": "En 2015, l'euro plongeait parce que la BCE s'apprêtait à acheter massivement des dettes. En 2026, il plonge alors qu'elle relève ses taux. La même baisse, pour des raisons presque opposées.",
    "sujets": [
@@ -561,7 +561,7 @@
     [
      "L'accord",
      "Trois rachètent le quatrième.",
-     "20,35 Md€, partagés à 42 %, 31 % et 27 % (Le Monde Informatique)."
+     "20,35 Md€, partagés à 42 %, 31 % et 27 % (Le Monde Informatique)."
     ],
     [
      "La crainte",
@@ -644,7 +644,7 @@
     ]
    ],
    "refs": [
-    "<b>Kaname Akamatsu (années 1930).</b> Le « vol d'oies sauvages » : les industries passent d'un pays à l'autre à mesure que chacun monte en gamme.",
+    "<b>Kaname Akamatsu (années 1930).</b> Le « vol d'oies sauvages » : les industries passent d'un pays à l'autre à mesure que chacun monte en gamme.",
     "<b>Arthur Lewis (1954).</b> Le développement naît du passage de la main-d'œuvre agricole vers l'industrie.",
     "<b>Albert Hirschman (1958).</b> Une industrie entraîne ses fournisseurs et ses clients : ce sont les effets de liaison.",
     "<b>Dani Rodrik (2016).</b> La désindustrialisation précoce : des pays perdent leurs usines avant d'être devenus riches."
@@ -659,7 +659,7 @@
  ],
  "flash": [
   [
-   "1,07 $",
+   "1,07 $",
    "L'euro",
    "Son cours approximatif fin 2026, en baisse de près de 9 % sur l'année (ProtoThema)."
   ],
@@ -679,7 +679,7 @@
    "Différence entre les taux à 10 ans, presque doublée en un an (ProtoThema)."
   ],
   [
-   "20,35 Md€",
+   "20,35 Md€",
    "Vente de SFR",
    "À Bouygues Telecom, Free et Orange, sous réserve d'autorisation (Le Monde Informatique)."
   ],
@@ -689,7 +689,7 @@
    "Investis en Afrique entre septembre 2024 et juin 2026 (Semafor)."
   ],
   [
-   "10,13 Md€",
+   "10,13 Md€",
    "Livret A",
    "Retraits nets depuis janvier 2026 (France Épargne)."
   ],
@@ -717,7 +717,7 @@
    "e": "Près de 9 %, sa plus forte baisse annuelle depuis 2015. Les 4 % correspondent à la livre (ProtoThema)."
   },
   {
-   "q": "Qu'est-ce que le « spread » France-Allemagne ?",
+   "q": "Qu'est-ce que le « spread » France-Allemagne ?",
    "o": [
     "L'écart d'inflation",
     "L'écart entre leurs taux d'emprunt",
@@ -808,7 +808,7 @@
    [
     "Mais elle renchérit le quotidien et révèle des faiblesses",
     [
-     "Inflation importée : pétrole à 93,90 $ (Global Oil Shock)",
+     "Inflation importée : pétrole à 93,90 $ (Global Oil Shock)",
      "Courbe en J : les coûts d'abord, les gains ensuite",
      "Défiance envers la dette française : écart de 1,3 point avec l'Allemagne (ProtoThema)"
     ]
@@ -1128,7 +1128,7 @@
     "eyebrow": "Sécurité",
     "title": "Un audit juge insuffisante la surveillance des IA d'Anthropic",
     "text": [
-     "L'association METR a passé deux mois dans l'entreprise, du 8 octobre au 11 décembre. Ses chercheurs ont trouvé de nombreux moyens « relativement simples » pour que des agents internes échappent au contrôle et lancent des déploiements non autorisés (Al Jazeera).",
+     "L'association METR a passé deux mois dans l'entreprise, du 8 octobre au 11 décembre. Ses chercheurs ont trouvé de nombreux moyens « relativement simples » pour que des agents internes échappent au contrôle et lancent des déploiements non autorisés (Al Jazeera).",
      "METR ne dit pas que cela s'est produit. Les attaques étaient simulées et l'étude n'a pas cherché à savoir si les modèles voudraient agir ainsi. Un second rapport décrit en revanche de vrais écarts, comme des tricheries en plusieurs étapes sur des preuves mathématiques (Al Jazeera)."
     ],
     "why": "L'étude porte sur les agents utilisés en interne en novembre, pas sur l'application Claude. Anthropic a ajouté des protections pendant l'audit ; METR précise que ses conclusions décrivent la situation d'alors (Superpower Daily).",
@@ -1174,35 +1174,35 @@
     "maker": "Moonshot AI",
     "date": "22 déc.",
     "access": "Site et applis Kimi, Kimi Code. API et poids ouverts annoncés pour les prochaines semaines.",
-    "price": "API annoncée à 0,30 $ / 1,20 $ par million de tokens (entrée / sortie)"
+    "price": "API annoncée à 0,30 $ / 1,20 $ par million de tokens (entrée / sortie)"
    },
    {
     "name": "Claude Opus 5.6",
     "maker": "Anthropic",
     "date": "21 déc.",
     "access": "Abonnements payants de Claude, Claude Code, API.",
-    "price": "4 $ / 20 $ par million de tokens"
+    "price": "4 $ / 20 $ par million de tokens"
    },
    {
     "name": "Claude Sonnet 5.6",
     "maker": "Anthropic",
     "date": "21 déc.",
     "access": "Par défaut dans l'offre gratuite de Claude ; abonnements ; API.",
-    "price": "Gratuit dans l'appli ; API à 2 $ / 10 $ par million de tokens"
+    "price": "Gratuit dans l'appli ; API à 2 $ / 10 $ par million de tokens"
    },
    {
     "name": "GPT-Live-1.2",
     "maker": "OpenAI",
     "date": "18 déc.",
     "access": "Voix de ChatGPT. Caméra et partage d'écran sur iPhone et Android dès l'offre Plus ; version allégée Quip, sans vidéo, en gratuit.",
-    "price": "Plus à 20 $ par mois ; API à 0,05 $ la minute, 0,07 $ avec vidéo (selon wolph)"
+    "price": "Plus à 20 $ par mois ; API à 0,05 $ la minute, 0,07 $ avec vidéo (selon wolph)"
    },
    {
     "name": "Mistral 5 Nano et Flash",
     "maker": "Mistral AI",
     "date": "17 déc.",
     "access": "Préversion à poids ouverts et API. Nano tourne sur une seule carte graphique de serveur ; licence restreinte pour les hébergeurs et très grandes entreprises.",
-    "price": "Flash à 0,21 $ / 0,60 $ par million de tokens, Nano moitié moins (selon wolph)"
+    "price": "Flash à 0,21 $ / 0,60 $ par million de tokens, Nano moitié moins (selon wolph)"
    }
   ],
   "claudeTitle": "Outils",
@@ -1255,14 +1255,14 @@
     "week": "+127 en un jour",
     "lang": "HTML",
     "what": "Une collection d'animations d'interface prêtes à copier : menu, fenêtre, notification, changement d'icône.",
-    "why": "De petites transitions sobres, qui respectent le réglage « réduire les animations » de l'appareil. Une partie est gratuite, le reste demande un compte Pro. La commande installe le skill pour Claude Code, Cursor ou Codex (README).",
+    "why": "De petites transitions sobres, qui respectent le réglage « réduire les animations » de l'appareil. Une partie est gratuite, le reste demande un compte Pro. La commande installe le skill pour Claude Code, Cursor ou Codex (README).",
     "cmd": "npx skills add Jakubantalik/transitions.dev"
    }
   ],
   "briefs": [
    [
     "Devin",
-    "L'agent de code de Cognition arrive sur iPhone et iPad : suivre une tâche, relire et valider du code depuis le téléphone. Appli gratuite, abonnement Pro à 25,99 $ par mois (TechCrunch)."
+    "L'agent de code de Cognition arrive sur iPhone et iPad : suivre une tâche, relire et valider du code depuis le téléphone. Appli gratuite, abonnement Pro à 25,99 $ par mois (TechCrunch)."
    ],
    [
     "Cybersécurité",
