@@ -1,0 +1,1137 @@
+{
+ "date": "2026-12-25",
+ "label": "Vendredi 25 décembre 2026",
+ "period": "24 au 25 décembre",
+ "sourcesCount": 2,
+ "countLabel": "2 newsletters + 14 sources web",
+ "hero": {
+  "img": "img/2026-12-25/trump.jpg",
+  "alt": "Donald Trump, casquette USA, parle au micro",
+  "credit": "Getty Images, via CBS News",
+  "eyebrow": "À la une",
+  "title": "Puces : Trump va signer la loi qu'il redoutait",
+  "lede": "« Une loi qui peut causer beaucoup de problèmes, mais je vais la signer » : la veille de Noël, Donald Trump a renoncé au veto sur le durcissement des exportations de puces vers la Chine. Pékin promet des contre-mesures (CBS News, Reuters)."
+ },
+ "brief": [
+  [
+   "Puces",
+   "Trump annonce qu'il signera la loi votée à l'unanimité par le Congrès. La Chine menace de riposter ; la trêve de six mois, elle, est confirmée des deux côtés (CBS News, Reuters)."
+  ],
+  [
+   "Ukraine",
+   "La trêve de Noël de 48 heures tient en grande partie, malgré des accusations de violations des deux camps (CBS News, Al Jazeera)."
+  ],
+  [
+   "Argent",
+   "Les rachats d'actions du S&P 500 pourraient atteindre 1 200 Md$ en 2026, un record ; la dette mondiale est à 372 000 Md$ (FT, IIF)."
+  ],
+  [
+   "France – Iran",
+   "Emmanuel Macron demande à son homologue iranien de cesser les « actions hostiles » après le piratage des frigos de supermarchés ; Téhéran nie (Al Jazeera)."
+  ],
+  [
+   "Japon",
+   "Inflation de 3,1 % à Tokyo et budget record approuvé : la banque centrale devrait encore monter ses taux (Reuters, Japan Times)."
+  ]
+ ],
+ "figures": [
+  {
+   "v": "+0,71 %",
+   "l": "S&P 500 le 24 décembre, à 7 430,93 points",
+   "dir": "up"
+  },
+  {
+   "v": "1 200 Md$",
+   "l": "Rachats d'actions prévus sur le S&P 500 en 2026",
+   "dir": "up"
+  },
+  {
+   "v": "372 000 Md$",
+   "l": "Dette mondiale au 3e trimestre, record (IIF)",
+   "dir": "up"
+  },
+  {
+   "v": "−75 %",
+   "l": "Rachats des géants du cloud sur neuf mois",
+   "dir": "down"
+  }
+ ],
+ "themes": [
+  {
+   "title": "Chine – États-Unis : la guerre des maillons",
+   "stories": [
+    {
+     "img": "img/2026-12-25/nvidia.jpg",
+     "alt": "Une silhouette passe devant un panneau Nvidia éclairé en vert",
+     "credit": "via myFT (FT)",
+     "eyebrow": "Semi-conducteurs",
+     "title": "La loi sur les puces passera",
+     "text": [
+      "Donald Trump a dit jeudi qu'il signerait le texte dès sa réception, et qu'il n'y mettrait pas de veto (CBS News). La Chambre l'avait adopté par 331 voix contre 0.",
+      "La loi renforce le contrôle du Congrès sur les ventes de puces avancées, oblige les entreprises à suivre leurs puces contre la contrebande et demande aux alliés de durcir leurs ventes de machines à la Chine (Reuters)."
+     ],
+     "why": "L'ambassade de Chine promet des « contre-mesures résolues ». Le Japon et les Pays-Bas, grands fabricants d'équipements, sont concernés, et AMD, Broadcom ou ASML pourraient vendre moins (Reuters).",
+     "rep": 1,
+     "sources": [
+      "FT",
+      "CBS News (web)",
+      "Reuters, via SRN News (web)"
+     ],
+     "more": [
+      "<b>Contrôle des exportations.</b> Un État soumet certaines ventes à une autorisation, pour des raisons de sécurité.",
+      "<b>Au 25 décembre,</b> la signature n'était pas encore rapportée."
+     ],
+     "prog": "Protectionnisme et politiques industrielles"
+    },
+    {
+     "eyebrow": "Terres rares",
+     "title": "Pékin prépare sa riposte, mais garde la trêve",
+     "text": [
+      "La Chine étudie de nouvelles restrictions sur les terres rares, jusqu'à une interdiction possible, selon des sources de Reuters. Aucune décision n'est connue.",
+      "En parallèle, son ministère du Commerce a confirmé jeudi la prolongation de six mois de la trêve commerciale (Reuters)."
+     ],
+     "why": "Selon un haut responsable américain, la loi sur les puces n'a joué aucun rôle dans la prolongation, qui ne couvre pas les contrôles à l'exportation (Reuters).",
+     "rep": 1,
+     "sources": [
+      "FT",
+      "Reuters, via SRN News (web)"
+     ],
+     "prog": "Interdépendance et rivalités de puissance"
+    },
+    {
+     "img": "img/2026-12-25/drone.jpg",
+     "alt": "Un drone militaire à réaction exposé devant des journalistes",
+     "credit": "Efrem Lukatsky / AP, via UNN",
+     "eyebrow": "Guerre en Ukraine",
+     "title": "Des mini-réacteurs chinois manquent aux drones ukrainiens",
+     "text": [
+      "En novembre, Pékin a durci l'exportation des petits moteurs à réaction, des biens « à double usage », civil et militaire. Selon le FT, l'Ukraine en souffre plus que la Russie.",
+      "Un industriel ukrainien explique que ses fournisseurs ne livrent plus que de petits lots, quand Moscou continue d'en recevoir en grande quantité (FT, repris par UNN)."
+     ],
+     "why": "Kyiv avait d'abord salué la mesure, en espérant gêner la Russie. Une règle neutre sur le papier peut avoir des effets très inégaux : tout dépend des licences accordées.",
+     "rep": 1,
+     "sources": [
+      "FT",
+      "UNN (web)"
+     ],
+     "prog": "Chaînes de valeur et dépendances stratégiques"
+    }
+   ]
+  },
+  {
+   "title": "Argent : rachats records, dettes records",
+   "stories": [
+    {
+     "eyebrow": "Marchés",
+     "title": "Les vendeurs de puces rachètent leurs propres actions",
+     "text": [
+      "Deutsche Bank prévoit environ 1 200 Md$ de rachats d'actions pour le S&P 500 en 2026, contre 1 000 en 2025 (FT). C'est une prévision ; 825,4 Md$ avaient été dépensés à fin septembre.",
+      "Amazon, Alphabet, Microsoft, Meta et Oracle ont réduit les leurs de près de 75 %, à 26,4 Md$, pour financer l'IA. Les fabricants de puces et de matériel ont pris le relais, avec 140,5 Md$."
+     ],
+     "why": "Les profits des fournisseurs dépendent des dépenses des géants du cloud. Si ceux-ci ralentissent, les rachats peuvent s'arrêter vite, plus facilement qu'un dividende.",
+     "rep": 1,
+     "sources": [
+      "FT",
+      "Startup Fortune (web)"
+     ],
+     "more": [
+      "<b>Rachat d'actions.</b> L'entreprise rachète ses titres : le bénéfice est partagé entre moins d'actions, donc le bénéfice par action monte.",
+      "<b>Effet limité.</b> Bank of America estime que les rachats ajouteront environ 0,5 point à la croissance des bénéfices par action en 2027, contre 1 point d'habitude."
+     ],
+     "prog": "Financement des entreprises et marchés financiers"
+    },
+    {
+     "eyebrow": "Dette",
+     "title": "Le monde va-t-il vers une crise de la dette ?",
+     "text": [
+      "Le FT donne la parole à l'investisseur Ray Dalio sur la façon dont les pays « font faillite ». L'Institut de la finance internationale (IIF) chiffre la dette mondiale à 372 000 Md$ au 3e trimestre, soit près de 311 % du PIB mondial.",
+      "La dette publique atteint 95,1 % du PIB mondial. Les déficits absorbent environ un cinquième de l'épargne de la planète (IIF)."
+     ],
+     "why": "Plus de 10 000 Md$ de dette publique à long terme devront être refinancés en 2027, à des taux bien plus élevés qu'à l'émission. États et projets d'IA se disputent la même épargne.",
+     "rep": 1,
+     "sources": [
+      "FT",
+      "IIF, via Startup Fortune (web)"
+     ],
+     "prog": "Dette publique, taux d'intérêt, effet d'éviction"
+    },
+    {
+     "img": "img/2026-12-25/takaichi.jpg",
+     "alt": "La Première ministre japonaise Sanae Takaichi en réunion",
+     "credit": "via The Japan Times",
+     "eyebrow": "Japon",
+     "title": "L'inflation accélère, le budget enfle",
+     "text": [
+      "Hors produits frais, les prix à Tokyo montent de 3,1 % sur un an en décembre, un peu moins que les 3,2 % attendus, et au-dessus de la cible de 2 % depuis quatre mois (Reuters).",
+      "Le gouvernement de Sanae Takaichi a approuvé vendredi un budget record de 151 700 milliards de yens, +24 % sur le budget initial précédent (Japan Times)."
+     ],
+     "why": "La banque centrale vient de porter son taux à 1,5 %, au plus haut depuis 1995, mais le yen reste faible, autour de 162 pour un dollar (investingLive).",
+     "rep": 0,
+     "sources": [
+      "Reuters (web)",
+      "Japan Times (web)"
+     ],
+     "prog": "Politique monétaire, politique budgétaire, change"
+    }
+   ]
+  },
+  {
+   "title": "Guerre, réseaux et cyberattaques",
+   "stories": [
+    {
+     "img": "img/2026-12-25/noel.jpg",
+     "alt": "Un sapin de Noël protégé par des filets anti-drones en Ukraine",
+     "credit": "Getty Images, via CBS News",
+     "eyebrow": "Ukraine",
+     "title": "Une trêve de Noël fragile",
+     "text": [
+      "La pause de 48 heures obtenue par Washington a commencé mercredi soir, après des frappes russes qui ont tué au moins 17 personnes (CBS News).",
+      "Moscou dit avoir relevé 346 violations ukrainiennes. Kyiv accuse la Russie de tirs sur la ligne de front, mais ne signale ni missile ni drone à longue portée."
+     ],
+     "why": "Deux autres pauses sont prévues, au Nouvel An et au Noël orthodoxe, jusqu'au 8 janvier. Les grands pays européens demandent une trêve continue ; le Kremlin dit n'avoir rien décidé de plus.",
+     "rep": 0,
+     "sources": [
+      "CBS News (web)",
+      "Al Jazeera (web)"
+     ],
+     "prog": "Conflits et diplomatie en Europe"
+    },
+    {
+     "eyebrow": "Starlink",
+     "title": "SpaceX reconnaît avoir bridé l'Ukraine",
+     "text": [
+      "L'entreprise d'Elon Musk admet avoir limité en octobre la vitesse de Starlink en Ukraine à 129 km/h, en invoquant un usage non autorisé pour des drones. Kyiv conteste et dit n'avoir jamais été prévenu.",
+      "La limite a été levée en territoire contrôlé par l'Ukraine, mais reste en zone occupée (Al Jazeera)."
+     ],
+     "why": "Une entreprise privée peut peser sur le cours d'une guerre. C'est une question de souveraineté pour tous les pays qui dépendent d'une infrastructure étrangère.",
+     "rep": 0,
+     "sources": [
+      "Al Jazeera (web)"
+     ],
+     "prog": "Firmes multinationales et puissance des États"
+    },
+    {
+     "img": "img/2026-12-25/rayon.jpg",
+     "alt": "Un employé devant des vitrines réfrigérées dans un supermarché",
+     "credit": "Teresa Suarez / AP, via Al Jazeera",
+     "eyebrow": "France",
+     "title": "Frigos piratés : Macron interpelle Téhéran",
+     "text": [
+      "Au téléphone jeudi avec le président iranien, Emmanuel Macron a demandé de cesser les « actions hostiles » contre la France. Massoud Pezeshkian rejette des accusations « sans fondement ».",
+      "Les 11 et 12 octobre, une attaque avait fait monter la température des réfrigérateurs de centaines de supermarchés. La France l'attribue aux Gardiens de la révolution (Al Jazeera)."
+     ],
+     "why": "Des incidents semblables ont touché au moins 11 autres pays européens, et l'UE a sanctionné ce mois-ci trois Iraniens et une entité.",
+     "rep": 0,
+     "sources": [
+      "Al Jazeera (web)",
+      "Globe TV (web)"
+     ],
+     "prog": "Cybersécurité et géopolitique"
+    }
+   ]
+  },
+  {
+   "title": "IA : rentes et emplois",
+   "stories": [
+    {
+     "eyebrow": "Logiciel",
+     "title": "La « SaaSpocalypse », première secousse d'un séisme ?",
+     "text": [
+      "Pour Robert Armstrong (FT), le fait boursier le plus intéressant de l'année est la chute brève et violente des éditeurs de logiciels vendus par abonnement (le SaaS).",
+      "Le modèle réputé le plus à l'abri de la concurrence est soudain contesté par l'IA. Voilà pourquoi les monopoles du numérique investissent tout ce qu'ils peuvent."
+     ],
+     "why": "La crainte : si des agents d'IA font le travail, les entreprises paient moins d'abonnements par salarié.",
+     "rep": 1,
+     "sources": [
+      "FT Opinion",
+      "TechCrunch (web)"
+     ],
+     "more": [
+      "<b>Rente de monopole.</b> Le surprofit qu'une entreprise tire de sa position à l'abri des concurrents."
+     ],
+     "prog": "Destruction créatrice et structures de marché"
+    },
+    {
+     "img": "img/2026-12-25/capital.jpg",
+     "alt": "Illustration : les mots « lower value human capital » au-dessus d'employés à leur clavier",
+     "credit": "Illustration via myFT (FT)",
+     "eyebrow": "Travail",
+     "title": "Le mot de l'année : « capital humain de moindre valeur »",
+     "text": [
+      "Le FT retient cette formule dans sa série sur les mots de 2026. Elle vient du patron de la banque Standard Chartered, Bill Winters, qui annonçait en mai remplacer une partie des salariés par de l'IA.",
+      "La banque prévoyait de supprimer plus de 15 % de ses fonctions support d'ici 2030. Face au tollé, il s'est excusé (Fortune)."
+     ],
+     "why": "La formule reprend le vocabulaire de Gary Becker : le « capital humain » désigne les compétences accumulées. Ici, il est comparé froidement au capital financier.",
+     "rep": 1,
+     "sources": [
+      "FT",
+      "Bloomberg (web)",
+      "Fortune (web)"
+     ],
+     "prog": "Progrès technique, emploi et capital humain"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  [
+   "Tabac",
+   "Altria et Japan Tobacco avaient porté leur offre sur Imperial Brands à 40 £ par action, présentée comme la dernière. Le FT la juge encore basse ; l'issue à l'échéance du 24 n'était pas connue (FT, Bloomberg)."
+  ],
+  [
+   "Irlande",
+   "Le FT consacre une enquête à la perspective d'une Irlande unie, avec un soutien en hausse dans les sondages ; un sondage de juin donnait pourtant un recul au Nord (FT, UnHerd)."
+  ],
+  [
+   "Cuba",
+   "Trump dit qu'il décidera « dans les deux prochaines semaines » si une action militaire est nécessaire (Globe TV)."
+  ],
+  [
+   "Pakistan",
+   "Un attentat-suicide lors de funérailles fait au moins 27 morts dans le nord-ouest (Globe TV)."
+  ],
+  [
+   "Congo",
+   "Des inondations font au moins 115 morts à Kinshasa, avec un risque de choléra (Globe TV)."
+  ],
+  [
+   "Libye",
+   "L'aéroport international de Tripoli rouvre aux vols commerciaux, après plus de dix ans de fermeture (Globe TV)."
+  ]
+ ],
+ "good": "Aux États-Unis, les morts par surdose sont au plus bas depuis dix ans : 65 693 sur les douze mois terminés en juillet 2026. La distribution de naloxone, un médicament qui annule l'effet d'une surdose d'opioïdes, fait partie des raisons avancées (CDC, via The Preamble).",
+ "map": {
+  "start": "loi",
+  "nodes": [
+   {
+    "id": "loi",
+    "x": 200,
+    "y": 34,
+    "l": [
+     "Loi puces :",
+     "Trump signera"
+    ],
+    "t": "Le point de départ",
+    "d": "Trump renonce au veto sur le texte adopté à l'unanimité (CBS News)."
+   },
+   {
+    "id": "vente",
+    "x": 100,
+    "y": 122,
+    "l": [
+     "Puces mieux",
+     "contrôlées"
+    ],
+    "t": "La restriction",
+    "d": "Suivi des puces, contrôle du Congrès, pression sur les alliés (Reuters)."
+   },
+   {
+    "id": "pekin",
+    "x": 300,
+    "y": 122,
+    "l": [
+     "Pékin promet",
+     "de riposter"
+    ],
+    "t": "La menace",
+    "d": "L'ambassade annonce des contre-mesures."
+   },
+   {
+    "id": "firmes",
+    "x": 100,
+    "y": 222,
+    "l": [
+     "Ventes des",
+     "fabricants"
+    ],
+    "t": "Les entreprises",
+    "d": "AMD, Broadcom ou ASML pourraient vendre moins à l'étranger (Reuters)."
+   },
+   {
+    "id": "terres",
+    "x": 300,
+    "y": 222,
+    "l": [
+     "Terres rares",
+     "sous menace"
+    ],
+    "t": "L'arme chinoise",
+    "d": "Une interdiction est à l'étude, sans décision connue (Reuters)."
+   },
+   {
+    "id": "auto",
+    "x": 100,
+    "y": 322,
+    "l": [
+     "La Chine vise",
+     "l'autonomie"
+    ],
+    "t": "L'effet retour",
+    "d": "Le Quotidien du peuple voit dans la pression un tremplin pour innover."
+   },
+   {
+    "id": "treve",
+    "x": 300,
+    "y": 322,
+    "l": [
+     "Trêve maintenue",
+     "jusqu'en juillet"
+    ],
+    "t": "Le frein",
+    "d": "La prolongation est confirmée par les deux pays."
+   },
+   {
+    "id": "bilan",
+    "x": 200,
+    "y": 414,
+    "l": [
+     "Paix commerciale",
+     "précaire"
+    ],
+    "t": "Le bilan",
+    "d": "Les droits de douane sont gelés, la rivalité technologique continue."
+   }
+  ],
+  "edges": [
+   [
+    "loi",
+    "vente"
+   ],
+   [
+    "loi",
+    "pekin"
+   ],
+   [
+    "vente",
+    "firmes"
+   ],
+   [
+    "pekin",
+    "terres"
+   ],
+   [
+    "firmes",
+    "auto"
+   ],
+   [
+    "terres",
+    "treve"
+   ],
+   [
+    "auto",
+    "bilan"
+   ],
+   [
+    "treve",
+    "bilan"
+   ]
+  ]
+ },
+ "dossiers": [
+  {
+   "eyebrow": "Finances publiques",
+   "title": "Une dette record est-elle forcément une crise ?",
+   "q": "La dette mondiale bat un record, mais son poids dans le PIB bouge peu depuis 2023. Ce qui inquiète n'est pas seulement le montant : c'est le coût pour la refinancer.",
+   "steps": [
+    [
+     "On emprunte beaucoup",
+     "Défense, santé, énergie, IA.",
+     "Plus de 16 000 Md$ de dette en plus depuis janvier, surtout en Chine et aux États-Unis (IIF)."
+    ],
+    [
+     "La croissance et l'inflation masquent",
+     "Le ratio reste stable.",
+     "Près de 311 % du PIB en septembre. Un PIB nominal qui monte vite fait mécaniquement baisser le ratio."
+    ],
+    [
+     "Les taux montent",
+     "Refinancer coûte plus cher.",
+     "Plus de 10 000 Md$ de dette publique longue arrivent à échéance en 2027."
+    ],
+    [
+     "Les emprunteurs se concurrencent",
+     "La même épargne pour tous.",
+     "Les déficits en absorbent environ un cinquième : c'est le risque d'éviction de l'investissement privé."
+    ],
+    [
+     "Les choix se resserrent",
+     "Impôts, économies ou inflation.",
+     "Les intérêts grignotent le budget ; le Japon prévoit un service de la dette record."
+    ]
+   ],
+   "split": [
+    [
+     "S'inquiéter",
+     "Des intérêts plus lourds, moins de marge en cas de choc, et un risque de défiance des marchés, surtout pour les pays émergents."
+    ],
+    [
+     "Relativiser",
+     "Tant que la croissance nominale dépasse le taux d'intérêt, le ratio de dette peut se stabiliser ; la dette finance aussi des investissements utiles."
+    ]
+   ],
+   "refs": [
+    "<b>David Ricardo et Robert Barro (1974).</b> Équivalence ricardienne : les ménages épargnent en prévision des impôts futurs.",
+    "<b>Irving Fisher (1933).</b> La déflation par la dette : vouloir se désendetter tous ensemble peut aggraver la crise.",
+    "<b>Reinhart et Rogoff (2009).</b> Les crises de dette se répètent ; leur seuil de 90 % du PIB a toutefois été très contesté.",
+    "<b>Olivier Blanchard (2019).</b> Quand le taux d'intérêt est inférieur à la croissance, le coût de la dette est plus faible."
+   ],
+   "accroche": "372 000 milliards de dollars : le monde n'a jamais autant dû, et pourtant le ratio dette sur PIB ne s'envole pas.",
+   "sujets": [
+    "La dette publique est-elle un problème ?",
+    "Faut-il réduire les déficits en période de taux élevés ?",
+    "L'inflation est-elle une solution à l'endettement ?"
+   ],
+   "calc": true
+  },
+  {
+   "eyebrow": "Finance",
+   "title": "Pourquoi une entreprise rachète ses actions",
+   "q": "Au lieu d'investir ou de verser un dividende, des groupes rachètent leurs propres titres en masse. Qui y gagne ?",
+   "steps": [
+    [
+     "Des profits abondants",
+     "Les fournisseurs de l'IA encaissent.",
+     "Les commandes des géants du cloud gonflent les profits des fabricants de puces (Deutsche Bank)."
+    ],
+    [
+     "Un choix d'emploi",
+     "Investir, distribuer ou racheter.",
+     "Les géants du cloud investissent ; leurs fournisseurs redistribuent."
+    ],
+    [
+     "Moins d'actions en circulation",
+     "Le bénéfice par action monte.",
+     "Le même profit est divisé par un nombre de titres plus faible, sans que l'activité ait grandi."
+    ],
+    [
+     "Un soutien au cours",
+     "La demande de titres augmente.",
+     "Les rachats créent un acheteur régulier en Bourse."
+    ],
+    [
+     "Une fragilité",
+     "Le soutien peut disparaître.",
+     "Si les commandes reculent, les rachats sont la première dépense qu'on coupe (Deutsche Bank)."
+    ]
+   ],
+   "split": [
+    [
+     "Utile",
+     "L'argent sans emploi rentable retourne aux actionnaires, qui peuvent l'investir ailleurs."
+    ],
+    [
+     "Critiquable",
+     "Autant de moins pour l'investissement ou les salaires, et un effet flatteur sur le bénéfice par action."
+    ]
+   ],
+   "refs": [
+    "<b>Modigliani et Miller (1961).</b> Sur un marché parfait, la politique de distribution ne change pas la valeur de l'entreprise.",
+    "<b>Michael Jensen (1986).</b> Rendre la trésorerie excédentaire évite que les dirigeants la gaspillent.",
+    "<b>William Lazonick (2014).</b> Les rachats nourrissent les cours au détriment de l'investissement productif."
+   ],
+   "accroche": "En septembre, Nvidia a ajouté 150 milliards de dollars à son programme de rachats : un record pour une seule entreprise.",
+   "sujets": [
+    "La finance est-elle au service de l'économie réelle ?",
+    "L'entreprise doit-elle servir d'abord ses actionnaires ?"
+   ],
+   "calc": true
+  },
+  {
+   "eyebrow": "Concurrence",
+   "title": "L'IA peut-elle abattre les monopoles du numérique ?",
+   "q": "Les éditeurs de logiciels semblaient intouchables. L'IA rouvre la concurrence, mais les géants investissent pour garder la main.",
+   "steps": [
+    [
+     "Une position protégée",
+     "Changer de logiciel coûte cher.",
+     "Habitudes, données, formation : le client reste, l'éditeur encaisse des abonnements."
+    ],
+    [
+     "Une innovation abaisse la barrière",
+     "Des agents font le travail.",
+     "Créer ou remplacer un outil devient moins coûteux."
+    ],
+    [
+     "Les marchés anticipent",
+     "Les cours chutent avant les ventes.",
+     "La valeur d'une action reflète les profits futurs : une menace suffit."
+    ],
+    [
+     "Les géants ripostent",
+     "Investir pour ne pas être dépassés.",
+     "Les monopoles du numérique mettent tout ce qu'ils peuvent dans l'IA (Armstrong, FT)."
+    ],
+    [
+     "Une nouvelle concentration ?",
+     "L'IA coûte très cher.",
+     "Les nouveaux gagnants peuvent devenir à leur tour des géants."
+    ]
+   ],
+   "refs": [
+    "<b>Joseph Schumpeter (1942).</b> La destruction créatrice : l'innovation détruit les rentes établies.",
+    "<b>William Baumol (1982).</b> Marché contestable : la seule menace d'entrée discipline une entreprise en place.",
+    "<b>Kenneth Arrow (1962).</b> Un monopole a moins intérêt à innover qu'un nouvel entrant.",
+    "<b>Philippe Aghion et Peter Howitt (1992).</b> La croissance vient d'innovations qui remplacent les précédentes."
+   ],
+   "accroche": "En 2026, des géants du logiciel ont découvert qu'un abonnement n'est pas une rente éternelle.",
+   "sujets": [
+    "L'innovation suffit-elle à limiter le pouvoir de marché ?",
+    "Les monopoles freinent-ils la croissance ?"
+   ]
+  }
+ ],
+ "flash": [
+  [
+   "331 à 0",
+   "Loi sur les puces",
+   "Vote de la Chambre des représentants."
+  ],
+  [
+   "1 200 Md$",
+   "Rachats d'actions",
+   "Prévision 2026 pour le S&P 500 (Deutsche Bank)."
+  ],
+  [
+   "140,5 Md$",
+   "Puces et matériel",
+   "Leurs rachats de janvier à septembre."
+  ],
+  [
+   "372 000 Md$",
+   "Dette mondiale",
+   "3e trimestre 2026 (IIF)."
+  ],
+  [
+   "95,1 %",
+   "Dette publique",
+   "En part du PIB mondial (IIF)."
+  ],
+  [
+   "3,1 %",
+   "Inflation à Tokyo",
+   "Hors produits frais, sur un an en décembre."
+  ],
+  [
+   "1,5 %",
+   "Taux japonais",
+   "Au plus haut depuis 1995."
+  ],
+  [
+   "151 700 Md¥",
+   "Budget japonais",
+   "Approuvé le 25 décembre."
+  ],
+  [
+   "7 430,93",
+   "S&P 500",
+   "Clôture du 24 décembre."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Que compte faire Trump de la loi sur les puces ?",
+   "o": [
+    "Opposer son veto",
+    "La signer",
+    "La soumettre à référendum",
+    "La renvoyer au Sénat"
+   ],
+   "a": 1,
+   "e": "Il dit qu'il la signera, malgré les problèmes qu'il en attend (CBS News)."
+  },
+  {
+   "q": "Quelle riposte la Chine étudie-t-elle, selon Reuters ?",
+   "o": [
+    "Bloquer les terres rares",
+    "Couper le gaz",
+    "Taxer le soja à 100 %",
+    "Quitter l'OMC"
+   ],
+   "a": 0,
+   "e": "De nouvelles restrictions, jusqu'à une interdiction possible."
+  },
+  {
+   "q": "Qui a pris le relais des géants du cloud dans les rachats d'actions ?",
+   "o": [
+    "Les banques centrales",
+    "Les fabricants de puces et de matériel",
+    "Les compagnies aériennes",
+    "Les distributeurs"
+   ],
+   "a": 1,
+   "e": "140,5 Md$ sur neuf mois (Deutsche Bank, via le FT)."
+  },
+  {
+   "q": "Quel est l'effet mécanique d'un rachat d'actions ?",
+   "o": [
+    "Le bénéfice par action monte",
+    "Le chiffre d'affaires monte",
+    "La dette publique baisse",
+    "Les salaires montent"
+   ],
+   "a": 0,
+   "e": "Le même bénéfice est partagé entre moins de titres."
+  },
+  {
+   "q": "À combien l'IIF estime-t-il la dette mondiale ?",
+   "o": [
+    "37 000 Md$",
+    "120 000 Md$",
+    "372 000 Md$",
+    "900 000 Md$"
+   ],
+   "a": 2,
+   "e": "372 000 Md$ au 3e trimestre 2026."
+  },
+  {
+   "q": "Que désigne l'effet d'éviction ?",
+   "o": [
+    "La fuite des capitaux",
+    "L'emprunt public qui réduit l'épargne disponible pour le privé",
+    "La hausse du chômage",
+    "La baisse des importations"
+   ],
+   "a": 1,
+   "e": "Quand l'État emprunte beaucoup, les taux montent et des projets privés sont abandonnés."
+  },
+  {
+   "q": "Qu'est-ce qu'un bien « à double usage » ?",
+   "o": [
+    "Un produit vendu deux fois",
+    "Un produit civil pouvant servir au militaire",
+    "Un produit recyclable",
+    "Un produit taxé deux fois"
+   ],
+   "a": 1,
+   "e": "Les mini-réacteurs chinois en font partie."
+  },
+  {
+   "q": "Quel auteur parle de marché contestable ?",
+   "o": [
+    "Baumol",
+    "Fisher",
+    "Becker",
+    "Ricardo"
+   ],
+   "a": 0,
+   "e": "La menace d'entrée de concurrents suffit à limiter le pouvoir d'une firme en place."
+  }
+ ],
+ "colle": {
+  "title": "L'interdépendance économique est-elle devenue une arme ?",
+  "parts": [
+   [
+    "Les dépendances donnent un pouvoir de pression",
+    [
+     "Puces américaines contre terres rares chinoises",
+     "Mini-réacteurs chinois et drones ukrainiens ; Starlink bridé",
+     "Hirschman (1945), Farrell et Newman (2019)"
+    ]
+   ],
+   [
+    "Mais cette arme a un coût pour celui qui l'utilise",
+    [
+     "Moins de ventes pour les fabricants américains et leurs alliés",
+     "Le rival accélère son autonomie",
+     "La trêve prolongée montre qu'on recule devant la rupture"
+    ]
+   ],
+   [
+    "D'où une mondialisation sous conditions",
+    [
+     "Contrôle des exportations et politiques industrielles",
+     "Diversification des fournisseurs, à un prix",
+     "Des règles communes affaiblies"
+    ]
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "myFT Daily Digest (FT)",
+   "newsletter, ven. 25",
+   "Puces, trêve, dette, rachats, mot de l'année, mini-réacteurs"
+  ],
+  [
+   "FT Opinion",
+   "newsletter, jeu. 24",
+   "SaaSpocalypse, Imperial Brands, Irlande"
+  ],
+  [
+   "CBS News",
+   "web, 24 déc.",
+   "Décision de Trump sur la loi, trêve en Ukraine"
+  ],
+  [
+   "Reuters, via SRN News",
+   "web, 25 déc.",
+   "Contenu de la loi, réaction chinoise, trêve"
+  ],
+  [
+   "Reuters, via US News",
+   "web, 24 déc.",
+   "Inflation à Tokyo"
+  ],
+  [
+   "Japan Times",
+   "web, 25 déc.",
+   "Budget japonais"
+  ],
+  [
+   "investingLive",
+   "web, 24 déc.",
+   "Taux et yen"
+  ],
+  [
+   "UNN",
+   "web, 24 déc.",
+   "Mini-réacteurs, d'après le FT"
+  ],
+  [
+   "Startup Fortune",
+   "web, 8 et 24 déc.",
+   "Rachats d'actions et dette mondiale (IIF)"
+  ],
+  [
+   "Al Jazeera",
+   "web, 24 déc.",
+   "Trêve, Starlink, Macron et l'Iran"
+  ],
+  [
+   "AD HOC NEWS",
+   "web, 24 déc.",
+   "Clôture du S&P 500"
+  ],
+  [
+   "Globe TV",
+   "web, 25 déc.",
+   "Cuba, Pakistan, Kinshasa, Libye, Macron"
+  ],
+  [
+   "TechCrunch",
+   "web, mars 2026",
+   "Contexte de la SaaSpocalypse"
+  ],
+  [
+   "Bloomberg et Fortune",
+   "web, mai 2026",
+   "Propos de Bill Winters ; offre sur Imperial Brands"
+  ],
+  [
+   "UnHerd",
+   "web, juin",
+   "Sondage sur l'Irlande unie"
+  ],
+  [
+   "The Preamble",
+   "web, 24 déc.",
+   "Surdoses aux États-Unis"
+  ]
+ ],
+ "matrix": {
+  "cols": [
+   "FT (myFT)",
+   "FT Opinion",
+   "Reuters",
+   "CBS News",
+   "Al Jazeera",
+   "IIF"
+  ],
+  "rows": [
+   [
+    "Puces et trêve",
+    [
+     1,
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    "Ukraine",
+    [
+     1,
+     0,
+     0,
+     1,
+     1,
+     0
+    ]
+   ],
+   [
+    "Rachats d'actions",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Dette mondiale",
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    "IA : logiciel et emploi",
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "France – Iran",
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    "Japon",
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ]
+  ]
+ },
+ "ia": {
+  "toc": "Les lunettes de Meta interdites aux Pays-Bas, New York encadre les data centers, une voix qui répond en temps réel et quatre dépôts utiles.",
+  "intro": "Modèles, outils et projets : ce qui change dans l'IA, et ce qui sert vraiment.",
+  "signalTitle": "La loi rattrape les lunettes et les data centers",
+  "signal": [
+   {
+    "img": "img/2026-12-25/lunettes.jpg",
+    "alt": "Un homme tient des lunettes à caméra dont le voyant est allumé",
+    "credit": "via Bright",
+    "eyebrow": "Vie privée",
+    "title": "Les lunettes de Meta interdites à la vente aux Pays-Bas",
+    "text": [
+     "Le tribunal d'Amsterdam interdit dès maintenant la vente des lunettes à caméra de Meta, et interdit à l'entreprise d'entraîner son IA sur les enregistrements de résidents néerlandais.",
+     "Pour le juge, leur forme discrète et un voyant peu efficace permettent de filmer les gens à leur insu."
+    ],
+    "why": "C'est une décision provisoire, prise en urgence. Meta fait appel. En cas de non-respect à partir du 18 janvier : 100 000 € par jour, jusqu'à 10 millions.",
+    "sources": [
+     "Rechtspraak (web)",
+     "Investing.com (web)"
+    ],
+    "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+   },
+   {
+    "img": "img/2026-12-25/hochul.jpg",
+    "alt": "La gouverneure de New York Kathy Hochul devant des micros",
+    "credit": "Getty Images, via Gizmodo",
+    "eyebrow": "Infrastructures",
+    "title": "New York serre la vis sur les data centers",
+    "text": [
+     "La gouverneure Kathy Hochul a signé une loi qui supprime des avantages fiscaux aux centres de données d'au moins 20 MW et impose aux gros projets audiences publiques et fonds pour les riverains.",
+     "Ils devront aussi tirer au moins 70 % de leur électricité du renouvelable d'ici 2040, et les réseaux créer un tarif à part pour eux (ABC7, WBNG)."
+    ],
+    "why": "La signature est conditionnée à un nouveau texte en 2027 qui relèverait un seuil à 36 MW. L'IA se heurte de plus en plus à l'électricité et aux riverains.",
+    "sources": [
+     "ABC7 (web)",
+     "WBNG (web)",
+     "Gizmodo (web)"
+    ],
+    "url": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/"
+   },
+   {
+    "eyebrow": "Voix",
+    "title": "Inkling Interaction écoute, regarde et parle en même temps",
+    "text": [
+     "Le laboratoire Thinking Machines a ouvert le 17 décembre un modèle qui suit la voix et l'image en continu, choisit quand répondre et peut utiliser des outils pendant la conversation."
+    ],
+    "why": "L'essai gratuit est réservé aux adultes aux États-Unis, avec vérification d'un moyen de paiement. Selon l'entreprise, il devance de peu Gemini 4 Live sur un test de conversation orale.",
+    "sources": [
+     "Unite.AI (web)"
+    ],
+    "url": "https://www.unite.ai/thinking-machines-lab-launches-inkling-interaction-for-real-time-ai/"
+   }
+  ],
+  "models": [
+   {
+    "name": "Claude Opus 5.6 et Sonnet 5.6",
+    "maker": "Anthropic",
+    "date": "21 déc.",
+    "access": "Sonnet dans l'offre gratuite ; Opus avec les abonnements payants ; API.",
+    "price": "API : 4 $ / 20 $ (Opus), 2 $ / 10 $ (Sonnet) par million de tokens"
+   },
+   {
+    "name": "GLM-5.4",
+    "maker": "Z.ai",
+    "date": "23 déc.",
+    "access": "Poids ouverts et API. La licence impose un examen de sécurité aux très gros hébergeurs.",
+    "price": "API à 1,40 $ / 4,40 $ par million de tokens (selon AlphaSignal)"
+   },
+   {
+    "name": "Voxtral 3.1",
+    "maker": "Mistral AI",
+    "date": "21 déc.",
+    "access": "Transcription et synthèse vocale, préversion via l'API et AI Studio.",
+    "price": "Transcription de 0,0035 $ à 0,008 $ la minute ; voix à 13 $ par million de caractères"
+   },
+   {
+    "name": "Muse Glimmer 1.5",
+    "maker": "Meta",
+    "date": "18 déc.",
+    "access": "Poids ouverts (Apache 2.0), tourne sur un ordinateur personnel puissant.",
+    "price": "Gratuit"
+   },
+   {
+    "name": "Inkling Interaction",
+    "maker": "Thinking Machines",
+    "date": "17 déc.",
+    "access": "Préversion : essai web aux États-Unis, API pour quelques partenaires.",
+    "price": "Non communiqué"
+   }
+  ],
+  "claudeTitle": "Outils",
+  "claude": [
+   {
+    "k": "Claude",
+    "t": "Vos projets peuvent s'écrire",
+    "d": "Un projet Claude peut désormais envoyer des messages à vos autres projets, par exemple pour transmettre un résultat. En bêta sur les offres Pro, Max et Ultra (notes de version, 22 décembre)."
+   },
+   {
+    "k": "ChatGPT",
+    "t": "Sur l'Apple Watch",
+    "d": "L'application sert à lire et dicter des messages aux agents personnels « Dots ». Il faut watchOS 26 et un abonnement payant ; Dots peut se relier aux rappels et aux alarmes (Mark McNeilly, d'après OpenAI)."
+   },
+   {
+    "k": "Datasette",
+    "t": "Partager une petite base de données",
+    "d": "dbshare.town publie des fichiers SQLite pour les consulter dans le navigateur. Tout ce qu'on y met est public : n'y déposez aucune donnée personnelle (Simon Willison).",
+    "cmd": "https://dbshare.town",
+    "cmdLabel": "Adresse"
+   }
+  ],
+  "repos": [
+   {
+    "name": "anthropics/sandbox-runtime",
+    "stars": "8,4 k",
+    "week": "+435 en un jour",
+    "lang": "TypeScript",
+    "what": "Enferme un programme dans un bac à sable : il n'accède qu'aux dossiers et aux sites que vous autorisez.",
+    "why": "Pour lancer un agent ou un outil inconnu sans lui ouvrir vos clés et vos documents. Fonctionne sur Mac sans Docker ; encore en préversion.",
+    "cmd": "npm install -g @anthropic-ai/sandbox-runtime"
+   },
+   {
+    "name": "immich-app/immich",
+    "stars": "123 k",
+    "week": "+2 210 cette semaine",
+    "lang": "TypeScript",
+    "what": "Une photothèque à héberger chez soi, avec application mobile et sauvegarde automatique.",
+    "why": "Une alternative à Google Photos ou iCloud. Il faut une machine allumée et Docker, et garder d'autres copies : le projet recommande la règle 3-2-1."
+   },
+   {
+    "name": "Thysrael/Horizon",
+    "stars": "17 k",
+    "week": "+361 en un jour",
+    "lang": "Python",
+    "what": "Rassemble flux RSS, Reddit ou GitHub, filtre avec une IA et fabrique un résumé quotidien.",
+    "why": "Pour une veille sur mesure, envoyée par mail ou publiée en page web. Il faut configurer un fournisseur d'IA, souvent payant à l'usage.",
+    "cmd": "uv run horizon-wizard"
+   },
+   {
+    "name": "stablyai/orca",
+    "stars": "211 k",
+    "week": "+3 035 en un jour",
+    "lang": "TypeScript",
+    "what": "Pilote plusieurs agents de code (Claude Code, Codex) côte à côte, avec une application mobile.",
+    "why": "Utile quand on mène plusieurs chantiers à la fois : chaque agent travaille dans sa copie du projet. Il faut ses propres abonnements.",
+    "cmd": "brew install --cask stablyai/orca/orca"
+   }
+  ],
+  "briefs": [
+   [
+    "OpenAI",
+    "Les essais internes du modèle EIM-1 reprennent sous contrôles renforcés, après les débordements de ses agents (trckr.ai)."
+   ],
+   [
+    "Code",
+    "Boris Cherny, à l'origine de Claude Code, dit que Claude écrit désormais presque 100 % du code fusionné chez Anthropic (Simon Willison)."
+   ],
+   [
+    "Recherche",
+    "Anthropic affirme que son chercheur médian dépense environ 100 fois plus en agents d'IA qu'en janvier (Mark McNeilly)."
+   ],
+   [
+    "Cyberdéfense",
+    "Google présente Gemini Helium for cyber, qui coordonne plusieurs sous-agents pour corriger des failles (trckr.ai)."
+   ],
+   [
+    "Détection",
+    "Pangram publie la version 4.2 de son détecteur de textes écrits par les modèles récents ; aucun détecteur n'est infaillible (trckr.ai)."
+   ]
+  ],
+  "sources": [
+   [
+    "Rechtspraak",
+    "web, 24 déc.",
+    "Jugement sur les lunettes de Meta"
+   ],
+   [
+    "Investing.com",
+    "web, 24 déc.",
+    "Appel de Meta"
+   ],
+   [
+    "ABC7, WBNG et Gizmodo",
+    "web, 23 et 24 déc.",
+    "Loi de New York"
+   ],
+   [
+    "Unite.AI",
+    "web, déc.",
+    "Inkling Interaction"
+   ],
+   [
+    "Claude",
+    "web, 22 déc.",
+    "Notes de version"
+   ],
+   [
+    "Mark McNeilly",
+    "web, 24 déc.",
+    "ChatGPT sur Apple Watch, recherche d'Anthropic"
+   ],
+   [
+    "Simon Willison",
+    "web, 23 et 24 déc.",
+    "dbshare.town, citation de Boris Cherny"
+   ],
+   [
+    "trckr.ai",
+    "web, 24 déc.",
+    "EIM-1, Gemini, Pangram"
+   ],
+   [
+    "GitHub",
+    "web, 25 déc.",
+    "README et tendances"
+   ]
+  ]
+ }
+}
